@@ -6,32 +6,32 @@
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="29"/>
         <source>Positive spacing between input-speed samples.</source>
-        <translation type="unfinished"></translation>
+        <translation>Espaciado positivo entre muestras de velocidad de entrada.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="30"/>
         <source>Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Paso</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="33"/>
         <source>2 to 32 non-negative output speeds, separated by spaces. Labwc interpolates between samples and extrapolates beyond the last two.</source>
-        <translation type="unfinished"></translation>
+        <translation>De 2 a 32 velocidades de salida no negativas, separadas por espacios. Labwc interpola entre las muestras y extrapola más allá de las dos últimas.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="35"/>
         <source>Points</source>
-        <translation type="unfinished"></translation>
+        <translation>Puntos</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="72"/>
         <source>Step must be a positive, finite number.</source>
-        <translation type="unfinished"></translation>
+        <translation>El paso debe ser un número positivo y finito.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="75"/>
         <source>Enter 2 to 32 finite, non-negative numbers separated by spaces.</source>
-        <translation type="unfinished"></translation>
+        <translation>Introduce de 2 a 32 números finitos y no negativos, separados por espacios.</translation>
     </message>
 </context>
 <context>
@@ -44,12 +44,12 @@
     <message>
         <location filename="../../src/appearance.cpp" line="34"/>
         <source>Render drop-shadows behind windows</source>
-        <translation>Mostrar sombras detrás de las ventanas</translation>
+        <translation>Dibujar sombras detrás de las ventanas</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="39"/>
         <source>Render drop-shadows behind tiled windows</source>
-        <translation>Mostrar sombras detrás de las ventanas en mosaico</translation>
+        <translation>Dibujar sombras detrás de las ventanas en mosaico</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="53"/>
@@ -69,7 +69,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="74"/>
         <source>Show server side decorations on maximized windows</source>
-        <translation>Mostrar decoraciones del lado del servidor en ventanas maximizadas</translation>
+        <translation>Mostrar decoraciones del lado del servidor en las ventanas maximizadas</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="77"/>
@@ -87,7 +87,7 @@
     <message>
         <location filename="../../src/behaviour.cpp" line="23"/>
         <source>Placement policy for new windows</source>
-        <translation>Política de colocación de ventanas nuevas</translation>
+        <translation>Política de colocación para las ventanas nuevas</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="25"/>
@@ -112,7 +112,7 @@
     <message>
         <location filename="../../src/behaviour.cpp" line="43"/>
         <source>Focus is given to window under mouse cursor</source>
-        <translation>El foco se asigna a la ventana situada bajo el cursor del ratón</translation>
+        <translation>El foco se asigna a la ventana que está bajo el cursor del ratón</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="50"/>
@@ -122,7 +122,7 @@
     <message>
         <location filename="../../src/behaviour.cpp" line="69"/>
         <source>Delay before raising the window</source>
-        <translation>Retraso antes de elevar la ventana</translation>
+        <translation>Retardo antes de elevar la ventana</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="83"/>
@@ -170,12 +170,13 @@
         <location filename="../../src/behaviour.cpp" line="159"/>
         <source>Specify the thickness of border grab areas for the
 purposes of resizing windows</source>
-        <translation>Especifica el grosor de las zonas de agarre del borde para redimensionar ventanas</translation>
+        <translation>Especificar el grosor de las zonas de agarre de los bordes para
+redimensionar las ventanas</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="58"/>
         <source>Raise window to front when focused</source>
-        <translation>Traer la ventana al frente al enfocarla</translation>
+        <translation>Elevar la ventana al frente al enfocarla</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="98"/>
@@ -186,44 +187,48 @@ purposes of resizing windows</source>
         <location filename="../../src/behaviour.cpp" line="102"/>
         <source>Snapping windows can trigger corresponding
 tiling events for native Wayland applications</source>
-        <translation>El ajuste de ventanas puede activar los eventos de mosaico correspondientes para las aplicaciones nativas de Wayland</translation>
+        <translation>El ajuste de ventanas puede activar los eventos de mosaico correspondientes
+para las aplicaciones nativas de Wayland</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="126"/>
         <source>Resist interactive moves and resizes of a window
  across screen edges</source>
-        <translation>Oponer resistencia al mover y redimensionar una ventana de forma interactiva a través de los bordes de la pantalla</translation>
+        <translation>Resistir los movimientos y redimensionamientos interactivos de una ventana
+ a través de los bordes de la pantalla</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="131"/>
         <source>Resist interactive moves and resizes of a window
  across the edges of any other window</source>
-        <translation>Oponer resistencia al mover y redimensionar una ventana de forma interactiva a través de los bordes de cualquier otra ventana</translation>
+        <translation>Resistir los movimientos y redimensionamientos interactivos de una ventana
+a través de los bordes de cualquier otra ventana</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="141"/>
         <source>One-dimensional movement of cursor required for
 a vertically or horizontally maximized window to be moved</source>
-        <translation>Se requiere un movimiento unidimensional del cursor para mover una ventana maximizada vertical u horizontalmente</translation>
+        <translation>Se requiere un movimiento unidimensional del cursor para mover
+una ventana maximizada vertical u horizontalmente</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="146"/>
         <source>Application redraws its contents while resizing.
 If disabled, an outlined rectangle is shown</source>
-        <translation>La aplicación vuelve a dibujar su contenido al cambiar el tamaño.
+        <translation>La aplicación vuelve a dibujar su contenido mientras se cambia el tamaño.
 Si se desactiva, se muestra un rectángulo delineado</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="153"/>
         <source>Size of corner regions to which all &apos;Corner&apos; mousebinds contexts apply
  as well size of border region for which mouse resizing will apply in any direction.</source>
-        <translation>Tamaño de las regiones de las esquinas a las que se aplican todos los contextos de las vinculaciones de ratón «Corner»
+        <translation>Tamaño de las regiones de las esquinas a las que se aplican todos los contextos de los enlaces del ratón «Corner»
  así como el tamaño de la región del borde en la que se puede cambiar el tamaño con el ratón en cualquier dirección.</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="167"/>
         <source>Show a small indicator on top of the window when resizing or moving</source>
-        <translation>Mostrar un pequeño indicador sobre la ventana al cambiar su tamaño o moverla</translation>
+        <translation>Mostrar un pequeño indicador en la parte superior de la ventana al cambiar su tamaño o moverla</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="171"/>
@@ -234,7 +239,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
         <location filename="../../src/behaviour.cpp" line="187"/>
         <location filename="../../src/behaviour.cpp" line="191"/>
         <source>For full screen magnifier set to -1</source>
-        <translation>Para una lupa a pantalla completa, establecer en -1</translation>
+        <translation>Para una lupa de pantalla completa, establezca el valor en -1</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="195"/>
@@ -244,7 +249,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/behaviour.cpp" line="199"/>
         <source>Steps for changes on each call to &apos;ZoomIn&apos; or &apos;ZoomOut&apos;</source>
-        <translation>Incrementos de cambio en cada llamada a «ZoomIn» o «ZoomOut»</translation>
+        <translation>Incrementos para los cambios en cada llamada a «ZoomIn» o «ZoomOut»</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="203"/>
@@ -282,27 +287,27 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="36"/>
         <source>Right Alt (while pressed)</source>
-        <translation>Alt derecho (mientras se mantiene pulsado)</translation>
+        <translation>Alt derecha (mientras se mantiene pulsada)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="37"/>
         <source>Left Alt (while pressed)</source>
-        <translation>Alt izquierdo (mientras se mantiene pulsado)</translation>
+        <translation>Alt izquierda (mientras se mantiene pulsada)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="38"/>
         <source>Left Win (while pressed)</source>
-        <translation>Windows izquierda (mientras se mantiene pulsada)</translation>
+        <translation>Win izquierda (mientras se mantiene pulsada)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="39"/>
         <source>Right Win (while pressed)</source>
-        <translation>Windows derecha (mientras se mantiene pulsada)</translation>
+        <translation>Win derecha (mientras se mantiene pulsada)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="40"/>
         <source>Any Win (while pressed)</source>
-        <translation>Cualquier tecla Windows (mientras se mantiene pulsada)</translation>
+        <translation>Cualquier Win (mientras se mantiene pulsada)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="42"/>
@@ -317,17 +322,17 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="46"/>
         <source>Right Ctrl (while pressed)</source>
-        <translation>Ctrl derecho (mientras se mantiene pulsado)</translation>
+        <translation>Ctrl derecha (mientras se mantiene pulsada)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="47"/>
         <source>Right Alt</source>
-        <translation>Alt derecho</translation>
+        <translation>Alt derecha</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="48"/>
         <source>Left Alt</source>
-        <translation>Alt izquierdo</translation>
+        <translation>Alt izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="49"/>
@@ -342,17 +347,17 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="53"/>
         <source>Left Win to first layout; Right Win/Menu to second layout</source>
-        <translation>Windows izquierda para la primera distribución; Windows derecha/Menú para la segunda distribución</translation>
+        <translation>Win izquierda para la primera distribución; Win derecha/Menú para la segunda distribución</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="55"/>
         <source>Left Ctrl to first layout; Right Ctrl to second layout</source>
-        <translation>Ctrl izquierdo para la primera distribución; Ctrl derecho para la segunda distribución</translation>
+        <translation>Ctrl izquierda para la primera distribución; Ctrl derecha para la segunda distribución</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="57"/>
         <source>Both Alts together; AltGr alone chooses third level</source>
-        <translation>Ambas teclas Alt a la vez; AltGr solo selecciona el tercer nivel</translation>
+        <translation>Ambas teclas Alt a la vez; AltGr sola elige el tercer nivel</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="58"/>
@@ -362,17 +367,17 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="60"/>
         <source>Left Ctrl+Left Shift</source>
-        <translation>Ctrl izquierdo+Mayús izquierda</translation>
+        <translation>Ctrl izquierda+Mayús izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="62"/>
         <source>Right Ctrl+Right Shift</source>
-        <translation>Ctrl derecho+Mayús derecha</translation>
+        <translation>Ctrl derecha+Mayús derecha</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="64"/>
         <source>Left Ctrl+Left Shift chooses previous layout, Right Ctrl + Right Shift chooses next layout</source>
-        <translation>Ctrl izquierdo+Mayús izquierda selecciona la distribución anterior, Ctrl derecho + Mayús derecha selecciona la siguiente distribución</translation>
+        <translation>Ctrl izquierda+Mayús izquierda elige la distribución anterior; Ctrl derecha + Mayús derecha elige la siguiente distribución</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="65"/>
@@ -382,17 +387,17 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="66"/>
         <source>Left Alt+Left Ctrl</source>
-        <translation>Alt izquierdo+Ctrl izquierdo</translation>
+        <translation>Alt izquierda+Ctrl izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="68"/>
         <source>Right Alt+Right Ctrl</source>
-        <translation>Alt derecho+Ctrl derecho</translation>
+        <translation>Alt derecha+Ctrl derecha</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="70"/>
         <source>Left Ctrl+Left Alt chooses previous layout, Right Ctrl + Right Alt chooses next layout</source>
-        <translation>Ctrl izquierdo+Alt izquierdo selecciona la distribución anterior, Ctrl derecho + Alt derecho selecciona la siguiente distribución</translation>
+        <translation>Ctrl izquierda+Alt izquierda elige la distribución anterior; Ctrl derecha + Alt derecha elige la siguiente distribución</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="71"/>
@@ -402,17 +407,17 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="73"/>
         <source>Left Alt+Left Shift</source>
-        <translation>Alt izquierdo+Mayús izquierda</translation>
+        <translation>Alt izquierda+Mayús izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="75"/>
         <source>Right Alt+Right Shift</source>
-        <translation>Alt derecho+Mayús derecha</translation>
+        <translation>Alt derecha+Mayús derecha</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="77"/>
         <source>Left Alt+Left Shift chooses previous layout, Right Alt + Right Shift chooses next layout</source>
-        <translation>Alt izquierdo+Mayús izquierda selecciona la distribución anterior, Alt derecho + Mayús derecha selecciona la siguiente distribución</translation>
+        <translation>Alt izquierda+Mayús izquierda elige la distribución anterior; Alt derecha + Mayús derecha elige la siguiente distribución</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="78"/>
@@ -422,7 +427,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="79"/>
         <source>Left Win</source>
-        <translation>Windows izquierda</translation>
+        <translation>Win izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="80"/>
@@ -432,7 +437,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="81"/>
         <source>Win+Space</source>
-        <translation>Windows+Espacio</translation>
+        <translation>Win+Espacio</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="82"/>
@@ -442,7 +447,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="83"/>
         <source>Right Win</source>
-        <translation>Windows derecha</translation>
+        <translation>Win derecha</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="84"/>
@@ -457,12 +462,12 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="86"/>
         <source>Left Ctrl</source>
-        <translation>Ctrl izquierdo</translation>
+        <translation>Ctrl izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="87"/>
         <source>Right Ctrl</source>
-        <translation>Ctrl derecho</translation>
+        <translation>Ctrl derecha</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="88"/>
@@ -472,12 +477,12 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="90"/>
         <source>Ctrl+Left Win to first layout; Ctrl+Menu to second layout</source>
-        <translation>Ctrl+Windows izquierda para la primera distribución; Ctrl+Menú para la segunda distribución</translation>
+        <translation>Ctrl+Win izquierda para la primera distribución; Ctrl+Menú para la segunda distribución</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="91"/>
         <source>Left Ctrl+Left Win</source>
-        <translation>Ctrl izquierdo+Windows izquierda</translation>
+        <translation>Ctrl izquierda+Win izquierda</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="110"/>
@@ -492,7 +497,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="123"/>
         <source>Delay before keypresses are repeated</source>
-        <translation>Retardo antes de repetir las pulsaciones de teclas</translation>
+        <translation>Retraso antes de que se repitan las pulsaciones de teclas</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="128"/>
@@ -558,32 +563,32 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/mouse.cpp" line="14"/>
         <source>Define Motion curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir curva de movimiento</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="15"/>
         <source>Define Scroll curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir curva de desplazamiento</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="16"/>
         <source>Define Fallback curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Definir curva alternativa</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="77"/>
         <source>Flat</source>
-        <translation>Plano</translation>
+        <translation>Plana</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="78"/>
         <source>Adaptive</source>
-        <translation>Adaptativo</translation>
+        <translation>Adaptativa</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="79"/>
         <source>Custom</source>
-        <translation type="unfinished"></translation>
+        <translation>Personalizada</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="98"/>
@@ -609,7 +614,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/mouse.cpp" line="154"/>
         <source>Clickfinger</source>
-        <translation>Por dedos</translation>
+        <translation>Clic con dedos</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="170"/>
@@ -752,7 +757,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/appearance.ui" line="64"/>
         <source>Window Drop Shadows</source>
-        <translation>Sombras de ventanas</translation>
+        <translation>Sombras de las ventanas</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="76"/>
@@ -772,7 +777,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/appearance.ui" line="112"/>
         <source>Corner radius</source>
-        <translation>Radio de las esquinas</translation>
+        <translation>Radio de esquina</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="146"/>
@@ -787,7 +792,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/appearance.ui" line="133"/>
         <source>Maximized decoration</source>
-        <translation>Decoración maximizada</translation>
+        <translation>Decoración de ventanas maximizadas</translation>
     </message>
 </context>
 <context>
@@ -839,12 +844,12 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/behaviour.ui" line="90"/>
         <source>Focus</source>
-        <translation>Enfoque</translation>
+        <translation>Foco</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="169"/>
         <source>Delay</source>
-        <translation>Retraso</translation>
+        <translation>Retardo</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="176"/>
@@ -865,7 +870,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/behaviour.ui" line="222"/>
         <source>Notify applications of tiled state </source>
-        <translation>Notificar a las aplicaciones sobre el estado de mosaico </translation>
+        <translation>Notificar a las aplicaciones el estado de mosaico </translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="232"/>
@@ -890,12 +895,12 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/behaviour.ui" line="261"/>
         <source>Screen edge strength</source>
-        <translation>Resistencia al borde de la pantalla</translation>
+        <translation>Fuerza del borde de la pantalla</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="285"/>
         <source>Window edge strength</source>
-        <translation>Resistencia al borde de la ventana</translation>
+        <translation>Fuerza del borde de la ventana</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="302"/>
@@ -915,7 +920,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/behaviour.ui" line="372"/>
         <source>Grab thickness</source>
-        <translation>Grosor del área de arrastre</translation>
+        <translation>Grosor del agarre</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="396"/>
@@ -963,7 +968,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.ui" line="35"/>
         <source>Repeat rate</source>
-        <translation>Frecuencia de repetición</translation>
+        <translation>Velocidad de repetición</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="52"/>
@@ -998,7 +1003,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/keyboard.ui" line="127"/>
         <source>Remove</source>
-        <translation>Quitar</translation>
+        <translation>Eliminar</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="136"/>
@@ -1066,12 +1071,12 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/mouse.ui" line="154"/>
         <source>Custom acceleration curves</source>
-        <translation type="unfinished"></translation>
+        <translation>Curvas de aceleración personalizadas</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="160"/>
         <source>Undefined Motion and Scroll curves use Fallback. If Fallback is undefined, unspecified movement types have no acceleration.</source>
-        <translation type="unfinished"></translation>
+        <translation>Las curvas de movimiento y desplazamiento no definidas usan la curva alternativa. Si esta tampoco está definida, los tipos de movimiento no especificados no tendrán aceleración.</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="255"/>
@@ -1081,7 +1086,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/mouse.ui" line="278"/>
         <source>Drag lock</source>
-        <translation>Bloqueo de arrastre</translation>
+        <translation>Bloqueo del arrastre</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="292"/>
@@ -1129,12 +1134,12 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/template.ui" line="38"/>
         <source>ComboBox Test</source>
-        <translation type="unfinished"></translation>
+        <translation>Prueba de ComboBox</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="61"/>
         <source>ComboBox Test2</source>
-        <translation type="unfinished"></translation>
+        <translation>Prueba de ComboBox2</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="75"/>
@@ -1144,22 +1149,22 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/template.ui" line="87"/>
         <source>Enable something special</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar algo especial</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="115"/>
         <source>Indented checkbox (state depends on parent)</source>
-        <translation type="unfinished"></translation>
+        <translation>Casilla de verificación con sangría (el estado depende del elemento principal)</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="122"/>
         <source>QCheckBox3</source>
-        <translation type="unfinished"></translation>
+        <translation>QCheckBox3</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="129"/>
         <source>QCheckBox4</source>
-        <translation type="unfinished"></translation>
+        <translation>QCheckBox4</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="140"/>
