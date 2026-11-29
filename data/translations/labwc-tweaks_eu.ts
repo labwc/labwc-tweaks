@@ -6,32 +6,32 @@
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="29"/>
         <source>Positive spacing between input-speed samples.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sarrera-abiaduraren laginen arteko tarte positiboa.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="30"/>
         <source>Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Urratsa</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="33"/>
         <source>2 to 32 non-negative output speeds, separated by spaces. Labwc interpolates between samples and extrapolates beyond the last two.</source>
-        <translation type="unfinished"></translation>
+        <translation>2 eta 32 bitarteko irteera-abiadura ez-negatiboak, zuriunez bereizita. Labwc laginen artean interpolatzen du, eta azken bi laginetatik harago estrapolatzen du.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="35"/>
         <source>Points</source>
-        <translation type="unfinished"></translation>
+        <translation>Puntuak</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="72"/>
         <source>Step must be a positive, finite number.</source>
-        <translation type="unfinished"></translation>
+        <translation>Urratsak zenbaki positibo eta finitu bat izan behar du.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="75"/>
         <source>Enter 2 to 32 finite, non-negative numbers separated by spaces.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sartu 2 eta 32 bitarteko zenbaki finitu eta ez-negatiboak, zuriunez bereizita.</translation>
     </message>
 </context>
 <context>
@@ -39,37 +39,37 @@
     <message>
         <location filename="../../src/appearance.cpp" line="29"/>
         <source>Radius of server side decoration top corners</source>
-        <translation>Zerbitzariaren aldeko apainketaren goiko izkinetako erradioa</translation>
+        <translation>Zerbitzariaren aldeko dekorazioaren goiko izkinen erradioa</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="34"/>
         <source>Render drop-shadows behind windows</source>
-        <translation>Leihoen atzean sortzen diren itzalak aplikatu</translation>
+        <translation>Leihoen atzean itzalak errendatu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="39"/>
         <source>Render drop-shadows behind tiled windows</source>
-        <translation>Errendatu itzalak mosaiko-leihoen atzean</translation>
+        <translation>Mosaiko-leihoen atzean itzalak errendatu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="53"/>
         <source>Specify decorations for xdg-shell windows</source>
-        <translation>Xdg-shell leihoentzako apaingarriak zehaztu</translation>
+        <translation>Zehaztu xdg-shell leihoen dekorazioak</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="57"/>
         <source>Server Side Decoration (SSD)</source>
-        <translation>Zerbitzariaren aldeko apaingarria (SSD)</translation>
+        <translation>Zerbitzari-aldeko apaingarria (SSD)</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="59"/>
         <source>Client Side Decoration (CSD)</source>
-        <translation>Bezeroaren aldeko apaingarria (CSD)</translation>
+        <translation>Bezero-aldeko apaingarria (CSD)</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="74"/>
         <source>Show server side decorations on maximized windows</source>
-        <translation>Erakutsi zerbitzariaren aldeko apaingarriak maximizatutako leihoetan</translation>
+        <translation>Erakutsi zerbitzari-aldeko apaingarriak maximizatutako leihoetan</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="77"/>
@@ -117,17 +117,17 @@
     <message>
         <location filename="../../src/behaviour.cpp" line="50"/>
         <source>Requires cursor movement if followMouse is enabled</source>
-        <translation>Kurtsorearen mugimendua behar du followMouse gaituta badago</translation>
+        <translation>Kurtsorea mugitzea beharrezkoa da followMouse gaituta badago</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="69"/>
         <source>Delay before raising the window</source>
-        <translation>Leihoa aurrera ekarri aurreko atzerapena</translation>
+        <translation>Leihoa goratzeko atzerapena</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="83"/>
         <source>Distance between windows and output edges when using movement actions</source>
-        <translation>Leihoen eta irteeren ertzen arteko distantzia mugitzeko ekintzak erabiltzean</translation>
+        <translation>Leihoen eta pantailaren ertzen arteko distantzia mugimendu-ekintzak erabiltzean</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="88"/>
@@ -137,7 +137,7 @@
     <message>
         <location filename="../../src/behaviour.cpp" line="93"/>
         <source>Show an overlay when snapping a window to an output edge</source>
-        <translation>Erakutsi gainjartze bat leiho bat irteera-ertz batera atxikitzean</translation>
+        <translation>Erakutsi gainjartze bat leiho bat irteera baten ertzera atxikitzean</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="105"/>
@@ -164,19 +164,19 @@
     <message>
         <location filename="../../src/behaviour.cpp" line="136"/>
         <source>Movement of cursor required for a tiled or maximized window to be moved</source>
-        <translation>Kurtsorea mugitu behar da mosaikoan edo maximizatuta dagoen leiho bat mugitzeko</translation>
+        <translation>Kurtsorea mugitzea beharrezkoa da mosaikoan jarritako edo maximizatutako leiho bat mugitzeko</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="159"/>
         <source>Specify the thickness of border grab areas for the
 purposes of resizing windows</source>
-        <translation>Zehaztu leihoen tamaina aldatzeko
-ertzari heltzeko eremuen lodiera</translation>
+        <translation>Zehaztu leihoen tamaina aldatzeko erabiltzen diren
+ertz-heldulekuen eremuen lodiera</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="58"/>
         <source>Raise window to front when focused</source>
-        <translation>Ekarri leihoa aurrera fokuratzean</translation>
+        <translation>Fokuratzean leihoa aurreko planora ekarri</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="98"/>
@@ -187,74 +187,74 @@ ertzari heltzeko eremuen lodiera</translation>
         <location filename="../../src/behaviour.cpp" line="102"/>
         <source>Snapping windows can trigger corresponding
 tiling events for native Wayland applications</source>
-        <translation>Leihoak atxikitzeak dagozkien
-mosaiko-gertaerak abiaraz ditzake Wayland jatorrizko aplikazioetan</translation>
+        <translation>Leihoak atxikitzeak dagozkion
+tilakatze-gertaerak sor ditzake Wayland jatorrizko aplikazioetan</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="126"/>
         <source>Resist interactive moves and resizes of a window
  across screen edges</source>
-        <translation>Eragotzi leiho baten mugimendu eta tamaina-aldaketa interaktiboak
-pantaila-ertzak zeharkatzean</translation>
+        <translation>Egin aurre leiho bat pantaila-ertzetatik
+gurutzatzean mugitzean eta tamaina aldatzean</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="131"/>
         <source>Resist interactive moves and resizes of a window
  across the edges of any other window</source>
-        <translation>Eragotzi leiho baten mugimendu eta tamaina-aldaketa interaktiboak
-beste edozein leihoren ertzak zeharkatzean</translation>
+        <translation>Egin aurre leiho bat beste edozein leihoren ertzetatik
+gurutzatzean mugitzean eta tamaina aldatzean</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="141"/>
         <source>One-dimensional movement of cursor required for
 a vertically or horizontally maximized window to be moved</source>
-        <translation>Kurtsorearen dimentsio bakarreko mugimendua behar da
-bertikalki edo horizontalki maximizatutako leiho bat mugitzeko</translation>
+        <translation>Kurtsorea dimentsio bakarrean mugitu behar da leiho
+bertikalki edo horizontalki maximizatua mugitu ahal izateko</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="146"/>
         <source>Application redraws its contents while resizing.
 If disabled, an outlined rectangle is shown</source>
-        <translation>Aplikazioak edukia berriro marrazten du tamaina aldatzean.
-Desgaituta badago, laukizuzen baten ingerada erakusten da</translation>
+        <translation>Aplikazioak tamainaz aldatzean berriro marrazten du edukia.
+Desgaituta badago, laukizuzen baten ingerada agertzen da</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="153"/>
         <source>Size of corner regions to which all &apos;Corner&apos; mousebinds contexts apply
  as well size of border region for which mouse resizing will apply in any direction.</source>
-        <translation>«Corner» sagu-loturen testuinguru guztiei aplikatzen zaien izkinetako eskualdeen tamaina,
-baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskualdearen tamaina ere.</translation>
+        <translation>&apos;Corner&apos; sagu-loturen testuinguru guztiei aplikatzen zaien izkina-eremuen tamaina,
+ eta tamainaz aldatzean edozein norabidetan aplikatzen den ertz-eremuaren tamaina.</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="167"/>
         <source>Show a small indicator on top of the window when resizing or moving</source>
-        <translation>Erakutsi adierazle txiki bat leihoaren gainean tamaina aldatzean edo mugitzean</translation>
+        <translation>Erakutsi adierazle txiki bat leihoaren gainean, tamainaz aldatzean edo mugitzean</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="171"/>
         <source>Nonpixel</source>
-        <translation>Pixelik gabe</translation>
+        <translation>Ez-pixeletan</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="187"/>
         <location filename="../../src/behaviour.cpp" line="191"/>
         <source>For full screen magnifier set to -1</source>
-        <translation>Pantaila osoko handigailurako, ezarri -1 balioa</translation>
+        <translation>Pantaila osoko lupa erabiltzeko, ezarri -1</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="195"/>
         <source>Initial number of times by which magnified image is scaled</source>
-        <translation>Irudi handitua eskalatzeko hasierako biderkatzaile kopurua</translation>
+        <translation>Handitutako irudiari hasieran aplikatzen zaion eskalatze-kopurua</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="199"/>
         <source>Steps for changes on each call to &apos;ZoomIn&apos; or &apos;ZoomOut&apos;</source>
-        <translation>Aldaketa-urratsak «ZoomIn» edo «ZoomOut» dei bakoitzean</translation>
+        <translation>&apos;ZoomIn&apos; edo &apos;ZoomOut&apos; dei bakoitzean aldaketak egiteko urratsak</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="203"/>
         <source>Apply a bilinear filter to the magnified image</source>
-        <translation>Aplikatu iragazki bilineala irudi handiari</translation>
+        <translation>Aplikatu iragazki bilineala handitutako irudiari</translation>
     </message>
 </context>
 <context>
@@ -262,27 +262,27 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="31"/>
         <source>Shift+Caps Lock</source>
-        <translation>Shift+Caps Lock</translation>
+        <translation>Maius+Blok Maius</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="32"/>
         <source>Alt+Caps Lock</source>
-        <translation>Alt+Caps Lock</translation>
+        <translation>Alt+Blok Maius</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="33"/>
         <source>Both Shifts together</source>
-        <translation>Bi Shift-ak batera</translation>
+        <translation>Bi Maius teklak batera</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="34"/>
         <source>Both Alts together</source>
-        <translation>Bi Alt-ak batera</translation>
+        <translation>Bi Alt teklak batera</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="35"/>
         <source>Both Ctrls together</source>
-        <translation>Bi Ctrl-ak batera</translation>
+        <translation>Bi Ktrl teklak batera</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="36"/>
@@ -312,12 +312,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="42"/>
         <source>Menu (while pressed), Shift+Menu for Menu</source>
-        <translation>Menua (sakatuta dagoen bitartean), Shift+Menu Menurako</translation>
+        <translation>Menu (sakatuta dagoen bitartean), Shift+Menu Menu egiteko</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="44"/>
         <source>Caps Lock (while pressed), Alt+Caps Lock for the original Caps Lock action</source>
-        <translation>Caps Lock (sakatuta dagoen bitartean), Alt+Caps Lock jatorrizko Caps Lock ekintzarako</translation>
+        <translation>Caps Lock (sakatuta dagoen bitartean), Alt+Caps Lock jatorrizko Caps Lock ekintza egiteko</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="46"/>
@@ -342,22 +342,22 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="51"/>
         <source>Caps Lock to first layout; Shift+Caps Lock to second layout</source>
-        <translation>Caps Lock lehen diseinurako; Shift+Caps Lock bigarren diseinurako</translation>
+        <translation>Caps Lock lehen diseinura; Shift+Caps Lock bigarren diseinura</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="53"/>
         <source>Left Win to first layout; Right Win/Menu to second layout</source>
-        <translation>Ezkerreko Win lehen diseinurako; Eskuineko Win/Menu bigarren diseinurako</translation>
+        <translation>Ezkerreko Win lehen diseinura; Eskuineko Win/Menu bigarren diseinura</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="55"/>
         <source>Left Ctrl to first layout; Right Ctrl to second layout</source>
-        <translation>Ezkerreko Ctrl lehen diseinurako; Eskuineko Ctrl bigarren diseinurako</translation>
+        <translation>Ezkerreko Ctrl lehen diseinura; Eskuineko Ctrl bigarren diseinura</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="57"/>
         <source>Both Alts together; AltGr alone chooses third level</source>
-        <translation>Bi Alt-ak batera; AltGr-ek bakarrik hirugarren maila hautatzen du</translation>
+        <translation>Bi Altak batera; AltGr bakarrik hirugarren maila hautatzeko</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="58"/>
@@ -377,7 +377,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="64"/>
         <source>Left Ctrl+Left Shift chooses previous layout, Right Ctrl + Right Shift chooses next layout</source>
-        <translation>Ezkerreko Ctrl+Ezkerreko Shift-ek aurreko diseinua hautatzen du, Eskuineko Ctrl + Eskuineko Shift-ek hurrengoa</translation>
+        <translation>Ezkerreko Ctrl+Ezkerreko Shift aurreko diseinua hautatzeko, Eskuineko Ctrl + Eskuineko Shift hurrengo diseinua hautatzeko</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="65"/>
@@ -397,7 +397,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="70"/>
         <source>Left Ctrl+Left Alt chooses previous layout, Right Ctrl + Right Alt chooses next layout</source>
-        <translation>Ezkerreko Ctrl+Ezkerreko Alt-ek aurreko diseinua hautatzen du, Eskuineko Ctrl + Eskuineko Alt-ek hurrengoa</translation>
+        <translation>Ezkerreko Ctrl+Ezkerreko Alt aurreko diseinua hautatzeko, Eskuineko Ctrl + Eskuineko Alt hurrengo diseinua hautatzeko</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="71"/>
@@ -417,12 +417,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="77"/>
         <source>Left Alt+Left Shift chooses previous layout, Right Alt + Right Shift chooses next layout</source>
-        <translation>Ezkerreko Alt+Ezkerreko Shift-ek aurreko diseinua hautatzen du, Eskuineko Alt + Eskuineko Shift-ek hurrengoa</translation>
+        <translation>Ezkerreko Alt+Ezkerreko Shift aurreko diseinua hautatzeko, Eskuineko Alt + Eskuineko Shift hurrengo diseinua hautatzeko</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="78"/>
         <source>Menu</source>
-        <translation>Menua</translation>
+        <translation>Menu</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="79"/>
@@ -432,17 +432,17 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="80"/>
         <source>Alt+Space</source>
-        <translation>Alt+Zuriune</translation>
+        <translation>Alt+Space</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="81"/>
         <source>Win+Space</source>
-        <translation>Win+Zuriune</translation>
+        <translation>Win+Space</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="82"/>
         <source>Ctrl+Space</source>
-        <translation>Ctrl+Zuriune</translation>
+        <translation>Ctrl+Space</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="83"/>
@@ -477,7 +477,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="90"/>
         <source>Ctrl+Left Win to first layout; Ctrl+Menu to second layout</source>
-        <translation>Ctrl+Ezkerreko Win lehen diseinurako; Ctrl+Menua bigarren diseinurako</translation>
+        <translation>Ctrl+Ezkerreko Win lehen diseinura; Ctrl+Menu bigarren diseinura</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="91"/>
@@ -492,22 +492,22 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="118"/>
         <source>Rate at which keypresses are repeated per second</source>
-        <translation>Teklak sakatzean errepikapen-maiztasuna segundoko</translation>
+        <translation>Segundo bakoitzeko tekla-sakatzearen errepikapen-maiztasuna</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="123"/>
         <source>Delay before keypresses are repeated</source>
-        <translation>Teklen errepikapenaren aurreko atzerapena</translation>
+        <translation>Tekla-sakatzearen errepikapenen aurreko atzerapena</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="128"/>
         <source>Enable Num Lock when recognizing a new keyboard</source>
-        <translation>Gaitu Num Lock teklatu berri bat hautematean</translation>
+        <translation>Gaitu Num Lock teklatu berri bat hautematen denean</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="132"/>
         <source>Key combination to switch keyboard layout</source>
-        <translation>Tekla-konbinazioa teklatu-diseinua aldatzeko</translation>
+        <translation>Teklatuaren diseinua aldatzeko tekla-konbinazioa</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="148"/>
@@ -522,7 +522,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.cpp" line="164"/>
         <source>Select key combination</source>
-        <translation>Hautatu tekla-konbinazioa</translation>
+        <translation>Aukeratu tekla-konbinazioa</translation>
     </message>
 </context>
 <context>
@@ -540,7 +540,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/maindialog.cpp" line="56"/>
         <source>Mouse &amp; Touchpad</source>
-        <translation>Sagua eta Ukipen-panela</translation>
+        <translation>Sagua eta ukipen-panela</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="60"/>
@@ -563,17 +563,17 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.cpp" line="14"/>
         <source>Define Motion curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Mugimendu-kurba definitu</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="15"/>
         <source>Define Scroll curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Korritze-kurba definitu</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="16"/>
         <source>Define Fallback curve</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordezko kurba definitu</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="77"/>
@@ -583,22 +583,22 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.cpp" line="78"/>
         <source>Adaptive</source>
-        <translation>Moldagarria</translation>
+        <translation>Egokitzailea</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="79"/>
         <source>Custom</source>
-        <translation type="unfinished"></translation>
+        <translation>Pertsonalizatua</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="98"/>
         <source>left-right-middle</source>
-        <translation>ezker-eskuin-erdiko</translation>
+        <translation>ezkerra-eskuina-erdikoa</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="99"/>
         <source>left-middle-right</source>
-        <translation>ezker-erdiko-eskuin</translation>
+        <translation>ezkerra-erdikoa-eskuina</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="152"/>
@@ -614,7 +614,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.cpp" line="154"/>
         <source>Clickfinger</source>
-        <translation>Klik-hatza</translation>
+        <translation>Hatz bidezko klik</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="170"/>
@@ -629,7 +629,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.cpp" line="172"/>
         <source>On Button</source>
-        <translation>Botoian</translation>
+        <translation>Botoia sakatzean</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="194"/>
@@ -639,7 +639,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.cpp" line="196"/>
         <source>Disable with external mouse</source>
-        <translation>Desgaitu kanpoko saguarekin</translation>
+        <translation>Desgaitu kanpoko sagua konektatzean</translation>
     </message>
 </context>
 <context>
@@ -647,12 +647,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/main.cpp" line="56"/>
         <source>Error loading </source>
-        <translation>Errorea kargatzean </translation>
+        <translation>Kargatze-errorea </translation>
     </message>
     <message>
         <location filename="../../src/main.cpp" line="58"/>
         <source>Run labwc-tweaks from a terminal to view error messages</source>
-        <translation>Exekutatu labwc-tweaks terminal batetik errore-mezuak ikusteko</translation>
+        <translation>Exekutatu labwc-tweaks terminaletik errore-mezuak ikusteko</translation>
     </message>
 </context>
 <context>
@@ -670,17 +670,17 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/touchscreen.cpp" line="25"/>
         <source>Left</source>
-        <translation>Ezkerra</translation>
+        <translation>Ezkerrean</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.cpp" line="26"/>
         <source>Right</source>
-        <translation>Eskuina</translation>
+        <translation>Eskuinean</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.cpp" line="27"/>
         <source>Inverted</source>
-        <translation>Alderantzizkoa</translation>
+        <translation>Alderantzikatua</translation>
     </message>
 </context>
 <context>
@@ -704,7 +704,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/about.ui" line="73"/>
         <source>Native language support</source>
-        <translation>Jatorrizko hizkuntza-euskarria</translation>
+        <translation>Hizkuntza natiboen euskarria</translation>
     </message>
     <message>
         <location filename="../../src/about.ui" line="87"/>
@@ -714,7 +714,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/about.ui" line="101"/>
         <source>Icon support with libsfdo</source>
-        <translation>Ikonoen euskarria libsfdo-rekin</translation>
+        <translation>Ikonoen euskarria libsfdo erabiliz</translation>
     </message>
     <message>
         <location filename="../../src/about.ui" line="115"/>
@@ -757,7 +757,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/appearance.ui" line="64"/>
         <source>Window Drop Shadows</source>
-        <translation>Leihoen itzalak</translation>
+        <translation>Leihoen itzal proiektatuak</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="76"/>
@@ -772,7 +772,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/appearance.ui" line="100"/>
         <source>Titlebar</source>
-        <translation>Izenburu-barra</translation>
+        <translation>Titulu-barra</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="112"/>
@@ -787,12 +787,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/appearance.ui" line="158"/>
         <source>Decoration mode</source>
-        <translation>Apaingarri-modua</translation>
+        <translation>Dekorazio-modua</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="133"/>
         <source>Maximized decoration</source>
-        <translation>Maximizatutako leihoaren apaingarria</translation>
+        <translation>Maximizatutako leihoen apaingarriak</translation>
     </message>
 </context>
 <context>
@@ -800,7 +800,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/behaviour.ui" line="102"/>
         <source>Focus follows mouse</source>
-        <translation>Fokuak saguari jarraitzen dio</translation>
+        <translation>Fokua saguari jarraitzen dio</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="129"/>
@@ -810,7 +810,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/behaviour.ui" line="149"/>
         <source>Raise on focus</source>
-        <translation>Ekarri aurrera fokuratzean</translation>
+        <translation>Fokuratzean aurreko planora ekarri</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="57"/>
@@ -859,18 +859,18 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/behaviour.ui" line="189"/>
         <source>Window Snapping</source>
-        <translation>Leihoen atxikitzea</translation>
+        <translation>Leihoak atxikitzea</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="201"/>
         <location filename="../../src/behaviour.ui" line="351"/>
         <source>Corner range</source>
-        <translation>Izkinaren barrutia</translation>
+        <translation>Izkinaren irismena</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="222"/>
         <source>Notify applications of tiled state </source>
-        <translation>Jakinarazi aplikazioei leihoaren mosaiko-egoera</translation>
+        <translation>Aplikazioei mosaiko-egoeraren berri eman </translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="232"/>
@@ -905,12 +905,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/behaviour.ui" line="302"/>
         <source>Threshold to unsnap</source>
-        <translation>Atxikimendua kentzeko atalasea</translation>
+        <translation>Atxikipena askatzeko atalasea</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="316"/>
         <source>Threshold to unmaximize</source>
-        <translation>Maximizazioa kentzeko atalasea</translation>
+        <translation>Maximizatzea desegiteko atalasea</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="339"/>
@@ -920,7 +920,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/behaviour.ui" line="372"/>
         <source>Grab thickness</source>
-        <translation>Heltze-eremuaren lodiera</translation>
+        <translation>Harrapatzeko lodiera</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="396"/>
@@ -930,12 +930,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/behaviour.ui" line="386"/>
         <source>Show popup</source>
-        <translation>Erakutsi laster-leihoa</translation>
+        <translation>Erakutsi popup-a</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="406"/>
         <source>Magnifier</source>
-        <translation>Handigailua</translation>
+        <translation>Lupa</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="418"/>
@@ -983,7 +983,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.ui" line="72"/>
         <source>Num lock</source>
-        <translation>Num Lock</translation>
+        <translation>Blok numerikoa</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="79"/>
@@ -993,7 +993,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/keyboard.ui" line="90"/>
         <source>Keyboard Layout</source>
-        <translation>Teklatu-diseinua</translation>
+        <translation>Teklatuaren diseinua</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="120"/>
@@ -1041,7 +1041,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.ui" line="205"/>
         <source>Tap button map</source>
-        <translation>Ukimen-botoien mapa</translation>
+        <translation>Ukitu bidezko klikaren botoi-mapa</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="23"/>
@@ -1061,22 +1061,22 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.ui" line="66"/>
         <source>Pointer General</source>
-        <translation>Erakuslearen ezarpen orokorrak</translation>
+        <translation>Erakuslea: Orokorra</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="144"/>
         <source>Left handed mode</source>
-        <translation>Ezkerreko eskuarentzako modua</translation>
+        <translation>Ezkerrekoentzako modua</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="154"/>
         <source>Custom acceleration curves</source>
-        <translation type="unfinished"></translation>
+        <translation>Azelerazio-kurba pertsonalizatuak</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="160"/>
         <source>Undefined Motion and Scroll curves use Fallback. If Fallback is undefined, unspecified movement types have no acceleration.</source>
-        <translation type="unfinished"></translation>
+        <translation>Definitu gabeko mugimendu- eta korritze-kurbek Ordezkoa erabiltzen dute. Ordezkoa definitu gabe badago, zehaztu gabeko mugimendu motek ez dute azeleraziorik.</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="255"/>
@@ -1091,7 +1091,7 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/mouse.ui" line="292"/>
         <source>Three finger drag</source>
-        <translation>Hiru hatzekin arrastatu</translation>
+        <translation>Hiru hatzekin arrastatzea</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="299"/>
@@ -1134,12 +1134,12 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/template.ui" line="38"/>
         <source>ComboBox Test</source>
-        <translation type="unfinished"></translation>
+        <translation>Konbo-kutxaren proba</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="61"/>
         <source>ComboBox Test2</source>
-        <translation type="unfinished"></translation>
+        <translation>Konbo-kutxaren proba 2</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="75"/>
@@ -1149,22 +1149,22 @@ baita saguaren tamaina-aldaketa edozein norabidetan aplikatuko zaion ertz-eskual
     <message>
         <location filename="../../src/template.ui" line="87"/>
         <source>Enable something special</source>
-        <translation type="unfinished"></translation>
+        <translation>Gaitu zerbait berezia</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="115"/>
         <source>Indented checkbox (state depends on parent)</source>
-        <translation type="unfinished"></translation>
+        <translation>Koska duen kontrol-laukia (egoera gurasoaren araberakoa da)</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="122"/>
         <source>QCheckBox3</source>
-        <translation type="unfinished"></translation>
+        <translation>QCheckBox3</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="129"/>
         <source>QCheckBox4</source>
-        <translation type="unfinished"></translation>
+        <translation>QCheckBox4</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="140"/>
