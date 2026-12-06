@@ -1129,7 +1129,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/template.ui" line="24"/>
         <source>GroupBox0</source>
-        <translation type="unfinished"></translation>
+        <translation>GroupBox0</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="38"/>
@@ -1144,7 +1144,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/template.ui" line="75"/>
         <source>GroupBox1</source>
-        <translation type="unfinished"></translation>
+        <translation>GroupBox1</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="87"/>
@@ -1169,7 +1169,7 @@ Si se desactiva, se muestra un rectángulo delineado</translation>
     <message>
         <location filename="../../src/template.ui" line="140"/>
         <source>GroupBox2</source>
-        <translation type="unfinished"></translation>
+        <translation>GroupBox2</translation>
     </message>
 </context>
 <context>
