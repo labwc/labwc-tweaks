@@ -144,8 +144,8 @@ add_test(NAME t1003 COMMAND t1003)
 
 add_executable(t1004 tests/t1004-curve-settings.cpp tests/tap.cpp
     src/accel-curve.cpp src/accel-curve-editor.cpp src/accel-curve-editor.h
-    src/settings.cpp src/setting.cpp src/environment.cpp
-    src/xml.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+    src/libinput-devices.cpp src/settings.cpp src/setting.cpp src/environment.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
 target_link_libraries(t1004 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
 target_include_directories(t1004 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
 add_test(NAME t1004 COMMAND t1004)

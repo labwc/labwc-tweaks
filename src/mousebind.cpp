@@ -255,6 +255,24 @@ void saveMousebinds(MousebindsConfig &config, QVector<void *> &deletedNodes)
             entry.dirty = false;
         }
     }
+
+    for (xmlNode *node = mouseNode->children; node;) {
+        xmlNode *next = node->next;
+        if (isElementNamed(node, "context")) {
+            bool hasChildElement = false;
+            for (xmlNode *child = node->children; child; child = child->next) {
+                if (child->type == XML_ELEMENT_NODE) {
+                    hasChildElement = true;
+                    break;
+                }
+            }
+            if (!hasChildElement) {
+                xmlUnlinkNode(node);
+                xmlFreeNode(node);
+            }
+        }
+        node = next;
+    }
 }
 
 QString formatMousebindActionName(const MousebindEntry &entry)

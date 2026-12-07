@@ -69,11 +69,15 @@ void Shortcuts::onApply()
 
 int Shortcuts::selectedSourceRow() const
 {
-    const QModelIndex proxyIndex = ui->shortcutsView->currentIndex();
-    if (!proxyIndex.isValid()) {
+    QItemSelectionModel *sel = ui->shortcutsView->selectionModel();
+    if (!sel) {
         return -1;
     }
-    const QModelIndex sourceIndex = m_proxy->mapToSource(proxyIndex);
+    const QModelIndexList rows = sel->selectedRows();
+    if (rows.isEmpty()) {
+        return -1;
+    }
+    const QModelIndex sourceIndex = m_proxy->mapToSource(rows.first());
     return sourceIndex.isValid() ? sourceIndex.row() : -1;
 }
 

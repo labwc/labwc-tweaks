@@ -59,7 +59,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(21);
+    plan(22);
 
     ok1(xml_init(filename));
     Mousebinds page;
@@ -115,6 +115,9 @@ int main(int argc, char *argv[])
     saveMousebinds(cfg, deleted); // idempotency
     xml_save();
     xml_finish();
+
+    const std::string saved2 = readFile(filename);
+    ok1(saved2.find("name=\"Root\"") == std::string::npos);
 
     ok1(xml_init(filename));
     MousebindsConfig reloaded = loadMousebinds();

@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-only
 #include "accel-curve-editor.h"
 #include "accel-curve.h"
+#include "libinput-devices.h"
 #include "settings.h"
 #include "xml.h"
 #include <QFormLayout>
@@ -10,7 +11,7 @@
 #include <QVBoxLayout>
 
 AccelCurveEditor::AccelCurveEditor(const QString &name, const QString &title, QWidget *parent)
-    : QWidget(parent), m_path("/labwc_config/libinput/device/" + name)
+    : QWidget(parent), m_name(name), m_path("/labwc_config/libinput/device/" + name)
 {
     setObjectName(name);
     auto layout = new QVBoxLayout(this);
@@ -45,11 +46,18 @@ AccelCurveEditor::AccelCurveEditor(const QString &name, const QString &title, QW
 
 void AccelCurveEditor::activate()
 {
-    settingsAddXmlStr(m_path + "/step", "");
-    settingsAddXmlStr(m_path + "/points", "");
-    m_wasDefined = xml_node_exists(m_path.toStdString().c_str());
-    m_originalStep = m_wasDefined ? getStr(m_path + "/step") : "1";
-    m_originalPoints = m_wasDefined ? getStr(m_path + "/points") : "0 1";
+    if (hasMultipleLibinputDevices()) {
+        const AccelCurveData data = loadDefaultAccelCurve(m_name);
+        m_wasDefined = data.defined;
+        m_originalStep = m_wasDefined ? data.step : QStringLiteral("1");
+        m_originalPoints = m_wasDefined ? data.points : QStringLiteral("0 1");
+    } else {
+        settingsAddXmlStr(m_path + "/step", "");
+        settingsAddXmlStr(m_path + "/points", "");
+        m_wasDefined = xml_node_exists(m_path.toStdString().c_str());
+        m_originalStep = m_wasDefined ? getStr(m_path + "/step") : "1";
+        m_originalPoints = m_wasDefined ? getStr(m_path + "/points") : "0 1";
+    }
     m_step->setText(m_originalStep);
     m_points->setText(m_originalPoints);
     m_defined->setChecked(m_wasDefined);
@@ -96,12 +104,16 @@ void AccelCurveEditor::onApply()
 
     // Leave untouched curves alone. Write edited curves as child elements, without
     // retaining stale attributes or duplicate fields from the previous form.
-    settingsRemoveXml(m_path);
-    settingsAddXmlStr(m_path + "/step", "");
-    settingsAddXmlStr(m_path + "/points", "");
-    if (defined) {
-        setStr(m_path + "/step", m_step->text());
-        setStr(m_path + "/points", m_points->text());
+    if (hasMultipleLibinputDevices()) {
+        saveDefaultAccelCurve(m_name, defined, m_step->text(), m_points->text());
+    } else {
+        settingsRemoveXml(m_path);
+        settingsAddXmlStr(m_path + "/step", "");
+        settingsAddXmlStr(m_path + "/points", "");
+        if (defined) {
+            setStr(m_path + "/step", m_step->text());
+            setStr(m_path + "/points", m_points->text());
+        }
     }
     m_wasDefined = defined;
     m_originalStep = m_step->text();
