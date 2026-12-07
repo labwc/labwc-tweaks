@@ -11,6 +11,7 @@
 #include "appearance.h"
 #include "behaviour.h"
 #include "mouse.h"
+#include "mousebinds.h"
 #include "keyboard.h"
 #include "shortcuts.h"
 #include "desktops.h"
@@ -59,6 +60,10 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
     QListWidgetItem *item2 = new QListWidgetItem(list);
     item2->setIcon(QIcon::fromTheme("input-mouse"));
     item2->setText(tr("Mouse & Touchpad"));
+
+    QListWidgetItem *itemMousebinds = new QListWidgetItem(list);
+    itemMousebinds->setIcon(QIcon::fromTheme("input-mouse"));
+    itemMousebinds->setText(tr("Mousebinds"));
 
     QListWidgetItem *item3 = new QListWidgetItem(list);
     item3->setIcon(QIcon::fromTheme("preferences-desktop-keyboard"));
@@ -124,6 +129,9 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
 
     m_pageMouse = new Mouse();
     stack->addWidget(m_pageMouse);
+
+    m_pageMousebinds = new Mousebinds();
+    stack->addWidget(m_pageMousebinds);
 
     m_pageKeyboard = new Keyboard();
     stack->addWidget(m_pageKeyboard);
@@ -196,6 +204,7 @@ void MainDialog::activate()
     m_pageAppearance->activate();
     m_pageBehaviour->activate();
     m_pageMouse->activate();
+    m_pageMousebinds->activate();
     m_pageKeyboard->activate();
     m_pageShortcuts->activate();
     m_pageDesktops->activate();
@@ -218,6 +227,7 @@ void MainDialog::onApply()
     m_pageAppearance->onApply();
     m_pageBehaviour->onApply();
     m_pageMouse->onApply();
+    m_pageMousebinds->onApply();
     m_pageKeyboard->onApply();
     m_pageShortcuts->onApply();
     m_pageDesktops->onApply();

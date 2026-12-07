@@ -69,6 +69,9 @@ set(PROJECT_SOURCES
     src/windowrules.cpp src/windowrules.h src/windowrules.ui
     src/windowrule.cpp src/windowrule.h
     src/windowrule-dialog.cpp src/windowrule-dialog.h
+    src/mousebinds.cpp src/mousebinds.h src/mousebinds.ui
+    src/mousebind.cpp src/mousebind.h
+    src/mousebind-dialog.cpp src/mousebind-dialog.h
     src/keybind.cpp src/keybind.h
     src/keybindmodel.cpp src/keybindmodel.h
     src/keybind-recorder.cpp src/keybind-recorder.h
@@ -230,6 +233,16 @@ target_include_directories(t1013 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCL
 set_target_properties(t1013 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
 add_test(NAME t1013 COMMAND t1013)
 set_tests_properties(t1013 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+add_executable(t1014 tests/t1014-mousebinds.cpp tests/tap.cpp
+    src/mousebinds.cpp src/mousebinds.h src/mousebinds.ui
+    src/mousebind.cpp src/mousebind-dialog.cpp src/keybind.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1014 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1014 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+set_target_properties(t1014 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
+add_test(NAME t1014 COMMAND t1014)
+set_tests_properties(t1014 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
 #===================================================================================================
 # Application
