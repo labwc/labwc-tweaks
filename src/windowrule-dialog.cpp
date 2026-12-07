@@ -188,11 +188,45 @@ void WindowRuleDialog::addAction()
     }
     KeybindAction action;
     action.name = name;
-    const QStringList pairs = paramsEdit->text().split(QLatin1Char(' '), Qt::SkipEmptyParts);
-    for (const QString &pair : pairs) {
-        const int eq = pair.indexOf(QLatin1Char('='));
-        if (eq > 0) {
-            action.params.append({ pair.left(eq), pair.mid(eq + 1) });
+    const QString rawParams = paramsEdit->text().trimmed();
+    int i = 0;
+    const int n = rawParams.size();
+    while (i < n) {
+        while (i < n && rawParams[i].isSpace()) {
+            ++i;
+        }
+        if (i >= n) {
+            break;
+        }
+        const int eq = rawParams.indexOf(QLatin1Char('='), i);
+        if (eq <= i) {
+            break;
+        }
+        const QString k = rawParams.mid(i, eq - i).trimmed();
+        i = eq + 1;
+        QString v;
+        if (i < n && (rawParams[i] == QLatin1Char('"') || rawParams[i] == QLatin1Char('\''))) {
+            const QChar quote = rawParams[i++];
+            const int end = rawParams.indexOf(quote, i);
+            if (end >= 0) {
+                v = rawParams.mid(i, end - i);
+                i = end + 1;
+            } else {
+                v = rawParams.mid(i);
+                i = n;
+            }
+        } else {
+            const int sp = rawParams.indexOf(QLatin1Char(' '), i);
+            if (sp >= 0) {
+                v = rawParams.mid(i, sp - i);
+                i = sp + 1;
+            } else {
+                v = rawParams.mid(i);
+                i = n;
+            }
+        }
+        if (!k.isEmpty()) {
+            action.params.append({ k, v });
         }
     }
     m_baseRule.actions.append(action);

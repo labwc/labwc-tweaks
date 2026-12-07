@@ -23,6 +23,7 @@ public:
 
 private:
     void populateFieldsTable();
+    void updateOsdEnabled();
     void updateButtonStates();
     void markDirty();
     void addField();

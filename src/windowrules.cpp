@@ -69,11 +69,18 @@ void WindowRules::applyFilter()
         }
         ui->rulesTable->setRowHidden(row, !match);
     }
+    const int cur = ui->rulesTable->currentRow();
+    if (cur >= 0 && ui->rulesTable->isRowHidden(cur)) {
+        ui->rulesTable->clearSelection();
+        ui->rulesTable->setCurrentCell(-1, -1);
+    }
+    updateButtonStates();
 }
 
 void WindowRules::updateButtonStates()
 {
-    const bool hasSelection = ui->rulesTable->currentRow() >= 0;
+    const int row = ui->rulesTable->currentRow();
+    const bool hasSelection = row >= 0 && !ui->rulesTable->isRowHidden(row);
     ui->editButton->setEnabled(hasSelection);
     ui->removeButton->setEnabled(hasSelection);
 }
@@ -96,7 +103,7 @@ void WindowRules::addRule()
 void WindowRules::editRule()
 {
     const int row = ui->rulesTable->currentRow();
-    if (row < 0 || row >= m_rules.size()) {
+    if (row < 0 || row >= m_rules.size() || ui->rulesTable->isRowHidden(row)) {
         return;
     }
     WindowRuleDialog dlg(&m_rules[row], this);
@@ -115,7 +122,7 @@ void WindowRules::editRule()
 void WindowRules::removeRule()
 {
     const int row = ui->rulesTable->currentRow();
-    if (row < 0 || row >= m_rules.size()) {
+    if (row < 0 || row >= m_rules.size() || ui->rulesTable->isRowHidden(row)) {
         return;
     }
     if (!m_rules[row].isNew && m_rules[row].xmlNodePtr) {

@@ -250,7 +250,7 @@ set_tests_properties(t1014 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 add_executable(t1015 tests/t1015-touch-tablet.cpp tests/tap.cpp
     src/touchscreen.cpp src/touchscreen.h src/touchscreen.ui
     src/tablet.cpp src/tablet.h src/tablet.ui src/tablet-config.cpp
-    src/settings.cpp src/setting.cpp src/environment.cpp
+    src/libinput-devices.cpp src/settings.cpp src/setting.cpp src/environment.cpp
     src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
 target_link_libraries(t1015 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
 target_include_directories(t1015 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})

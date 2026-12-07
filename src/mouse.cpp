@@ -75,7 +75,8 @@ void Mouse::activate()
 
     /* Pointer Speed */
     settingsAddXmlFlt("/labwc_config/libinput/device/pointerSpeed", 0.0f);
-    ui->pointerSpeed->setValue(getFloat("/labwc_config/libinput/device/pointerSpeed"));
+    ui->pointerSpeed->setValue(
+            qRound(getFloat("/labwc_config/libinput/device/pointerSpeed") * 10.0f));
 
     /* Accel Profiles */
     settingsAddXmlStr("/labwc_config/libinput/device/accelProfile", "adaptive");
@@ -277,12 +278,13 @@ void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
 {
     ui->naturalScroll->setChecked(p.naturalScroll);
     ui->leftHanded->setChecked(p.leftHanded);
-    ui->pointerSpeed->setValue(static_cast<int>(p.pointerSpeed * 10.0f));
+    ui->pointerSpeed->setValue(qRound(p.pointerSpeed * 10.0f));
     selectComboByData(ui->accelProfile, p.accelProfile);
     ui->tap->setChecked(p.tap);
     selectComboByData(ui->tapButtonMap, p.tapButtonMap);
     ui->tapAndDrag->setChecked(p.tapAndDrag);
     ui->dragLock->setChecked(p.dragLock);
+    ui->dragLock->setEnabled(ui->tapAndDrag->isChecked());
     ui->threeFingerDrag->setChecked(p.threeFingerDrag);
     ui->middleEmulation->setChecked(p.middleEmulation);
     ui->disableWhileTyping->setChecked(p.disableWhileTyping);
@@ -292,6 +294,8 @@ void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
     ui->scrollFactor->setValue(p.scrollFactor);
 
     const bool custom = ui->accelProfile->currentData().toString() == "custom";
+    ui->pointerSpeed->setEnabled(!custom);
+    ui->label_pointerSpeed->setEnabled(!custom);
     ui->customCurves->setEnabled(custom && m_currentProfileIndex == 0);
 }
 

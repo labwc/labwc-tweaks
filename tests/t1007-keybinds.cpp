@@ -55,7 +55,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(33);
+    plan(36);
 
     ok1(xml_init(filename));
 
@@ -162,6 +162,10 @@ int main(int argc, char *argv[])
     ok1(qtKeyToLabwcKey(Qt::MetaModifier, Qt::Key_Return) == "W-Return");
     ok1(qtKeyToLabwcKey(Qt::AltModifier, Qt::Key_F4) == "A-F4");
     ok1(qtKeyToLabwcKey(Qt::AltModifier, Qt::Key_Backtab) == "A-S-Tab");
+    ok1(qtKeyToLabwcKey(Qt::ControlModifier | Qt::ShiftModifier, Qt::Key_Exclam) == "C-S-exclam");
+    ok1(qtKeyToLabwcKey(Qt::MetaModifier | Qt::ShiftModifier, Qt::Key_Question)
+        == "W-S-question");
+    ok1(qtKeyToLabwcKey(Qt::MetaModifier | Qt::KeypadModifier, Qt::Key_7) == "W-KP_7");
     ok1(qtKeyToLabwcKey(Qt::ControlModifier, Qt::Key_Control).isEmpty());
 
     // Key validation tests
