@@ -7,6 +7,7 @@
 class Appearance;
 class Behaviour;
 class Mouse;
+class Mousebinds;
 class Keyboard;
 class Shortcuts;
 class Desktops;
@@ -33,6 +34,7 @@ private:
     Appearance *m_pageAppearance;
     Behaviour *m_pageBehaviour;
     Mouse *m_pageMouse;
+    Mousebinds *m_pageMousebinds;
     Keyboard *m_pageKeyboard;
     Shortcuts *m_pageShortcuts;
     Desktops *m_pageDesktops;
