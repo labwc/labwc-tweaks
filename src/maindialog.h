@@ -10,6 +10,7 @@ class Mouse;
 class Keyboard;
 class Shortcuts;
 class Desktops;
+class WindowSwitcher;
 class Touchscreen;
 class About;
 class Template;
@@ -33,6 +34,7 @@ private:
     Keyboard *m_pageKeyboard;
     Shortcuts *m_pageShortcuts;
     Desktops *m_pageDesktops;
+    WindowSwitcher *m_pageWindowSwitcher;
     Touchscreen *m_pageTouchscreen;
     About *m_pageAbout;
     Template *m_pageTemplate;
