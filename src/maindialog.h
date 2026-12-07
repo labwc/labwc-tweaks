@@ -8,6 +8,7 @@ class Appearance;
 class Behaviour;
 class Mouse;
 class Keyboard;
+class Shortcuts;
 class Touchscreen;
 class About;
 class Template;
@@ -29,6 +30,7 @@ private:
     Behaviour *m_pageBehaviour;
     Mouse *m_pageMouse;
     Keyboard *m_pageKeyboard;
+    Shortcuts *m_pageShortcuts;
     Touchscreen *m_pageTouchscreen;
     About *m_pageAbout;
     Template *m_pageTemplate;
