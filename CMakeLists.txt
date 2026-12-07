@@ -77,6 +77,8 @@ set(PROJECT_SOURCES
     src/keybind-recorder.cpp src/keybind-recorder.h
     src/keybind-dialog.cpp src/keybind-dialog.h
     src/touchscreen.cpp src/touchscreen.h src/touchscreen.ui
+    src/tablet.cpp src/tablet.h src/tablet.ui
+    src/tablet-config.cpp src/tablet-config.h
     src/about.cpp src/about.h src/about.ui
     src/template.cpp src/template.h src/template.ui
 )
@@ -243,6 +245,17 @@ target_include_directories(t1014 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCL
 set_target_properties(t1014 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
 add_test(NAME t1014 COMMAND t1014)
 set_tests_properties(t1014 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+add_executable(t1015 tests/t1015-touch-tablet.cpp tests/tap.cpp
+    src/touchscreen.cpp src/touchscreen.h src/touchscreen.ui
+    src/tablet.cpp src/tablet.h src/tablet.ui src/tablet-config.cpp
+    src/settings.cpp src/setting.cpp src/environment.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1015 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1015 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+set_target_properties(t1015 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
+add_test(NAME t1015 COMMAND t1015)
+set_tests_properties(t1015 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
 #===================================================================================================
 # Application

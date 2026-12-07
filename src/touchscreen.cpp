@@ -1,8 +1,11 @@
 #include "touchscreen.h"
 #include <QStringList>
+#include <libxml/tree.h>
 #include "macros.h"
 #include "pair.h"
 #include "settings.h"
+#include "xml-utils.h"
+#include "xml.h"
 #include "./ui_touchscreen.h"
 
 Touchscreen::Touchscreen(QWidget *parent) : QWidget(parent), ui(new Ui::pageTouchscreen)
@@ -36,9 +39,54 @@ void Touchscreen::activate()
             ui->calibrationMatrix->setCurrentIndex(calibrationmatrix_index);
         }
     }
+
+    /* <touch> options */
+    m_origDeviceName.clear();
+    m_origMapToOutput.clear();
+    m_origMouseEmulation = false;
+    if (xmlDoc *doc = xml_get_doc()) {
+        xmlNode *root = xmlDocGetRootElement(doc);
+        if (xmlNode *touchNode = XmlUtils::findChildElement(root, "touch")) {
+            m_origDeviceName = XmlUtils::getAttrOrChildText(touchNode, "deviceName");
+            m_origMapToOutput = XmlUtils::getAttrOrChildText(touchNode, "mapToOutput");
+            m_origMouseEmulation = XmlUtils::parseBoolText(
+                    XmlUtils::getAttrOrChildText(touchNode, "mouseEmulation"), false);
+        }
+    }
+    ui->touchDeviceName->setPlaceholderText(tr("Optional (e.g. ELAN2514:00)"));
+    ui->touchDeviceName->setText(m_origDeviceName);
+    ui->touchMapToOutput->setPlaceholderText(tr("Optional (e.g. HDMI-A-1)"));
+    ui->touchMapToOutput->setText(m_origMapToOutput);
+    ui->touchMouseEmulation->setChecked(m_origMouseEmulation);
 }
 
 void Touchscreen::onApply()
 {
     setStr("/labwc_config/libinput/device/calibrationMatrix", DATA(ui->calibrationMatrix));
+
+    const QString devName = ui->touchDeviceName->text().trimmed();
+    const QString mapOutput = ui->touchMapToOutput->text().trimmed();
+    const bool mouseEmu = ui->touchMouseEmulation->isChecked();
+
+    if (devName == m_origDeviceName && mapOutput == m_origMapToOutput
+        && mouseEmu == m_origMouseEmulation) {
+        return;
+    }
+
+    if (xmlDoc *doc = xml_get_doc()) {
+        xmlNode *root = xmlDocGetRootElement(doc);
+        if (root) {
+            xmlNode *touchNode = XmlUtils::ensureChildElement(root, "touch");
+            XmlUtils::removeAttrCaseInsensitive(touchNode, "deviceName");
+            XmlUtils::removeAttrCaseInsensitive(touchNode, "mapToOutput");
+            XmlUtils::removeAttrCaseInsensitive(touchNode, "mouseEmulation");
+            XmlUtils::setChildElementText(touchNode, "deviceName", devName, true);
+            XmlUtils::setChildElementText(touchNode, "mapToOutput", mapOutput, true);
+            XmlUtils::setChildElementText(touchNode, "mouseEmulation",
+                                          mouseEmu ? QStringLiteral("yes") : QStringLiteral("no"));
+            m_origDeviceName = devName;
+            m_origMapToOutput = mapOutput;
+            m_origMouseEmulation = mouseEmu;
+        }
+    }
 }

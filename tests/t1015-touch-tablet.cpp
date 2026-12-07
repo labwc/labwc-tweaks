@@ -1,0 +1,105 @@
+// SPDX-License-Identifier: GPL-2.0-only
+#include <QApplication>
+#include <QCheckBox>
+#include <QComboBox>
+#include <QDoubleSpinBox>
+#include <QLineEdit>
+#include <QTableWidget>
+#include <fstream>
+#include <memory>
+#include <unistd.h>
+#include <vector>
+#include "settings.h"
+#include "tablet-config.h"
+#include "tablet.h"
+#include "tap.h"
+#include "touchscreen.h"
+#include "xml.h"
+
+int main(int argc, char *argv[])
+{
+    QApplication app(argc, argv);
+
+    char filename[] = "/tmp/t1015-XXXXXX";
+    int fd = mkstemp(filename);
+    if (fd < 0) {
+        return EXIT_FAILURE;
+    }
+    close(fd);
+
+    {
+        std::ofstream file(filename);
+        file << "<labwc_config>\n"
+                "  <touch>\n"
+                "    <deviceName>ELAN2514:00</deviceName>\n"
+                "    <mapToOutput>eDP-1</mapToOutput>\n"
+                "    <mouseEmulation>yes</mouseEmulation>\n"
+                "  </touch>\n"
+                "  <tablet rotate=\"90\" mouseEmulation=\"yes\">\n"
+                "    <mapToOutput>HDMI-A-1</mapToOutput>\n"
+                "    <area top=\"1.5\" left=\"2.5\" width=\"150.0\" height=\"100.0\"/>\n"
+                "    <map button=\"Tip\" to=\"Left\"/>\n"
+                "    <map button=\"Stylus\" to=\"Right\"/>\n"
+                "  </tablet>\n"
+                "  <tabletTool motion=\"relative\" relativeMotionSensitivity=\"1.8\"/>\n"
+                "</labwc_config>\n";
+    }
+
+    plan(19);
+
+    std::vector<std::shared_ptr<Setting>> settings;
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+
+    Touchscreen touchPage;
+    touchPage.activate();
+    Tablet tabletPage;
+    tabletPage.activate();
+
+    ok1(touchPage.findChild<QLineEdit *>("touchDeviceName")->text() == "ELAN2514:00");
+    ok1(touchPage.findChild<QLineEdit *>("touchMapToOutput")->text() == "eDP-1");
+    ok1(touchPage.findChild<QCheckBox *>("touchMouseEmulation")->isChecked());
+
+    ok1(tabletPage.findChild<QComboBox *>("rotate")->currentData().toInt() == 90);
+    ok1(tabletPage.findChild<QLineEdit *>("mapToOutput")->text() == "HDMI-A-1");
+    ok1(tabletPage.findChild<QCheckBox *>("mouseEmulation")->isChecked());
+    ok1(tabletPage.findChild<QDoubleSpinBox *>("areaTop")->value() == 1.5);
+    ok1(tabletPage.findChild<QDoubleSpinBox *>("areaWidth")->value() == 150.0);
+    ok1(tabletPage.findChild<QTableWidget *>("mapsTable")->rowCount() == 2);
+    ok1(tabletPage.findChild<QComboBox *>("toolMotion")->currentData().toString() == "relative");
+    ok1(tabletPage.findChild<QDoubleSpinBox *>("relativeMotionSensitivity")->value() == 1.8);
+
+    // Edit both pages and apply twice (idempotent)
+    touchPage.findChild<QLineEdit *>("touchDeviceName")->setText("WACOM-TOUCH");
+    touchPage.findChild<QCheckBox *>("touchMouseEmulation")->setChecked(false);
+    tabletPage.findChild<QComboBox *>("rotate")->setCurrentIndex(2); // 180
+    tabletPage.findChild<QLineEdit *>("mapToOutput")->setText("DP-1");
+    tabletPage.findChild<QComboBox *>("toolMotion")->setCurrentIndex(0); // absolute
+    tabletPage.findChild<QDoubleSpinBox *>("areaHeight")->setValue(120.0);
+
+    touchPage.onApply();
+    touchPage.onApply();
+    tabletPage.onApply();
+    tabletPage.onApply();
+    xml_save();
+    xml_finish();
+
+    settings.clear();
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+
+    Touchscreen reloadedTouch;
+    reloadedTouch.activate();
+    ok1(reloadedTouch.findChild<QLineEdit *>("touchDeviceName")->text() == "WACOM-TOUCH");
+    ok1(!reloadedTouch.findChild<QCheckBox *>("touchMouseEmulation")->isChecked());
+
+    TabletConfig cfg = loadTabletConfig();
+    ok1(cfg.rotate == 180 && cfg.mouseEmulation && cfg.mapToOutput == "DP-1");
+    ok1(cfg.areaTop == 1.5 && cfg.areaHeight == 120.0);
+    ok1(cfg.maps.size() == 2 && cfg.maps[0].button == "Tip");
+    ok1(cfg.toolMotion == "absolute" && cfg.relativeMotionSensitivity == 1.8);
+    xml_finish();
+
+    unlink(filename);
+    return exit_status();
+}

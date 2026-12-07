@@ -19,6 +19,7 @@
 #include "regions.h"
 #include "windowrules.h"
 #include "touchscreen.h"
+#include "tablet.h"
 #include "about.h"
 #include "template.h"
 
@@ -97,6 +98,11 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
     item4->setIcon(QIcon::fromTheme("preferences-desktop-touchscreen"));
     item4->setText(tr("Touchscreen"));
 
+    QListWidgetItem *itemTablet = new QListWidgetItem(list);
+    itemTablet->setIcon(QIcon::fromTheme("input-tablet",
+                                         QIcon::fromTheme("preferences-desktop-touchscreen")));
+    itemTablet->setText(tr("Tablet"));
+
     QListWidgetItem *item5 = new QListWidgetItem(list);
     item5->setIcon(QIcon::fromTheme("help-about"));
     item5->setText(tr("About"));
@@ -153,6 +159,9 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
 
     m_pageTouchscreen = new Touchscreen();
     stack->addWidget(m_pageTouchscreen);
+
+    m_pageTablet = new Tablet();
+    stack->addWidget(m_pageTablet);
 
     m_pageAbout = new About();
     stack->addWidget(m_pageAbout);
@@ -212,6 +221,7 @@ void MainDialog::activate()
     m_pageRegions->activate();
     m_pageWindowRules->activate();
     m_pageTouchscreen->activate();
+    m_pageTablet->activate();
     m_pageAbout->loadInfo();
     m_pageAbout->getEnv();
     if (!qgetenv("LABWC_TWEAKS_SHOW_TEMPLATE").isEmpty()) {
@@ -235,6 +245,7 @@ void MainDialog::onApply()
     m_pageRegions->onApply();
     m_pageWindowRules->onApply();
     m_pageTouchscreen->onApply();
+    m_pageTablet->onApply();
 
     xml_save();
     environmentSave();
