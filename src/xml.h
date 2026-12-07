@@ -32,4 +32,7 @@ bool xml_node_exists(const char *xpath);
 /* Remove matching settings (including their children); never remove the root. */
 void xml_remove_node(const char *xpath);
 
+struct _xmlDoc;
+struct _xmlDoc *xml_get_doc(void);
+
 #endif /* __XML_H */

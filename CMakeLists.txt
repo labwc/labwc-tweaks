@@ -57,6 +57,11 @@ set(PROJECT_SOURCES
     src/accel-curve.cpp src/accel-curve.h
     src/accel-curve-editor.cpp src/accel-curve-editor.h
     src/keyboard.cpp src/keyboard.h src/keyboard.ui
+    src/shortcuts.cpp src/shortcuts.h src/shortcuts.ui
+    src/keybind.cpp src/keybind.h
+    src/keybindmodel.cpp src/keybindmodel.h
+    src/keybind-recorder.cpp src/keybind-recorder.h
+    src/keybind-dialog.cpp src/keybind-dialog.h
     src/touchscreen.cpp src/touchscreen.h src/touchscreen.ui
     src/about.cpp src/about.h src/about.ui
     src/template.cpp src/template.h src/template.ui
@@ -147,6 +152,14 @@ add_executable(t1006 tests/t1006-remove-setting.cpp tests/tap.cpp
 target_link_libraries(t1006 PRIVATE ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
 target_include_directories(t1006 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
 add_test(NAME t1006 COMMAND t1006)
+
+add_executable(t1007 tests/t1007-keybinds.cpp tests/tap.cpp
+    src/keybind.cpp src/keybindmodel.cpp src/keybindmodel.h
+    src/xml.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1007 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1007 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+add_test(NAME t1007 COMMAND t1007)
+set_tests_properties(t1007 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
 #===================================================================================================
 # Application

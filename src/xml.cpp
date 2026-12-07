@@ -425,3 +425,8 @@ void xpath_add_node(const char *xpath_expr)
     g_free(parent_expr);
     g_strfreev(nodes);
 }
+
+xmlDoc *xml_get_doc(void)
+{
+    return ctx.doc;
+}
