@@ -149,54 +149,89 @@ void saveDefaultLibinputProfile(const LibinputDeviceProfile &p, const LibinputDe
         dev = xmlNewChild(libinputNode, nullptr, BAD_CAST "device", nullptr);
     }
     auto yesNo = [](bool b) { return b ? QStringLiteral("yes") : QStringLiteral("no"); };
+    auto writeField = [&](const char *name, const QString &val) {
+        removeAttrCaseInsensitive(dev, name);
+        setChildElementText(dev, name, val);
+    };
     if (p.naturalScroll != prev.naturalScroll) {
-        setChildElementText(dev, "naturalScroll", yesNo(p.naturalScroll));
+        writeField("naturalScroll", yesNo(p.naturalScroll));
     }
     if (p.leftHanded != prev.leftHanded) {
-        setChildElementText(dev, "leftHanded", yesNo(p.leftHanded));
+        writeField("leftHanded", yesNo(p.leftHanded));
     }
     if (p.accelProfile.compare(QStringLiteral("custom"), Qt::CaseInsensitive)
         && !qFuzzyCompare(p.pointerSpeed + 10.0f, prev.pointerSpeed + 10.0f)) {
-        setChildElementText(dev, "pointerSpeed",
-                            QString::number(static_cast<double>(p.pointerSpeed), 'g', 4));
+        writeField("pointerSpeed", QString::number(static_cast<double>(p.pointerSpeed), 'g', 4));
     }
     if (p.accelProfile != prev.accelProfile) {
-        setChildElementText(dev, "accelProfile", p.accelProfile);
+        writeField("accelProfile", p.accelProfile);
     }
     if (p.tap != prev.tap) {
-        setChildElementText(dev, "tap", yesNo(p.tap));
+        writeField("tap", yesNo(p.tap));
     }
     if (p.tapButtonMap != prev.tapButtonMap) {
-        setChildElementText(dev, "tapButtonMap", p.tapButtonMap);
+        writeField("tapButtonMap", p.tapButtonMap);
     }
     if (p.tapAndDrag != prev.tapAndDrag) {
-        setChildElementText(dev, "tapAndDrag", yesNo(p.tapAndDrag));
+        writeField("tapAndDrag", yesNo(p.tapAndDrag));
     }
     if (p.dragLock != prev.dragLock) {
-        setChildElementText(dev, "dragLock", yesNo(p.dragLock));
+        writeField("dragLock", yesNo(p.dragLock));
     }
     if (p.threeFingerDrag != prev.threeFingerDrag) {
-        setChildElementText(dev, "threeFingerDrag", yesNo(p.threeFingerDrag));
+        writeField("threeFingerDrag", yesNo(p.threeFingerDrag));
     }
     if (p.middleEmulation != prev.middleEmulation) {
-        setChildElementText(dev, "middleEmulation", yesNo(p.middleEmulation));
+        writeField("middleEmulation", yesNo(p.middleEmulation));
     }
     if (p.disableWhileTyping != prev.disableWhileTyping) {
-        setChildElementText(dev, "disableWhileTyping", yesNo(p.disableWhileTyping));
+        writeField("disableWhileTyping", yesNo(p.disableWhileTyping));
     }
     if (p.clickMethod != prev.clickMethod) {
-        setChildElementText(dev, "clickMethod", p.clickMethod);
+        writeField("clickMethod", p.clickMethod);
     }
     if (p.scrollMethod != prev.scrollMethod) {
-        setChildElementText(dev, "scrollMethod", p.scrollMethod);
+        writeField("scrollMethod", p.scrollMethod);
     }
     if (p.sendEventsMode != prev.sendEventsMode) {
-        setChildElementText(dev, "sendEventsMode", p.sendEventsMode);
+        writeField("sendEventsMode", p.sendEventsMode);
     }
     if (!qFuzzyCompare(p.scrollFactor + 10.0f, prev.scrollFactor + 10.0f)) {
-        setChildElementText(dev, "scrollFactor",
-                            QString::number(static_cast<double>(p.scrollFactor), 'g', 4));
+        writeField("scrollFactor", QString::number(static_cast<double>(p.scrollFactor), 'g', 4));
     }
+}
+
+QString loadDefaultCalibrationMatrix()
+{
+    xmlDoc *doc = xml_get_doc();
+    if (!doc) {
+        return QString();
+    }
+    xmlNode *root = xmlDocGetRootElement(doc);
+    xmlNode *libinputNode = findChildElement(root, "libinput");
+    if (xmlNode *dev = findDefaultDeviceNode(libinputNode)) {
+        return getAttrOrChildText(dev, "calibrationMatrix");
+    }
+    return QString();
+}
+
+void saveDefaultCalibrationMatrix(const QString &matrix)
+{
+    xmlDoc *doc = xml_get_doc();
+    if (!doc) {
+        return;
+    }
+    xmlNode *root = xmlDocGetRootElement(doc);
+    if (!root) {
+        return;
+    }
+    xmlNode *libinputNode = ensureChildElement(root, "libinput");
+    xmlNode *dev = findDefaultDeviceNode(libinputNode);
+    if (!dev) {
+        dev = xmlNewChild(libinputNode, nullptr, BAD_CAST "device", nullptr);
+    }
+    removeAttrCaseInsensitive(dev, "calibrationMatrix");
+    setChildElementText(dev, "calibrationMatrix", matrix.trimmed(), true);
 }
 
 QVector<LibinputDeviceProfile> loadExtraLibinputProfiles()
@@ -234,25 +269,27 @@ QVector<LibinputDeviceProfile> loadExtraLibinputProfiles()
 static void writeProfileFields(xmlNode *devNode, const LibinputDeviceProfile &p)
 {
     auto yesNo = [](bool b) { return b ? QStringLiteral("yes") : QStringLiteral("no"); };
-    setChildElementText(devNode, "naturalScroll", yesNo(p.naturalScroll));
-    setChildElementText(devNode, "leftHanded", yesNo(p.leftHanded));
+    auto writeField = [&](const char *name, const QString &val) {
+        removeAttrCaseInsensitive(devNode, name);
+        setChildElementText(devNode, name, val);
+    };
+    writeField("naturalScroll", yesNo(p.naturalScroll));
+    writeField("leftHanded", yesNo(p.leftHanded));
     if (p.accelProfile.compare(QStringLiteral("custom"), Qt::CaseInsensitive)) {
-        setChildElementText(devNode, "pointerSpeed",
-                            QString::number(static_cast<double>(p.pointerSpeed), 'g', 4));
+        writeField("pointerSpeed", QString::number(static_cast<double>(p.pointerSpeed), 'g', 4));
     }
-    setChildElementText(devNode, "accelProfile", p.accelProfile);
-    setChildElementText(devNode, "tap", yesNo(p.tap));
-    setChildElementText(devNode, "tapButtonMap", p.tapButtonMap);
-    setChildElementText(devNode, "tapAndDrag", yesNo(p.tapAndDrag));
-    setChildElementText(devNode, "dragLock", yesNo(p.dragLock));
-    setChildElementText(devNode, "threeFingerDrag", yesNo(p.threeFingerDrag));
-    setChildElementText(devNode, "middleEmulation", yesNo(p.middleEmulation));
-    setChildElementText(devNode, "disableWhileTyping", yesNo(p.disableWhileTyping));
-    setChildElementText(devNode, "clickMethod", p.clickMethod);
-    setChildElementText(devNode, "scrollMethod", p.scrollMethod);
-    setChildElementText(devNode, "sendEventsMode", p.sendEventsMode);
-    setChildElementText(devNode, "scrollFactor",
-                        QString::number(static_cast<double>(p.scrollFactor), 'g', 4));
+    writeField("accelProfile", p.accelProfile);
+    writeField("tap", yesNo(p.tap));
+    writeField("tapButtonMap", p.tapButtonMap);
+    writeField("tapAndDrag", yesNo(p.tapAndDrag));
+    writeField("dragLock", yesNo(p.dragLock));
+    writeField("threeFingerDrag", yesNo(p.threeFingerDrag));
+    writeField("middleEmulation", yesNo(p.middleEmulation));
+    writeField("disableWhileTyping", yesNo(p.disableWhileTyping));
+    writeField("clickMethod", p.clickMethod);
+    writeField("scrollMethod", p.scrollMethod);
+    writeField("sendEventsMode", p.sendEventsMode);
+    writeField("scrollFactor", QString::number(static_cast<double>(p.scrollFactor), 'g', 4));
 }
 
 void saveExtraLibinputProfiles(QVector<LibinputDeviceProfile> &profiles,

@@ -108,11 +108,18 @@ void Mousebinds::applyFilter()
         }
         ui->mousebindsTable->setRowHidden(row, !visible);
     }
+    const int cur = ui->mousebindsTable->currentRow();
+    if (cur >= 0 && ui->mousebindsTable->isRowHidden(cur)) {
+        ui->mousebindsTable->clearSelection();
+        ui->mousebindsTable->setCurrentCell(-1, -1);
+    }
+    updateButtonStates();
 }
 
 void Mousebinds::updateButtonStates()
 {
-    const bool hasSelection = ui->mousebindsTable->currentRow() >= 0;
+    const int row = ui->mousebindsTable->currentRow();
+    const bool hasSelection = row >= 0 && !ui->mousebindsTable->isRowHidden(row);
     ui->editButton->setEnabled(hasSelection);
     ui->removeButton->setEnabled(hasSelection);
 }
@@ -135,7 +142,7 @@ void Mousebinds::addBinding()
 void Mousebinds::editBinding()
 {
     const int row = ui->mousebindsTable->currentRow();
-    if (row < 0 || row >= m_config.entries.size()) {
+    if (row < 0 || row >= m_config.entries.size() || ui->mousebindsTable->isRowHidden(row)) {
         return;
     }
     MousebindDialog dlg(&m_config.entries[row], this);
@@ -154,7 +161,7 @@ void Mousebinds::editBinding()
 void Mousebinds::removeBinding()
 {
     const int row = ui->mousebindsTable->currentRow();
-    if (row < 0 || row >= m_config.entries.size()) {
+    if (row < 0 || row >= m_config.entries.size() || ui->mousebindsTable->isRowHidden(row)) {
         return;
     }
     if (!m_config.entries[row].isNew && m_config.entries[row].xmlNodePtr) {

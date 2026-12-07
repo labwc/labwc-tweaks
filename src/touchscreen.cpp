@@ -1,6 +1,7 @@
 #include "touchscreen.h"
 #include <QStringList>
 #include <libxml/tree.h>
+#include "libinput-devices.h"
 #include "macros.h"
 #include "pair.h"
 #include "settings.h"
@@ -29,7 +30,10 @@ void Touchscreen::activate()
     calibrationmatrixes.append(QSharedPointer<Pair>(new Pair("0 1 0 -1 0 1", tr("Right"))));
     calibrationmatrixes.append(QSharedPointer<Pair>(new Pair("-1 0 1 0 -1 1", tr("Inverted"))));
 
-    QString current_calibrationmatrix = getStr("/labwc_config/libinput/device/calibrationMatrix");
+    QString current_calibrationmatrix = hasMultipleLibinputDevices()
+            ? loadDefaultCalibrationMatrix()
+            : getStr("/labwc_config/libinput/device/calibrationMatrix");
+    m_origCalibrationMatrix = current_calibrationmatrix;
     int calibrationmatrix_index = -1;
     foreach (auto calibrationmatrix, calibrationmatrixes) {
         ui->calibrationMatrix->addItem(calibrationmatrix.get()->description(),
@@ -62,7 +66,15 @@ void Touchscreen::activate()
 
 void Touchscreen::onApply()
 {
-    setStr("/labwc_config/libinput/device/calibrationMatrix", DATA(ui->calibrationMatrix));
+    const QString cal = DATA(ui->calibrationMatrix);
+    if (hasMultipleLibinputDevices()) {
+        if (cal != m_origCalibrationMatrix) {
+            saveDefaultCalibrationMatrix(cal);
+            m_origCalibrationMatrix = cal;
+        }
+    } else {
+        setStr("/labwc_config/libinput/device/calibrationMatrix", cal);
+    }
 
     const QString devName = ui->touchDeviceName->text().trimmed();
     const QString mapOutput = ui->touchMapToOutput->text().trimmed();

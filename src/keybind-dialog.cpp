@@ -156,6 +156,9 @@ KeybindDialog::KeybindDialog(const KeybindEntry *initialEntry, const KeybindMode
     connect(m_actionCombo, &QComboBox::currentIndexChanged, this,
             [this](int) { onActionChanged(); });
     connect(m_execCommand, &QLineEdit::textChanged, this, &KeybindDialog::updateValidation);
+    connect(m_regionEdit, &QLineEdit::textChanged, this, &KeybindDialog::updateValidation);
+    connect(m_desktopTo, &QComboBox::currentTextChanged, this, &KeybindDialog::updateValidation);
+    connect(m_menuName, &QComboBox::currentTextChanged, this, &KeybindDialog::updateValidation);
     connect(m_customActionName, &QLineEdit::textChanged, this, &KeybindDialog::updateValidation);
 
     if (initialEntry) {
@@ -507,10 +510,31 @@ void KeybindDialog::updateValidation()
         const QString actionName = selectedActionName();
         if (actionName.isEmpty()) {
             okEnabled = false;
-        } else if (!isCustomSelected()
-                   && !actionName.compare(QStringLiteral("Execute"), Qt::CaseInsensitive)
-                   && m_execCommand->text().trimmed().isEmpty()) {
-            okEnabled = false;
+        } else if (!isCustomSelected()) {
+            switch (pageIndexForAction(actionName)) {
+            case PageExecute:
+                if (m_execCommand->text().trimmed().isEmpty()) {
+                    okEnabled = false;
+                }
+                break;
+            case PageRegion:
+                if (m_regionEdit->text().trimmed().isEmpty()) {
+                    okEnabled = false;
+                }
+                break;
+            case PageDesktop:
+                if (m_desktopTo->currentText().trimmed().isEmpty()) {
+                    okEnabled = false;
+                }
+                break;
+            case PageMenu:
+                if (m_menuName->currentText().trimmed().isEmpty()) {
+                    okEnabled = false;
+                }
+                break;
+            default:
+                break;
+            }
         }
     }
 

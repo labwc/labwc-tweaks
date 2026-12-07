@@ -8,6 +8,7 @@
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
 #include <QPushButton>
+#include <QStyle>
 #include "appearance.h"
 #include "behaviour.h"
 #include "mouse.h"
@@ -120,7 +121,8 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
     list->setSizePolicy(sizePolicy);
     list->setSizeAdjustPolicy(QAbstractScrollArea::SizeAdjustPolicy::AdjustToContents);
     list->setCurrentRow(0);
-    list->setFixedWidth(list->sizeHintForColumn(0) + 2 * list->frameWidth());
+    list->setFixedWidth(list->sizeHintForColumn(0) + 2 * list->frameWidth()
+                        + list->style()->pixelMetric(QStyle::PM_ScrollBarExtent) + 12);
 
     horizontalLayout->addWidget(list);
 

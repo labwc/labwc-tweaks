@@ -343,8 +343,28 @@ static bool isStandaloneModifier(int qtKey)
     }
 }
 
-static QString qtKeyName(int qtKey, quint32 nativeVirtualKey)
+static QString qtKeyName(int qtKey, Qt::KeyboardModifiers mods, quint32 nativeVirtualKey)
 {
+    if (mods.testFlag(Qt::KeypadModifier)) {
+        if (qtKey >= Qt::Key_0 && qtKey <= Qt::Key_9) {
+            return QStringLiteral("KP_%1").arg(qtKey - Qt::Key_0);
+        }
+        switch (qtKey) {
+        case Qt::Key_Plus:
+            return QStringLiteral("KP_Add");
+        case Qt::Key_Minus:
+            return QStringLiteral("KP_Subtract");
+        case Qt::Key_Asterisk:
+            return QStringLiteral("KP_Multiply");
+        case Qt::Key_Slash:
+            return QStringLiteral("KP_Divide");
+        case Qt::Key_Period:
+            return QStringLiteral("KP_Decimal");
+        default:
+            break;
+        }
+    }
+
     if (qtKey >= Qt::Key_A && qtKey <= Qt::Key_Z) {
         return QString(QChar('a' + (qtKey - Qt::Key_A)));
     }
@@ -421,6 +441,44 @@ static QString qtKeyName(int qtKey, quint32 nativeVirtualKey)
         return QStringLiteral("plus");
     case Qt::Key_Underscore:
         return QStringLiteral("underscore");
+    case Qt::Key_Exclam:
+        return QStringLiteral("exclam");
+    case Qt::Key_At:
+        return QStringLiteral("at");
+    case Qt::Key_NumberSign:
+        return QStringLiteral("numbersign");
+    case Qt::Key_Dollar:
+        return QStringLiteral("dollar");
+    case Qt::Key_Percent:
+        return QStringLiteral("percent");
+    case Qt::Key_AsciiCircum:
+        return QStringLiteral("asciicircum");
+    case Qt::Key_Ampersand:
+        return QStringLiteral("ampersand");
+    case Qt::Key_Asterisk:
+        return QStringLiteral("asterisk");
+    case Qt::Key_ParenLeft:
+        return QStringLiteral("parenleft");
+    case Qt::Key_ParenRight:
+        return QStringLiteral("parenright");
+    case Qt::Key_Colon:
+        return QStringLiteral("colon");
+    case Qt::Key_QuoteDbl:
+        return QStringLiteral("quotedbl");
+    case Qt::Key_Less:
+        return QStringLiteral("less");
+    case Qt::Key_Greater:
+        return QStringLiteral("greater");
+    case Qt::Key_Question:
+        return QStringLiteral("question");
+    case Qt::Key_Bar:
+        return QStringLiteral("bar");
+    case Qt::Key_BraceLeft:
+        return QStringLiteral("braceleft");
+    case Qt::Key_BraceRight:
+        return QStringLiteral("braceright");
+    case Qt::Key_AsciiTilde:
+        return QStringLiteral("asciitilde");
     case Qt::Key_VolumeUp:
         return QStringLiteral("XF86AudioRaiseVolume");
     case Qt::Key_VolumeDown:
@@ -460,7 +518,7 @@ QString qtKeyToLabwcKey(Qt::KeyboardModifiers mods, int qtKey, quint32 nativeVir
         mods |= Qt::ShiftModifier;
     }
 
-    const QString keySym = qtKeyName(qtKey, nativeVirtualKey);
+    const QString keySym = qtKeyName(qtKey, mods, nativeVirtualKey);
     if (keySym.isEmpty()) {
         return QString();
     }

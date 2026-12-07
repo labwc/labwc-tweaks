@@ -34,6 +34,8 @@ bool hasMultipleLibinputDevices();
 LibinputDeviceProfile loadDefaultLibinputProfile();
 void saveDefaultLibinputProfile(const LibinputDeviceProfile &profile,
                                 const LibinputDeviceProfile &previous);
+QString loadDefaultCalibrationMatrix();
+void saveDefaultCalibrationMatrix(const QString &matrix);
 QVector<LibinputDeviceProfile> loadExtraLibinputProfiles();
 void saveExtraLibinputProfiles(QVector<LibinputDeviceProfile> &profiles,
                                QVector<void *> &deletedNodes);

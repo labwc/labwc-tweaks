@@ -31,7 +31,10 @@ WindowSwitcher::WindowSwitcher(QWidget *parent)
     connect(ui->outlines, &QCheckBox::toggled, this, dirtySlot);
     connect(ui->allWorkspaces, &QCheckBox::toggled, this, dirtySlot);
     connect(ui->unshade, &QCheckBox::toggled, this, dirtySlot);
-    connect(ui->osdShow, &QCheckBox::toggled, this, dirtySlot);
+    connect(ui->osdShow, &QCheckBox::toggled, this, [this](bool) {
+        updateOsdEnabled();
+        markDirty();
+    });
     connect(ui->osdStyle, &QComboBox::currentIndexChanged, this, dirtySlot);
     connect(ui->osdOutput, &QComboBox::currentIndexChanged, this, dirtySlot);
     connect(ui->thumbnailLabelFormat, &QLineEdit::textChanged, this, dirtySlot);
@@ -90,7 +93,19 @@ void WindowSwitcher::activate()
 
     populateFieldsTable();
     m_loading = false;
+    updateOsdEnabled();
     updateButtonStates();
+}
+
+void WindowSwitcher::updateOsdEnabled()
+{
+    const bool enabled = ui->osdShow->isChecked();
+    ui->label_style->setEnabled(enabled);
+    ui->osdStyle->setEnabled(enabled);
+    ui->label_output->setEnabled(enabled);
+    ui->osdOutput->setEnabled(enabled);
+    ui->label_thumbFormat->setEnabled(enabled);
+    ui->thumbnailLabelFormat->setEnabled(enabled);
 }
 
 void WindowSwitcher::populateFieldsTable()

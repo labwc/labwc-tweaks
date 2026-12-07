@@ -1,5 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0-only
 #include <QApplication>
+#include <QLineEdit>
+#include <QPushButton>
+#include <QTableWidget>
 #include <fstream>
 #include <sstream>
 #include <string>
@@ -43,7 +46,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(16);
+    plan(18);
 
     ok1(xml_init(filename));
     QVector<WindowRuleEntry> rules = loadWindowRules();
@@ -97,10 +100,19 @@ int main(int argc, char *argv[])
     QVector<WindowRuleEntry> afterDelete = loadWindowRules();
     ok1(afterDelete.size() == 2);
     ok1(afterDelete[0].identifier == "lxqt-panel" && afterDelete[1].identifier == "foot");
-    xml_finish();
 
     WindowRules page;
-    ok1(page.findChild<QWidget *>("rulesTable") != nullptr);
+    page.activate();
+    auto *table = page.findChild<QTableWidget *>("rulesTable");
+    auto *search = page.findChild<QLineEdit *>("searchEdit");
+    auto *editBtn = page.findChild<QPushButton *>("editButton");
+    auto *removeBtn = page.findChild<QPushButton *>("removeButton");
+    table->selectRow(0);
+    ok1(table->currentRow() == 0 && editBtn->isEnabled());
+    search->setText("foot");
+    ok1(table->isRowHidden(0) && table->currentRow() < 0);
+    ok1(!editBtn->isEnabled() && !removeBtn->isEnabled());
+    xml_finish();
 
     unlink(filename);
     return exit_status();

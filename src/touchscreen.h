@@ -21,6 +21,7 @@ public:
 
 private:
     Ui::pageTouchscreen *ui;
+    QString m_origCalibrationMatrix;
     QString m_origDeviceName;
     QString m_origMapToOutput;
     bool m_origMouseEmulation = false;

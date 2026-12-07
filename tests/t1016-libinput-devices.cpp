@@ -3,8 +3,11 @@
 #include <QCheckBox>
 #include <QComboBox>
 #include <QDoubleSpinBox>
+#include <QSlider>
 #include <fstream>
 #include <memory>
+#include <sstream>
+#include <string>
 #include <unistd.h>
 #include <vector>
 #include "libinput-devices.h"
@@ -32,9 +35,9 @@ int main(int argc, char *argv[])
                 "      <naturalScroll>no</naturalScroll>\n"
                 "      <tap>yes</tap>\n"
                 "    </device>\n"
-                "    <device category=\"touchpad\">\n"
-                "      <naturalScroll>yes</naturalScroll>\n"
+                "    <device category=\"touchpad\" naturalScroll=\"no\">\n"
                 "      <tap>yes</tap>\n"
+                "      <pointerSpeed>0.3</pointerSpeed>\n"
                 "      <disableWhileTyping>yes</disableWhileTyping>\n"
                 "      <scrollFactor>1.5</scrollFactor>\n"
                 "    </device>\n"
@@ -45,7 +48,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(15);
+    plan(18);
 
     std::vector<std::shared_ptr<Setting>> settings;
     settingsInit(&settings);
@@ -63,16 +66,27 @@ int main(int argc, char *argv[])
 
     // Switch to touchpad profile and verify UI updates
     profileCombo->setCurrentIndex(1);
-    ok1(page.findChild<QCheckBox *>("naturalScroll")->isChecked());
+    ok1(!page.findChild<QCheckBox *>("naturalScroll")->isChecked());
+    ok1(page.findChild<QSlider *>("pointerSpeed")->value() == 3);
     ok1(page.findChild<QDoubleSpinBox *>("scrollFactor")->value() == 1.5);
 
     // Edit touchpad profile and apply twice (idempotent)
+    page.findChild<QCheckBox *>("naturalScroll")->setChecked(true);
     page.findChild<QCheckBox *>("threeFingerDrag")->setChecked(true);
     page.findChild<QDoubleSpinBox *>("scrollFactor")->setValue(2.0);
     page.onApply();
     page.onApply();
     xml_save();
     xml_finish();
+
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        const std::string xmlText = ss.str();
+        ok1(xmlText.find("naturalScroll=\"no\"") == std::string::npos);
+        ok1(xmlText.find("<naturalScroll>yes</naturalScroll>") != std::string::npos);
+    }
 
     // Verify default was not overwritten and touchpad + non-touch persisted
     settings.clear();

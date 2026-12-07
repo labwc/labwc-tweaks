@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: GPL-2.0-only
 #include <QApplication>
 #include <QCheckBox>
+#include <QLineEdit>
+#include <QPushButton>
 #include <QSpinBox>
 #include <QTableWidget>
 #include <fstream>
@@ -57,7 +59,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(18);
+    plan(21);
 
     ok1(xml_init(filename));
     Mousebinds page;
@@ -121,6 +123,18 @@ int main(int argc, char *argv[])
     ok1(reloaded.entries[1].actions[0].name == "ToggleShade");
     ok1(reloaded.entries[2].context == "Client" && reloaded.entries[2].triggerValue == "Right"
         && reloaded.entries[2].actions[0].name == "Focus");
+
+    Mousebinds filteredPage;
+    filteredPage.activate();
+    auto *fTable = filteredPage.findChild<QTableWidget *>("mousebindsTable");
+    auto *fSearch = filteredPage.findChild<QLineEdit *>("searchEdit");
+    auto *fEditBtn = filteredPage.findChild<QPushButton *>("editButton");
+    auto *fRemoveBtn = filteredPage.findChild<QPushButton *>("removeButton");
+    fTable->selectRow(0);
+    ok1(fTable->currentRow() == 0 && fEditBtn->isEnabled());
+    fSearch->setText("Client");
+    ok1(fTable->isRowHidden(0) && fTable->currentRow() < 0);
+    ok1(!fEditBtn->isEnabled() && !fRemoveBtn->isEnabled());
     xml_finish();
 
     unlink(filename);

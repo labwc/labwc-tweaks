@@ -9,6 +9,7 @@
 #include <memory>
 #include <unistd.h>
 #include <vector>
+#include "libinput-devices.h"
 #include "settings.h"
 #include "tablet-config.h"
 #include "tablet.h"
@@ -30,6 +31,14 @@ int main(int argc, char *argv[])
     {
         std::ofstream file(filename);
         file << "<labwc_config>\n"
+                "  <libinput>\n"
+                "    <device category=\"default\">\n"
+                "      <calibrationMatrix>1 0 0 0 1 0</calibrationMatrix>\n"
+                "    </device>\n"
+                "    <device category=\"touchpad\">\n"
+                "      <calibrationMatrix>-1 0 1 0 -1 1</calibrationMatrix>\n"
+                "    </device>\n"
+                "  </libinput>\n"
                 "  <touch>\n"
                 "    <deviceName>ELAN2514:00</deviceName>\n"
                 "    <mapToOutput>eDP-1</mapToOutput>\n"
@@ -45,7 +54,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(19);
+    plan(23);
 
     std::vector<std::shared_ptr<Setting>> settings;
     settingsInit(&settings);
@@ -56,6 +65,8 @@ int main(int argc, char *argv[])
     Tablet tabletPage;
     tabletPage.activate();
 
+    ok1(touchPage.findChild<QComboBox *>("calibrationMatrix")->currentData().toString()
+        == "1 0 0 0 1 0");
     ok1(touchPage.findChild<QLineEdit *>("touchDeviceName")->text() == "ELAN2514:00");
     ok1(touchPage.findChild<QLineEdit *>("touchMapToOutput")->text() == "eDP-1");
     ok1(touchPage.findChild<QCheckBox *>("touchMouseEmulation")->isChecked());
@@ -70,6 +81,8 @@ int main(int argc, char *argv[])
     ok1(tabletPage.findChild<QDoubleSpinBox *>("relativeMotionSensitivity")->value() == 1.8);
 
     // Edit both pages and apply twice (idempotent)
+    auto *calCombo = touchPage.findChild<QComboBox *>("calibrationMatrix");
+    calCombo->setCurrentIndex(calCombo->findData("0 -1 1 1 0 0")); // Left
     touchPage.findChild<QLineEdit *>("touchDeviceName")->setText("WACOM-TOUCH");
     touchPage.findChild<QCheckBox *>("touchMouseEmulation")->setChecked(false);
     tabletPage.findChild<QComboBox *>("rotate")->setCurrentIndex(2); // 180
@@ -90,6 +103,10 @@ int main(int argc, char *argv[])
 
     Touchscreen reloadedTouch;
     reloadedTouch.activate();
+    ok1(reloadedTouch.findChild<QComboBox *>("calibrationMatrix")->currentData().toString()
+        == "0 -1 1 1 0 0");
+    ok1(loadDefaultCalibrationMatrix() == "0 -1 1 1 0 0");
+    ok1(QString(xml_get("calibrationMatrix.device.libinput.labwc_config")) == "-1 0 1 0 -1 1");
     ok1(reloadedTouch.findChild<QLineEdit *>("touchDeviceName")->text() == "WACOM-TOUCH");
     ok1(!reloadedTouch.findChild<QCheckBox *>("touchMouseEmulation")->isChecked());
 

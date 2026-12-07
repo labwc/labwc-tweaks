@@ -9,6 +9,20 @@
 #include <QSpinBox>
 #include "./ui_regions.h"
 
+static bool isValidPercent(const QString &value)
+{
+    QString trimmed = value.trimmed();
+    if (trimmed.endsWith(QLatin1Char('%'))) {
+        trimmed.chop(1);
+    }
+    if (trimmed.isEmpty()) {
+        return false;
+    }
+    bool ok = false;
+    const double num = trimmed.toDouble(&ok);
+    return ok && num >= 0.0 && num <= 100.0;
+}
+
 static QString ensurePercent(const QString &value)
 {
     QString trimmed = value.trimmed();
@@ -133,10 +147,17 @@ bool Regions::openRegionDialog(SnapRegion &region, bool isNew)
             new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel, &dialog);
     form->addRow(buttons);
     auto updateOk = [&] {
-        buttons->button(QDialogButtonBox::Ok)->setEnabled(!nameEdit->text().trimmed().isEmpty());
+        const bool valid = !nameEdit->text().trimmed().isEmpty() && isValidPercent(xEdit->text())
+                && isValidPercent(yEdit->text()) && isValidPercent(wEdit->text())
+                && isValidPercent(hEdit->text());
+        buttons->button(QDialogButtonBox::Ok)->setEnabled(valid);
     };
     updateOk();
     connect(nameEdit, &QLineEdit::textChanged, &dialog, updateOk);
+    connect(xEdit, &QLineEdit::textChanged, &dialog, updateOk);
+    connect(yEdit, &QLineEdit::textChanged, &dialog, updateOk);
+    connect(wEdit, &QLineEdit::textChanged, &dialog, updateOk);
+    connect(hEdit, &QLineEdit::textChanged, &dialog, updateOk);
     connect(buttons, &QDialogButtonBox::accepted, &dialog, &QDialog::accept);
     connect(buttons, &QDialogButtonBox::rejected, &dialog, &QDialog::reject);
 
