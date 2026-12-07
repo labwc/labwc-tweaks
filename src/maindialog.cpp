@@ -13,6 +13,7 @@
 #include "mouse.h"
 #include "keyboard.h"
 #include "shortcuts.h"
+#include "desktops.h"
 #include "touchscreen.h"
 #include "about.h"
 #include "template.h"
@@ -65,6 +66,11 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
                                             QIcon::fromTheme("input-keyboard")));
     itemShortcuts->setText(tr("Shortcuts"));
 
+    QListWidgetItem *itemDesktops = new QListWidgetItem(list);
+    itemDesktops->setIcon(QIcon::fromTheme("preferences-desktop-virtualdesktops",
+                                           QIcon::fromTheme("preferences-desktop")));
+    itemDesktops->setText(tr("Workspaces"));
+
     QListWidgetItem *item4 = new QListWidgetItem(list);
     item4->setIcon(QIcon::fromTheme("preferences-desktop-touchscreen"));
     item4->setText(tr("Touchscreen"));
@@ -107,6 +113,9 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
 
     m_pageShortcuts = new Shortcuts();
     stack->addWidget(m_pageShortcuts);
+
+    m_pageDesktops = new Desktops();
+    stack->addWidget(m_pageDesktops);
 
     m_pageTouchscreen = new Touchscreen();
     stack->addWidget(m_pageTouchscreen);
@@ -163,6 +172,7 @@ void MainDialog::activate()
     m_pageMouse->activate();
     m_pageKeyboard->activate();
     m_pageShortcuts->activate();
+    m_pageDesktops->activate();
     m_pageTouchscreen->activate();
     m_pageAbout->loadInfo();
     m_pageAbout->getEnv();
@@ -181,6 +191,7 @@ void MainDialog::onApply()
     m_pageMouse->onApply();
     m_pageKeyboard->onApply();
     m_pageShortcuts->onApply();
+    m_pageDesktops->onApply();
     m_pageTouchscreen->onApply();
 
     xml_save();
