@@ -174,6 +174,17 @@ set_target_properties(t1008 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}
 add_test(NAME t1008 COMMAND t1008)
 set_tests_properties(t1008 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
+add_executable(t1009 tests/t1009-core-snapping-menu.cpp tests/tap.cpp
+    src/behaviour.cpp src/behaviour.h src/behaviour.ui
+    src/keyboard.cpp src/keyboard.h src/keyboard.ui src/layoutmodel.cpp
+    src/find-themes.cpp src/settings.cpp src/setting.cpp src/environment.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1009 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1009 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+set_target_properties(t1009 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
+add_test(NAME t1009 COMMAND t1009)
+set_tests_properties(t1009 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
 #===================================================================================================
 # Application
 #===================================================================================================

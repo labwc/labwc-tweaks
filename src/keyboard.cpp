@@ -127,6 +127,20 @@ void Keyboard::activate()
     ui->numlock->setChecked(getBool("/labwc_config/keyboard/numlock"));
     ui->numlock->setToolTip(tr("Enable Num Lock when recognizing a new keyboard"));
 
+    /* Layout Scope */
+    settingsAddXmlStr("/labwc_config/keyboard/layoutScope", "global");
+    ui->layoutScope->clear();
+    ui->layoutScope->addItem(tr("Global (shared across all windows)"), QStringLiteral("global"));
+    ui->layoutScope->addItem(tr("Per window"), QStringLiteral("window"));
+    ui->layoutScope->setToolTip(tr("Whether keyboard layout is global or remembered per window"));
+    const QString scope = getStr("/labwc_config/keyboard/layoutScope");
+    for (int i = 0; i < ui->layoutScope->count(); ++i) {
+        if (!scope.compare(ui->layoutScope->itemData(i).toString(), Qt::CaseInsensitive)) {
+            ui->layoutScope->setCurrentIndex(i);
+            break;
+        }
+    }
+
     // Keyboard Layout Group Switching
     settingsAddEnvStr("XKB_DEFAULT_OPTIONS", "");
     ui->layoutGrpSwitcher->setToolTip(tr("Key combination to switch keyboard layout"));
@@ -242,6 +256,7 @@ void Keyboard::onApply()
     setInt("/labwc_config/keyboard/repeatRate", ui->repeatRate->value());
     setInt("/labwc_config/keyboard/repeatDelay", ui->repeatDelay->value());
     setBool("/labwc_config/keyboard/numlock", ui->numlock->isChecked());
+    setStr("/labwc_config/keyboard/layoutScope", DATA(ui->layoutScope));
 
     setStr("XKB_DEFAULT_OPTIONS", ui->layoutGrpSwitcher->text());
 }

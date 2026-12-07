@@ -21,5 +21,10 @@ public:
 
 private:
     Ui::pageBehaviour *ui;
+    int m_origRangeInner = 10;
+    int m_origRangeOuter = 10;
+    int m_origDelayInner = 500;
+    int m_origDelayOuter = 500;
+    QString m_origPromptCommand;
 };
 #endif // BEHAVIOUR_H
