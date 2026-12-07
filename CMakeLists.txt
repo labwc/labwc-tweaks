@@ -45,6 +45,7 @@ set(PROJECT_SOURCES
     src/setting.cpp src/setting.h
     src/settings.cpp src/settings.h
     src/xml.cpp src/xml.h
+    src/xml-utils.cpp src/xml-utils.h
     src/xml-prettify.cpp src/xml-prettify.h
     src/find-themes.cpp src/find-themes.h
     src/pair.h
@@ -155,7 +156,7 @@ add_test(NAME t1006 COMMAND t1006)
 
 add_executable(t1007 tests/t1007-keybinds.cpp tests/tap.cpp
     src/keybind.cpp src/keybindmodel.cpp src/keybindmodel.h
-    src/xml.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
 target_link_libraries(t1007 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
 target_include_directories(t1007 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
 add_test(NAME t1007 COMMAND t1007)

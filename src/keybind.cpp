@@ -2,103 +2,11 @@
 #include "keybind.h"
 #include <QCoreApplication>
 #include <QStringList>
-#include <cstring>
 #include <libxml/tree.h>
-#include <strings.h>
+#include "xml-utils.h"
 #include "xml.h"
 
-static bool isElementNamed(xmlNode *node, const char *name)
-{
-    return node && node->type == XML_ELEMENT_NODE && node->name
-            && !strcasecmp(reinterpret_cast<const char *>(node->name), name);
-}
-
-static xmlNode *findChildElement(xmlNode *parent, const char *name)
-{
-    if (!parent) {
-        return nullptr;
-    }
-    for (xmlNode *child = parent->children; child; child = child->next) {
-        if (isElementNamed(child, name)) {
-            return child;
-        }
-    }
-    return nullptr;
-}
-
-static bool hasElementChildren(xmlNode *node)
-{
-    if (!node) {
-        return false;
-    }
-    for (xmlNode *child = node->children; child; child = child->next) {
-        if (child->type == XML_ELEMENT_NODE) {
-            return true;
-        }
-    }
-    return false;
-}
-
-static QString xmlContentToQString(xmlNode *node)
-{
-    if (!node) {
-        return QString();
-    }
-    xmlChar *raw = xmlNodeGetContent(node);
-    if (!raw) {
-        return QString();
-    }
-    QString text = QString::fromUtf8(reinterpret_cast<const char *>(raw)).trimmed();
-    xmlFree(raw);
-    return text;
-}
-
-static void removeAttrCaseInsensitive(xmlNode *node, const char *attrName)
-{
-    if (!node) {
-        return;
-    }
-    for (xmlAttr *attr = node->properties; attr;) {
-        xmlAttr *next = attr->next;
-        if (attr->name && !strcasecmp(reinterpret_cast<const char *>(attr->name), attrName)) {
-            xmlRemoveProp(attr);
-        }
-        attr = next;
-    }
-}
-
-static void setAttrInPlace(xmlNode *node, const char *attrName, const char *value)
-{
-    if (!node) {
-        return;
-    }
-    for (xmlAttr *attr = node->properties; attr;) {
-        xmlAttr *next = attr->next;
-        if (attr->name) {
-            const char *existing = reinterpret_cast<const char *>(attr->name);
-            if (!strcasecmp(existing, attrName) && std::strcmp(existing, attrName) != 0) {
-                xmlRemoveProp(attr);
-            }
-        }
-        attr = next;
-    }
-    xmlSetProp(node, BAD_CAST attrName, BAD_CAST value);
-}
-
-static void removeChildElementsNamed(xmlNode *parent, const char *name)
-{
-    if (!parent) {
-        return;
-    }
-    for (xmlNode *child = parent->children; child;) {
-        xmlNode *next = child->next;
-        if (isElementNamed(child, name)) {
-            xmlUnlinkNode(child);
-            xmlFreeNode(child);
-        }
-        child = next;
-    }
-}
+using namespace XmlUtils;
 
 static void populateActionXml(xmlNode *keybindNode, const KeybindAction &action)
 {
@@ -223,7 +131,7 @@ KeybindConfig loadKeybinds()
                 continue;
             }
             if (isElementNamed(child, "key") && entry.key.isEmpty()) {
-                entry.key = xmlContentToQString(child);
+                entry.key = nodeContent(child);
                 continue;
             }
             if (!isElementNamed(child, "action")) {
@@ -262,7 +170,7 @@ KeybindConfig loadKeybinds()
                 }
                 const QString childName = QString::fromUtf8(
                         reinterpret_cast<const char *>(actionChild->name));
-                const QString childVal = xmlContentToQString(actionChild);
+                const QString childVal = nodeContent(actionChild);
                 if (!childName.compare(QStringLiteral("name"), Qt::CaseInsensitive)
                     && action.name.isEmpty()) {
                     action.name = childVal;
