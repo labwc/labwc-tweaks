@@ -53,6 +53,7 @@ set(PROJECT_SOURCES
     src/nodename.cpp src/nodename.h
 
     src/appearance.cpp src/appearance.h src/appearance.ui
+    src/theme-config.cpp src/theme-config.h
     src/behaviour.cpp src/behaviour.h src/behaviour.ui
     src/mouse.cpp src/mouse.h src/mouse.ui
     src/accel-curve.cpp src/accel-curve.h
@@ -161,6 +162,17 @@ target_link_libraries(t1007 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAG
 target_include_directories(t1007 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
 add_test(NAME t1007 COMMAND t1007)
 set_tests_properties(t1007 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+add_executable(t1008 tests/t1008-appearance-theme.cpp tests/tap.cpp
+    src/appearance.cpp src/appearance.h src/appearance.ui
+    src/theme-config.cpp src/find-themes.cpp
+    src/settings.cpp src/setting.cpp src/environment.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1008 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1008 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+set_target_properties(t1008 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
+add_test(NAME t1008 COMMAND t1008)
+set_tests_properties(t1008 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
 #===================================================================================================
 # Application

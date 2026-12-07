@@ -55,6 +55,16 @@
           <item row="1" column="1">
            <widget class="QComboBox" name="iconTheme"/>
           </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_fallbackAppIcon">
+            <property name="text">
+             <string>Fallback app icon</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QLineEdit" name="fallbackAppIcon"/>
+          </item>
          </layout>
         </widget>
        </item>
@@ -136,6 +146,87 @@
           </item>
           <item row="1" column="1">
            <widget class="QComboBox" name="maximizedDecoration"/>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_titlebarLayout">
+            <property name="text">
+             <string>Button layout</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QComboBox" name="titlebarLayout">
+            <property name="editable">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0" colspan="2">
+           <widget class="QCheckBox" name="showTitle">
+            <property name="text">
+             <string>Show window title in titlebar</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0" colspan="2">
+           <widget class="QCheckBox" name="keepBorder">
+            <property name="text">
+             <string>Keep window border when titlebar is hidden</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupBox_fonts">
+         <property name="title">
+          <string>Fonts</string>
+         </property>
+         <layout class="QGridLayout" name="groupBox_fonts_gridLayout" columnstretch="0,1,0,0">
+          <property name="horizontalSpacing">
+           <number>16</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>8</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_fontPlace">
+            <property name="text">
+             <string>Element</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1" colspan="3">
+           <widget class="QComboBox" name="fontPlace"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_fontCurrent">
+            <property name="text">
+             <string>Font</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLabel" name="fontDisplayLabel">
+            <property name="text">
+             <string>Theme default</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QPushButton" name="fontSelectButton">
+            <property name="text">
+             <string>Choose...</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QPushButton" name="fontResetButton">
+            <property name="text">
+             <string>Reset</string>
+            </property>
+           </widget>
           </item>
          </layout>
         </widget>
