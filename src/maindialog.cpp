@@ -16,6 +16,7 @@
 #include "desktops.h"
 #include "windowswitcher.h"
 #include "regions.h"
+#include "windowrules.h"
 #include "touchscreen.h"
 #include "about.h"
 #include "template.h"
@@ -82,6 +83,11 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
     itemRegions->setIcon(QIcon::fromTheme("view-grid", QIcon::fromTheme("preferences-desktop")));
     itemRegions->setText(tr("Regions & Margins"));
 
+    QListWidgetItem *itemRules = new QListWidgetItem(list);
+    itemRules->setIcon(QIcon::fromTheme("preferences-system-windows-actions",
+                                        QIcon::fromTheme("preferences-desktop")));
+    itemRules->setText(tr("Window Rules"));
+
     QListWidgetItem *item4 = new QListWidgetItem(list);
     item4->setIcon(QIcon::fromTheme("preferences-desktop-touchscreen"));
     item4->setText(tr("Touchscreen"));
@@ -133,6 +139,9 @@ MainDialog::MainDialog(QWidget *parent) : QDialog(parent)
 
     m_pageRegions = new Regions();
     stack->addWidget(m_pageRegions);
+
+    m_pageWindowRules = new WindowRules();
+    stack->addWidget(m_pageWindowRules);
 
     m_pageTouchscreen = new Touchscreen();
     stack->addWidget(m_pageTouchscreen);
@@ -192,6 +201,7 @@ void MainDialog::activate()
     m_pageDesktops->activate();
     m_pageWindowSwitcher->activate();
     m_pageRegions->activate();
+    m_pageWindowRules->activate();
     m_pageTouchscreen->activate();
     m_pageAbout->loadInfo();
     m_pageAbout->getEnv();
@@ -213,6 +223,7 @@ void MainDialog::onApply()
     m_pageDesktops->onApply();
     m_pageWindowSwitcher->onApply();
     m_pageRegions->onApply();
+    m_pageWindowRules->onApply();
     m_pageTouchscreen->onApply();
 
     xml_save();

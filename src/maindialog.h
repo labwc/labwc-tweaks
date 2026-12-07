@@ -12,6 +12,7 @@ class Shortcuts;
 class Desktops;
 class WindowSwitcher;
 class Regions;
+class WindowRules;
 class Touchscreen;
 class About;
 class Template;
@@ -37,6 +38,7 @@ private:
     Desktops *m_pageDesktops;
     WindowSwitcher *m_pageWindowSwitcher;
     Regions *m_pageRegions;
+    WindowRules *m_pageWindowRules;
     Touchscreen *m_pageTouchscreen;
     About *m_pageAbout;
     Template *m_pageTemplate;
