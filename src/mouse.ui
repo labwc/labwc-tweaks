@@ -59,6 +59,47 @@
          </layout>
         </widget>
        </item>
+       <!-- Group Box - Device Profile -->
+       <item>
+        <widget class="QGroupBox" name="groupBox_deviceProfile">
+         <property name="title">
+          <string>Libinput Device Profile</string>
+         </property>
+         <layout class="QHBoxLayout" name="deviceProfileLayout">
+          <item>
+           <widget class="QLabel" name="label_deviceProfile">
+            <property name="text">
+             <string>Profile</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QComboBox" name="deviceProfileCombo"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="addProfileButton">
+            <property name="text">
+             <string>Add Profile...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="removeProfileButton">
+            <property name="text">
+             <string>Remove Profile</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="horizontalSpacer_profile">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+         </layout>
+        </widget>
+       </item>
        <!-- Group Box - Pointer General -->
        <item>
         <widget class="QGroupBox" name="groupBox_pointerGeneral">

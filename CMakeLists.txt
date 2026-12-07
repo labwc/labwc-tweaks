@@ -56,6 +56,7 @@ set(PROJECT_SOURCES
     src/theme-config.cpp src/theme-config.h
     src/behaviour.cpp src/behaviour.h src/behaviour.ui
     src/mouse.cpp src/mouse.h src/mouse.ui
+    src/libinput-devices.cpp src/libinput-devices.h
     src/accel-curve.cpp src/accel-curve.h
     src/accel-curve-editor.cpp src/accel-curve-editor.h
     src/keyboard.cpp src/keyboard.h src/keyboard.ui
@@ -127,9 +128,9 @@ add_test(t1001 t1001)
 
 add_executable(t1002 tests/t1002-custom-profile.cpp tests/tap.cpp
     src/accel-curve.cpp src/accel-curve-editor.cpp src/accel-curve-editor.h
-    src/mouse.cpp src/mouse.h src/mouse.ui src/find-themes.cpp
+    src/mouse.cpp src/mouse.h src/mouse.ui src/libinput-devices.cpp src/find-themes.cpp
     src/settings.cpp src/setting.cpp src/environment.cpp
-    src/xml.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
 target_link_libraries(t1002 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
 target_include_directories(t1002 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
 set_target_properties(t1002 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
@@ -256,6 +257,17 @@ target_include_directories(t1015 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCL
 set_target_properties(t1015 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
 add_test(NAME t1015 COMMAND t1015)
 set_tests_properties(t1015 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+add_executable(t1016 tests/t1016-libinput-devices.cpp tests/tap.cpp
+    src/accel-curve.cpp src/accel-curve-editor.cpp src/accel-curve-editor.h
+    src/mouse.cpp src/mouse.h src/mouse.ui src/libinput-devices.cpp src/find-themes.cpp
+    src/settings.cpp src/setting.cpp src/environment.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1016 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1016 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+set_target_properties(t1016 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
+add_test(NAME t1016 COMMAND t1016)
+set_tests_properties(t1016 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
 #===================================================================================================
 # Application
