@@ -30,10 +30,20 @@ struct LibinputDeviceProfile
     bool hasSameValues(const LibinputDeviceProfile &other) const;
 };
 
+struct AccelCurveData
+{
+    bool defined = false;
+    QString step;
+    QString points;
+};
+
 bool hasMultipleLibinputDevices();
 LibinputDeviceProfile loadDefaultLibinputProfile();
 void saveDefaultLibinputProfile(const LibinputDeviceProfile &profile,
                                 const LibinputDeviceProfile &previous);
+AccelCurveData loadDefaultAccelCurve(const QString &curveName);
+void saveDefaultAccelCurve(const QString &curveName, bool defined, const QString &step,
+                           const QString &points);
 QString loadDefaultCalibrationMatrix();
 void saveDefaultCalibrationMatrix(const QString &matrix);
 QVector<LibinputDeviceProfile> loadExtraLibinputProfiles();

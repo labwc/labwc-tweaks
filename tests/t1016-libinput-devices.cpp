@@ -3,6 +3,8 @@
 #include <QCheckBox>
 #include <QComboBox>
 #include <QDoubleSpinBox>
+#include <QGroupBox>
+#include <QLineEdit>
 #include <QSlider>
 #include <fstream>
 #include <memory>
@@ -10,6 +12,7 @@
 #include <string>
 #include <unistd.h>
 #include <vector>
+#include "accel-curve-editor.h"
 #include "libinput-devices.h"
 #include "mouse.h"
 #include "settings.h"
@@ -48,7 +51,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(18);
+    plan(25);
 
     std::vector<std::shared_ptr<Setting>> settings;
     settingsInit(&settings);
@@ -120,6 +123,63 @@ int main(int argc, char *argv[])
     ok1(reloaded.size() == 2);
     ok1(reloaded[1].category == "Logitech MX Master" && reloaded[1].naturalScroll
         && reloaded[1].accelProfile == "flat");
+    xml_finish();
+
+    // Multi-device custom acceleration curve when touchpad precedes default
+    {
+        std::ofstream file(filename);
+        file << "<labwc_config>\n"
+                "  <libinput>\n"
+                "    <device category=\"touchpad\">\n"
+                "      <accelProfile>custom</accelProfile>\n"
+                "      <motionCurve step=\"0.5\" points=\"0 0.5\"/>\n"
+                "    </device>\n"
+                "    <device category=\"default\">\n"
+                "      <accelProfile>custom</accelProfile>\n"
+                "      <motionCurve><step>0.25</step><points>0 0.4 1.0</points></motionCurve>\n"
+                "    </device>\n"
+                "  </libinput>\n"
+                "</labwc_config>\n";
+    }
+
+    settings.clear();
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+    AccelCurveData loadedCurve = loadDefaultAccelCurve(QStringLiteral("motionCurve"));
+    ok1(loadedCurve.defined && loadedCurve.step == "0.25"
+        && loadedCurve.points == "0 0.4 1.0");
+
+    Mouse curvePage;
+    curvePage.activate();
+    auto *motionEditor = curvePage.findChild<AccelCurveEditor *>("motionCurve");
+    ok1(motionEditor && motionEditor->findChild<QGroupBox *>("defined")->isChecked()
+        && motionEditor->findChild<QLineEdit *>("step")->text() == "0.25"
+        && motionEditor->findChild<QLineEdit *>("points")->text() == "0 0.4 1.0");
+
+    motionEditor->findChild<QLineEdit *>("points")->setText("0 0.6 1.2");
+    curvePage.onApply();
+    xml_save();
+    xml_finish();
+
+    std::string curveSavedText;
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        curveSavedText = ss.str();
+    }
+
+    ok1(xml_init(filename));
+    ok1(loadDefaultAccelCurve(QStringLiteral("motionCurve")).points == "0 0.6 1.2"
+        && curveSavedText.find("points=\"0 0.5\"") != std::string::npos);
+
+    saveDefaultAccelCurve(QStringLiteral("motionCurve"), false, QString(), QString());
+    xml_save();
+    xml_finish();
+
+    ok1(xml_init(filename));
+    ok1(!loadDefaultAccelCurve(QStringLiteral("motionCurve")).defined
+        && QString(xml_get("points.motionCurve.device.libinput.labwc_config")) == "0 0.5");
     xml_finish();
 
     unlink(filename);

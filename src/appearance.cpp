@@ -168,7 +168,13 @@ void Appearance::chooseCurrentFont()
     ThemeFontConfig &cfg = m_fonts[idx];
     QFont initial(cfg.name, cfg.size);
     initial.setBold(!cfg.weight.compare(QStringLiteral("bold"), Qt::CaseInsensitive));
-    initial.setItalic(!cfg.slant.compare(QStringLiteral("italic"), Qt::CaseInsensitive));
+    if (!cfg.slant.compare(QStringLiteral("italic"), Qt::CaseInsensitive)) {
+        initial.setStyle(QFont::StyleItalic);
+    } else if (!cfg.slant.compare(QStringLiteral("oblique"), Qt::CaseInsensitive)) {
+        initial.setStyle(QFont::StyleOblique);
+    } else {
+        initial.setStyle(QFont::StyleNormal);
+    }
 
     bool ok = false;
     const QFont chosen = QFontDialog::getFont(&ok, initial, this, tr("Select Font"));
@@ -179,7 +185,17 @@ void Appearance::chooseCurrentFont()
     cfg.name = chosen.family();
     cfg.size = chosen.pointSize() > 0 ? chosen.pointSize() : 10;
     cfg.weight = chosen.bold() ? QStringLiteral("bold") : QStringLiteral("normal");
-    cfg.slant = chosen.italic() ? QStringLiteral("italic") : QStringLiteral("normal");
+    switch (chosen.style()) {
+    case QFont::StyleItalic:
+        cfg.slant = QStringLiteral("italic");
+        break;
+    case QFont::StyleOblique:
+        cfg.slant = QStringLiteral("oblique");
+        break;
+    default:
+        cfg.slant = QStringLiteral("normal");
+        break;
+    }
     cfg.defined = true;
     cfg.dirty = true;
     updateFontDisplay();

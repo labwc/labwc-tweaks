@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-2.0-only
 #include "tablet-config.h"
+#include <QtGlobal>
 #include <libxml/tree.h>
 #include "xml-utils.h"
 #include "xml.h"
@@ -84,14 +85,20 @@ void saveTabletConfig(TabletConfig &config)
         removeAttrCaseInsensitive(tabletNode, "mapToOutput");
         setChildElementText(tabletNode, "mapToOutput", config.mapToOutput.trimmed(), true);
 
-        xmlNode *areaNode = ensureChildElement(tabletNode, "area");
-        setAttrInPlace(areaNode, "top", QString::number(config.areaTop, 'g', 6).toUtf8().constData());
-        setAttrInPlace(areaNode, "left",
-                       QString::number(config.areaLeft, 'g', 6).toUtf8().constData());
-        setAttrInPlace(areaNode, "width",
-                       QString::number(config.areaWidth, 'g', 6).toUtf8().constData());
-        setAttrInPlace(areaNode, "height",
-                       QString::number(config.areaHeight, 'g', 6).toUtf8().constData());
+        if (qFuzzyIsNull(config.areaTop) && qFuzzyIsNull(config.areaLeft)
+            && qFuzzyIsNull(config.areaWidth) && qFuzzyIsNull(config.areaHeight)) {
+            removeChildElementsNamed(tabletNode, "area");
+        } else {
+            xmlNode *areaNode = ensureChildElement(tabletNode, "area");
+            setAttrInPlace(areaNode, "top",
+                           QString::number(config.areaTop, 'g', 6).toUtf8().constData());
+            setAttrInPlace(areaNode, "left",
+                           QString::number(config.areaLeft, 'g', 6).toUtf8().constData());
+            setAttrInPlace(areaNode, "width",
+                           QString::number(config.areaWidth, 'g', 6).toUtf8().constData());
+            setAttrInPlace(areaNode, "height",
+                           QString::number(config.areaHeight, 'g', 6).toUtf8().constData());
+        }
 
         removeChildElementsNamed(tabletNode, "map");
         for (const TabletButtonMap &m : config.maps) {

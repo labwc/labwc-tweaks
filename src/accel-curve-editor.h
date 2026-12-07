@@ -22,6 +22,7 @@ signals:
 private:
     void updateValidation();
 
+    QString m_name;
     QString m_path;
     QGroupBox *m_defined;
     QLineEdit *m_step;

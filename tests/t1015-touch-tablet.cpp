@@ -7,6 +7,8 @@
 #include <QTableWidget>
 #include <fstream>
 #include <memory>
+#include <sstream>
+#include <string>
 #include <unistd.h>
 #include <vector>
 #include "libinput-devices.h"
@@ -54,7 +56,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(23);
+    plan(26);
 
     std::vector<std::shared_ptr<Setting>> settings;
     settingsInit(&settings);
@@ -115,6 +117,28 @@ int main(int argc, char *argv[])
     ok1(cfg.areaTop == 1.5 && cfg.areaHeight == 120.0);
     ok1(cfg.maps.size() == 2 && cfg.maps[0].button == "Tip");
     ok1(cfg.toolMotion == "absolute" && cfg.relativeMotionSensitivity == 1.8);
+
+    // Resetting area to all zeros removes <area> from XML
+    cfg.areaTop = 0.0;
+    cfg.areaLeft = 0.0;
+    cfg.areaWidth = 0.0;
+    cfg.areaHeight = 0.0;
+    cfg.tabletDirty = true;
+    saveTabletConfig(cfg);
+    xml_save();
+    xml_finish();
+
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        ok1(ss.str().find("<area") == std::string::npos);
+    }
+
+    ok1(xml_init(filename));
+    TabletConfig zeroReloaded = loadTabletConfig();
+    ok1(zeroReloaded.areaTop == 0.0 && zeroReloaded.areaWidth == 0.0
+        && zeroReloaded.rotate == 180);
     xml_finish();
 
     unlink(filename);

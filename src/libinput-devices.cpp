@@ -215,6 +215,60 @@ QString loadDefaultCalibrationMatrix()
     return QString();
 }
 
+AccelCurveData loadDefaultAccelCurve(const QString &curveName)
+{
+    AccelCurveData data;
+    xmlDoc *doc = xml_get_doc();
+    if (!doc) {
+        return data;
+    }
+    xmlNode *root = xmlDocGetRootElement(doc);
+    xmlNode *libinputNode = findChildElement(root, "libinput");
+    xmlNode *dev = findDefaultDeviceNode(libinputNode);
+    if (!dev) {
+        return data;
+    }
+    if (xmlNode *curveNode = findChildElement(dev, curveName.toUtf8().constData())) {
+        data.defined = true;
+        data.step = getAttrOrChildText(curveNode, "step");
+        data.points = getAttrOrChildText(curveNode, "points");
+    }
+    return data;
+}
+
+void saveDefaultAccelCurve(const QString &curveName, bool defined, const QString &step,
+                           const QString &points)
+{
+    xmlDoc *doc = xml_get_doc();
+    if (!doc) {
+        return;
+    }
+    xmlNode *root = xmlDocGetRootElement(doc);
+    if (!root) {
+        return;
+    }
+    xmlNode *libinputNode = findChildElement(root, "libinput");
+    xmlNode *dev = findDefaultDeviceNode(libinputNode);
+    if (!defined) {
+        if (dev) {
+            removeChildElementsNamed(dev, curveName.toUtf8().constData());
+        }
+        return;
+    }
+
+    if (!libinputNode) {
+        libinputNode = ensureChildElement(root, "libinput");
+    }
+    if (!dev) {
+        dev = xmlNewChild(libinputNode, nullptr, BAD_CAST "device", nullptr);
+    }
+    const QByteArray curveUtf8 = curveName.toUtf8();
+    removeChildElementsNamed(dev, curveUtf8.constData());
+    xmlNode *curveNode = xmlNewChild(dev, nullptr, BAD_CAST curveUtf8.constData(), nullptr);
+    setChildElementText(curveNode, "step", step);
+    setChildElementText(curveNode, "points", points);
+}
+
 void saveDefaultCalibrationMatrix(const QString &matrix)
 {
     xmlDoc *doc = xml_get_doc();
