@@ -64,6 +64,8 @@ set(PROJECT_SOURCES
     src/desktops-config.cpp src/desktops-config.h
     src/windowswitcher.cpp src/windowswitcher.h src/windowswitcher.ui
     src/windowswitcher-config.cpp src/windowswitcher-config.h
+    src/regions.cpp src/regions.h src/regions.ui
+    src/regions-config.cpp src/regions-config.h
     src/keybind.cpp src/keybind.h
     src/keybindmodel.cpp src/keybindmodel.h
     src/keybind-recorder.cpp src/keybind-recorder.h
@@ -206,6 +208,15 @@ target_include_directories(t1011 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCL
 set_target_properties(t1011 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
 add_test(NAME t1011 COMMAND t1011)
 set_tests_properties(t1011 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+
+add_executable(t1012 tests/t1012-regions-margins.cpp tests/tap.cpp
+    src/regions.cpp src/regions.h src/regions.ui src/regions-config.cpp
+    src/xml.cpp src/xml-utils.cpp src/xml-prettify.cpp src/parse-bool.cpp src/nodename.cpp)
+target_link_libraries(t1012 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets ${GLIB_LDFLAGS} ${LIBXML2_LIBRARIES})
+target_include_directories(t1012 PRIVATE src ${GLIB_INCLUDE_DIRS} ${LIBXML2_INCLUDE_DIR})
+set_target_properties(t1012 PROPERTIES AUTOUIC_SEARCH_PATHS "${CMAKE_SOURCE_DIR}/src")
+add_test(NAME t1012 COMMAND t1012)
+set_tests_properties(t1012 PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 
 #===================================================================================================
 # Application
