@@ -240,6 +240,68 @@
             </property>
            </widget>
           </item>
+          <item row="4" column="0">
+           <widget class="QLabel" name="label_snapRangeInner">
+            <property name="text">
+             <string>Edge snap range (inner / outer)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="1">
+           <layout class="QHBoxLayout" name="snapRangeLayout">
+            <item>
+             <widget class="QSpinBox" name="snapRangeInner">
+              <property name="suffix">
+               <string> px</string>
+              </property>
+              <property name="maximum">
+               <number>200</number>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="snapRangeOuter">
+              <property name="suffix">
+               <string> px</string>
+              </property>
+              <property name="maximum">
+               <number>200</number>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item row="5" column="0">
+           <widget class="QLabel" name="label_snapOverlayDelay">
+            <property name="text">
+             <string>Overlay delay (inner / outer)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="1">
+           <layout class="QHBoxLayout" name="snapOverlayDelayLayout">
+            <item>
+             <widget class="QSpinBox" name="snapOverlayDelayInner">
+              <property name="suffix">
+               <string> ms</string>
+              </property>
+              <property name="maximum">
+               <number>5000</number>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QSpinBox" name="snapOverlayDelayOuter">
+              <property name="suffix">
+               <string> ms</string>
+              </property>
+              <property name="maximum">
+               <number>5000</number>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
          </layout>
         </widget>
        </item>
@@ -506,6 +568,129 @@
            <widget class="QCheckBox" name="useFilter">
             <property name="text">
              <string>Use bilinear filter</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupBox_core">
+         <property name="title">
+          <string>Core &amp; Outputs</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_core" columnstretch="0,0,1">
+          <property name="horizontalSpacing">
+           <number>16</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>8</number>
+          </property>
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_adaptiveSync">
+            <property name="text">
+             <string>Adaptive sync (VRR)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="adaptiveSync"/>
+          </item>
+          <item row="0" column="2">
+           <spacer name="horizontalSpacer_core">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item row="1" column="0" colspan="2">
+           <widget class="QCheckBox" name="allowTearing">
+            <property name="text">
+             <string>Allow tearing</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0" colspan="2">
+           <widget class="QCheckBox" name="primarySelection">
+            <property name="text">
+             <string>Enable primary selection (middle-click paste)</string>
+            </property>
+           </widget>
+          </item>
+          <item row="3" column="0" colspan="2">
+           <widget class="QCheckBox" name="xwaylandPersistence">
+            <property name="text">
+             <string>Keep XWayland running persistently</string>
+            </property>
+           </widget>
+          </item>
+          <item row="4" column="0" colspan="2">
+           <widget class="QCheckBox" name="autoEnableOutputs">
+            <property name="text">
+             <string>Auto-enable newly connected outputs</string>
+            </property>
+           </widget>
+          </item>
+          <item row="5" column="0" colspan="2">
+           <widget class="QCheckBox" name="reuseOutputMode">
+            <property name="text">
+             <string>Reuse output mode on hotplug</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="0">
+           <widget class="QLabel" name="label_promptCommand">
+            <property name="text">
+             <string>Prompt command</string>
+            </property>
+           </widget>
+          </item>
+          <item row="6" column="1" colspan="2">
+           <widget class="QLineEdit" name="promptCommand"/>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QGroupBox" name="groupBox_menu">
+         <property name="title">
+          <string>Menu</string>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_menu" columnstretch="0,0,1">
+          <property name="horizontalSpacing">
+           <number>16</number>
+          </property>
+          <property name="verticalSpacing">
+           <number>8</number>
+          </property>
+          <item row="0" column="0" colspan="2">
+           <widget class="QCheckBox" name="menuShowIcons">
+            <property name="text">
+             <string>Show icons in menus</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <spacer name="horizontalSpacer_menu">
+            <property name="orientation">
+             <enum>Qt::Orientation::Horizontal</enum>
+            </property>
+           </spacer>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_menuIgnorePeriod">
+            <property name="text">
+             <string>Ignore button release period</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QSpinBox" name="menuIgnoreButtonReleasePeriod">
+            <property name="suffix">
+             <string> ms</string>
+            </property>
+            <property name="maximum">
+             <number>5000</number>
             </property>
            </widget>
           </item>
