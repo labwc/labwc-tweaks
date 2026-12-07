@@ -15,6 +15,7 @@ class WindowSwitcher;
 class Regions;
 class WindowRules;
 class Touchscreen;
+class Tablet;
 class About;
 class Template;
 
@@ -42,6 +43,7 @@ private:
     Regions *m_pageRegions;
     WindowRules *m_pageWindowRules;
     Touchscreen *m_pageTouchscreen;
+    Tablet *m_pageTablet;
     About *m_pageAbout;
     Template *m_pageTemplate;
 };
