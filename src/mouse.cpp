@@ -1,4 +1,6 @@
 #include "mouse.h"
+#include <QInputDialog>
+#include <QSignalBlocker>
 #include "accel-curve-editor.h"
 #include "environment.h"
 #include "find-themes.h"
@@ -25,9 +27,13 @@ Mouse::Mouse(QWidget *parent) : QWidget(parent), ui(new Ui::pageMouse)
         const bool custom = ui->accelProfile->currentData().toString() == "custom";
         ui->pointerSpeed->setEnabled(!custom);
         ui->label_pointerSpeed->setEnabled(!custom);
-        ui->customCurves->setEnabled(custom);
+        ui->customCurves->setEnabled(custom && m_currentProfileIndex == 0);
         emit validityChanged(isValid());
     });
+    connect(ui->deviceProfileCombo, &QComboBox::currentIndexChanged, this,
+            &Mouse::onProfileChanged);
+    connect(ui->addProfileButton, &QPushButton::clicked, this, &Mouse::addDeviceProfile);
+    connect(ui->removeProfileButton, &QPushButton::clicked, this, &Mouse::removeDeviceProfile);
 }
 
 Mouse::~Mouse()
@@ -213,10 +219,174 @@ void Mouse::activate()
     for (auto curve : m_curves) {
         curve->activate();
     }
+
+    m_extraProfiles = loadExtraLibinputProfiles();
+    m_deletedProfiles.clear();
+    if (hasMultipleLibinputDevices()) {
+        m_defaultProfile = loadDefaultLibinputProfile();
+        applyProfileToUi(m_defaultProfile);
+    } else {
+        m_defaultProfile = captureUiProfile(QStringLiteral("default"));
+    }
+    m_defaultDirty = false;
+
+    const QSignalBlocker blocker(ui->deviceProfileCombo);
+    ui->deviceProfileCombo->clear();
+    ui->deviceProfileCombo->addItem(tr("Default (all devices)"), QStringLiteral("default"));
+    for (const LibinputDeviceProfile &p : m_extraProfiles) {
+        ui->deviceProfileCombo->addItem(p.category, p.category);
+    }
+    ui->deviceProfileCombo->setCurrentIndex(0);
+    m_currentProfileIndex = 0;
+    ui->removeProfileButton->setEnabled(false);
+}
+
+LibinputDeviceProfile Mouse::captureUiProfile(const QString &category) const
+{
+    LibinputDeviceProfile p;
+    p.category = category;
+    p.naturalScroll = ui->naturalScroll->isChecked();
+    p.leftHanded = ui->leftHanded->isChecked();
+    p.pointerSpeed = static_cast<float>(ui->pointerSpeed->value()) / 10.0f;
+    p.accelProfile = DATA(ui->accelProfile);
+    p.tap = ui->tap->isChecked();
+    p.tapButtonMap = DATA(ui->tapButtonMap);
+    p.tapAndDrag = ui->tapAndDrag->isChecked();
+    p.dragLock = ui->dragLock->isChecked();
+    p.threeFingerDrag = ui->threeFingerDrag->isChecked();
+    p.middleEmulation = ui->middleEmulation->isChecked();
+    p.disableWhileTyping = ui->disableWhileTyping->isChecked();
+    p.clickMethod = DATA(ui->clickMethod);
+    p.scrollMethod = DATA(ui->scrollMethod);
+    p.sendEventsMode = DATA(ui->sendEventsMode);
+    p.scrollFactor = static_cast<float>(ui->scrollFactor->value());
+    return p;
+}
+
+static void selectComboByData(QComboBox *combo, const QString &value)
+{
+    for (int i = 0; i < combo->count(); ++i) {
+        if (!combo->itemData(i).toString().compare(value, Qt::CaseInsensitive)) {
+            combo->setCurrentIndex(i);
+            return;
+        }
+    }
+}
+
+void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
+{
+    ui->naturalScroll->setChecked(p.naturalScroll);
+    ui->leftHanded->setChecked(p.leftHanded);
+    ui->pointerSpeed->setValue(static_cast<int>(p.pointerSpeed * 10.0f));
+    selectComboByData(ui->accelProfile, p.accelProfile);
+    ui->tap->setChecked(p.tap);
+    selectComboByData(ui->tapButtonMap, p.tapButtonMap);
+    ui->tapAndDrag->setChecked(p.tapAndDrag);
+    ui->dragLock->setChecked(p.dragLock);
+    ui->threeFingerDrag->setChecked(p.threeFingerDrag);
+    ui->middleEmulation->setChecked(p.middleEmulation);
+    ui->disableWhileTyping->setChecked(p.disableWhileTyping);
+    selectComboByData(ui->clickMethod, p.clickMethod);
+    selectComboByData(ui->scrollMethod, p.scrollMethod);
+    selectComboByData(ui->sendEventsMode, p.sendEventsMode);
+    ui->scrollFactor->setValue(p.scrollFactor);
+
+    const bool custom = ui->accelProfile->currentData().toString() == "custom";
+    ui->customCurves->setEnabled(custom && m_currentProfileIndex == 0);
+}
+
+void Mouse::onProfileChanged(int newIndex)
+{
+    if (m_switchingProfile || newIndex < 0 || newIndex == m_currentProfileIndex) {
+        return;
+    }
+    m_switchingProfile = true;
+
+    if (m_currentProfileIndex == 0) {
+        LibinputDeviceProfile current = captureUiProfile(QStringLiteral("default"));
+        if (!current.hasSameValues(m_defaultProfile)) {
+            m_defaultProfile = current;
+            m_defaultDirty = true;
+        }
+    } else if (m_currentProfileIndex - 1 < m_extraProfiles.size()) {
+        LibinputDeviceProfile &oldP = m_extraProfiles[m_currentProfileIndex - 1];
+        LibinputDeviceProfile current = captureUiProfile(oldP.category);
+        if (!current.hasSameValues(oldP)) {
+            current.xmlNodePtr = oldP.xmlNodePtr;
+            current.isNew = oldP.isNew;
+            current.dirty = true;
+            oldP = current;
+        }
+    }
+
+    m_currentProfileIndex = newIndex;
+    ui->removeProfileButton->setEnabled(newIndex > 0);
+    if (newIndex == 0) {
+        applyProfileToUi(m_defaultProfile);
+    } else if (newIndex - 1 < m_extraProfiles.size()) {
+        applyProfileToUi(m_extraProfiles.at(newIndex - 1));
+    }
+
+    m_switchingProfile = false;
+    emit validityChanged(isValid());
+}
+
+void Mouse::addDeviceProfile()
+{
+    QStringList suggestions = { QStringLiteral("touchpad"), QStringLiteral("non-touch"),
+                                QStringLiteral("touch") };
+    bool ok = false;
+    const QString category = QInputDialog::getItem(
+            this, tr("Add Libinput Device Profile"),
+            tr("Category (touchpad, non-touch, touch) or exact device name:"), suggestions, 0,
+            true, &ok);
+    const QString trimmed = category.trimmed();
+    if (!ok || trimmed.isEmpty() || !trimmed.compare(QStringLiteral("default"), Qt::CaseInsensitive)) {
+        return;
+    }
+
+    for (int i = 0; i < m_extraProfiles.size(); ++i) {
+        if (!m_extraProfiles.at(i).category.compare(trimmed, Qt::CaseInsensitive)) {
+            ui->deviceProfileCombo->setCurrentIndex(i + 1);
+            return;
+        }
+    }
+
+    LibinputDeviceProfile p;
+    p.category = trimmed;
+    p.isNew = true;
+    p.dirty = true;
+    m_extraProfiles.append(p);
+    ui->deviceProfileCombo->addItem(trimmed, trimmed);
+    ui->deviceProfileCombo->setCurrentIndex(ui->deviceProfileCombo->count() - 1);
+}
+
+void Mouse::removeDeviceProfile()
+{
+    if (m_currentProfileIndex <= 0 || m_currentProfileIndex - 1 >= m_extraProfiles.size()) {
+        return;
+    }
+    const int extraIdx = m_currentProfileIndex - 1;
+    if (!m_extraProfiles[extraIdx].isNew && m_extraProfiles[extraIdx].xmlNodePtr) {
+        m_deletedProfiles.append(m_extraProfiles[extraIdx].xmlNodePtr);
+    }
+
+    m_switchingProfile = true;
+    m_extraProfiles.removeAt(extraIdx);
+    ui->deviceProfileCombo->removeItem(m_currentProfileIndex);
+    m_currentProfileIndex = 0;
+    ui->deviceProfileCombo->setCurrentIndex(0);
+    ui->removeProfileButton->setEnabled(false);
+    applyProfileToUi(m_defaultProfile);
+    m_switchingProfile = false;
+    emit validityChanged(isValid());
 }
 
 bool Mouse::isValid() const
 {
+    if (m_currentProfileIndex != 0) {
+        return true;
+    }
     if (ui->accelProfile->currentData().toString() != "custom") {
         return true;
     }
@@ -233,30 +403,61 @@ void Mouse::onApply()
     if (!isValid()) {
         return;
     }
-    if (ui->accelProfile->currentData().toString() == "custom") {
-        for (auto curve : m_curves) {
-            curve->onApply();
+
+    if (m_currentProfileIndex == 0) {
+        if (ui->accelProfile->currentData().toString() == "custom") {
+            for (auto curve : m_curves) {
+                curve->onApply();
+            }
+        }
+        if (hasMultipleLibinputDevices()) {
+            LibinputDeviceProfile updated = captureUiProfile(QStringLiteral("default"));
+            saveDefaultLibinputProfile(updated, m_defaultProfile);
+            m_defaultProfile = updated;
+        } else {
+            /* ~/.config/labwc/rc.xml */
+            setBool("/labwc_config/libinput/device/naturalScroll", ui->naturalScroll->isChecked());
+            setBool("/labwc_config/libinput/device/leftHanded", ui->leftHanded->isChecked());
+            if (ui->accelProfile->currentData().toString() != "custom") {
+                setFloat("/labwc_config/libinput/device/pointerSpeed",
+                         ui->pointerSpeed->value() / 10.0);
+            }
+            setStr("/labwc_config/libinput/device/accelProfile", DATA(ui->accelProfile));
+            setBool("/labwc_config/libinput/device/tap", ui->tap->isChecked());
+            setStr("/labwc_config/libinput/device/tapButtonMap", DATA(ui->tapButtonMap));
+            setBool("/labwc_config/libinput/device/tapAndDrag", ui->tapAndDrag->isChecked());
+            setBool("/labwc_config/libinput/device/dragLock", ui->dragLock->isChecked());
+            setBool("/labwc_config/libinput/device/threeFingerDrag",
+                    ui->threeFingerDrag->isChecked());
+            setBool("/labwc_config/libinput/device/middleEmulation",
+                    ui->middleEmulation->isChecked());
+            setBool("/labwc_config/libinput/device/disableWhileTyping",
+                    ui->disableWhileTyping->isChecked());
+            setStr("/labwc_config/libinput/device/clickMethod", DATA(ui->clickMethod));
+            setStr("/labwc_config/libinput/device/scrollMethod", DATA(ui->scrollMethod));
+            setStr("/labwc_config/libinput/device/sendEventsMode", DATA(ui->sendEventsMode));
+            setFloat("/labwc_config/libinput/device/scrollFactor", ui->scrollFactor->value());
+            m_defaultProfile = captureUiProfile(QStringLiteral("default"));
+        }
+        m_defaultDirty = false;
+    } else {
+        if (m_currentProfileIndex - 1 < m_extraProfiles.size()) {
+            LibinputDeviceProfile &active = m_extraProfiles[m_currentProfileIndex - 1];
+            LibinputDeviceProfile updated = captureUiProfile(active.category);
+            if (!updated.hasSameValues(active)) {
+                updated.xmlNodePtr = active.xmlNodePtr;
+                updated.isNew = active.isNew;
+                updated.dirty = true;
+                active = updated;
+            }
+        }
+        if (m_defaultDirty) {
+            saveDefaultLibinputProfile(m_defaultProfile, loadDefaultLibinputProfile());
+            m_defaultDirty = false;
         }
     }
-    /* ~/.config/labwc/rc.xml */
-    setBool("/labwc_config/libinput/device/naturalScroll", ui->naturalScroll->isChecked());
-    setBool("/labwc_config/libinput/device/leftHanded", ui->leftHanded->isChecked());
-    if (ui->accelProfile->currentData().toString() != "custom") {
-        setFloat("/labwc_config/libinput/device/pointerSpeed", ui->pointerSpeed->value() / 10.0);
-    }
-    setStr("/labwc_config/libinput/device/accelProfile", DATA(ui->accelProfile));
-    setBool("/labwc_config/libinput/device/tap", ui->tap->isChecked());
-    setStr("/labwc_config/libinput/device/tapButtonMap", DATA(ui->tapButtonMap));
-    setBool("/labwc_config/libinput/device/tapAndDrag", ui->tapAndDrag->isChecked());
-    setBool("/labwc_config/libinput/device/dragLock", ui->dragLock->isChecked());
-    setBool("/labwc_config/libinput/device/threeFingerDrag", ui->threeFingerDrag->isChecked());
-    setBool("/labwc_config/libinput/device/middleEmulation", ui->middleEmulation->isChecked());
-    setBool("/labwc_config/libinput/device/disableWhileTyping",
-            ui->disableWhileTyping->isChecked());
-    setStr("/labwc_config/libinput/device/clickMethod", DATA(ui->clickMethod));
-    setStr("/labwc_config/libinput/device/scrollMethod", DATA(ui->scrollMethod));
-    setStr("/labwc_config/libinput/device/sendEventsMode", DATA(ui->sendEventsMode));
-    setFloat("/labwc_config/libinput/device/scrollFactor", ui->scrollFactor->value());
+
+    saveExtraLibinputProfiles(m_extraProfiles, m_deletedProfiles);
 
     /* ~/.config/labwc/environment */
     setStr("XCURSOR_THEME", TEXT(ui->cursorTheme));
