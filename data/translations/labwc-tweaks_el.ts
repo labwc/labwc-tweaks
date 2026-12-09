@@ -4,32 +4,32 @@
 <context>
     <name>AccelCurveEditor</name>
     <message>
-        <location filename="../../src/accel-curve-editor.cpp" line="29"/>
+        <location filename="../../src/accel-curve-editor.cpp" line="30"/>
         <source>Positive spacing between input-speed samples.</source>
         <translation>Θετικό διάστημα μεταξύ των δειγμάτων ταχύτητας εισόδου.</translation>
     </message>
     <message>
-        <location filename="../../src/accel-curve-editor.cpp" line="30"/>
+        <location filename="../../src/accel-curve-editor.cpp" line="31"/>
         <source>Step</source>
         <translation>Βήμα</translation>
     </message>
     <message>
-        <location filename="../../src/accel-curve-editor.cpp" line="33"/>
+        <location filename="../../src/accel-curve-editor.cpp" line="34"/>
         <source>2 to 32 non-negative output speeds, separated by spaces. Labwc interpolates between samples and extrapolates beyond the last two.</source>
         <translation>2 έως 32 μη αρνητικές ταχύτητες εξόδου, χωρισμένες με κενά. Το Labwc εφαρμόζει παρεμβολή μεταξύ των δειγμάτων και παρεκβολή πέρα από τα δύο τελευταία.</translation>
     </message>
     <message>
-        <location filename="../../src/accel-curve-editor.cpp" line="35"/>
+        <location filename="../../src/accel-curve-editor.cpp" line="36"/>
         <source>Points</source>
         <translation>Σημεία</translation>
     </message>
     <message>
-        <location filename="../../src/accel-curve-editor.cpp" line="72"/>
+        <location filename="../../src/accel-curve-editor.cpp" line="80"/>
         <source>Step must be a positive, finite number.</source>
         <translation>Το βήμα πρέπει να είναι θετικός, πεπερασμένος αριθμός.</translation>
     </message>
     <message>
-        <location filename="../../src/accel-curve-editor.cpp" line="75"/>
+        <location filename="../../src/accel-curve-editor.cpp" line="83"/>
         <source>Enter 2 to 32 finite, non-negative numbers separated by spaces.</source>
         <translation>Εισαγάγετε 2 έως 32 πεπερασμένους, μη αρνητικούς αριθμούς χωρισμένους με κενά.</translation>
     </message>
@@ -37,95 +37,140 @@
 <context>
     <name>Appearance</name>
     <message>
-        <location filename="../../src/appearance.cpp" line="29"/>
+        <location filename="../../src/appearance.cpp" line="34"/>
         <source>Radius of server side decoration top corners</source>
         <translation>Ακτίνα στρογγυλοποίησης των επάνω γωνιών της διακόσμησης του διαχειριστή παραθύρων</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="34"/>
+        <location filename="../../src/appearance.cpp" line="39"/>
         <source>Render drop-shadows behind windows</source>
         <translation>Εμφάνιση σκιών πίσω από τα παράθυρα</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="39"/>
+        <location filename="../../src/appearance.cpp" line="44"/>
         <source>Render drop-shadows behind tiled windows</source>
         <translation>Εμφάνιση σκιών πίσω από παράθυρα σε παράθεση</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="53"/>
+        <location filename="../../src/appearance.cpp" line="61"/>
+        <source>Fallback icon name used when a window provides no icon</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="65"/>
         <source>Specify decorations for xdg-shell windows</source>
         <translation>Ορισμός διακοσμήσεων για παράθυρα xdg-shell</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="57"/>
+        <location filename="../../src/appearance.cpp" line="69"/>
         <source>Server Side Decoration (SSD)</source>
         <translation>Διακόσμηση από τον διαχειριστή παραθύρων (SSD)</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="59"/>
+        <location filename="../../src/appearance.cpp" line="71"/>
         <source>Client Side Decoration (CSD)</source>
         <translation>Διακόσμηση από την εφαρμογή (CSD)</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="74"/>
+        <location filename="../../src/appearance.cpp" line="86"/>
         <source>Show server side decorations on maximized windows</source>
         <translation>Εμφάνιση διακοσμήσεων του διαχειριστή παραθύρων σε μεγιστοποιημένα παράθυρα</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="77"/>
+        <location filename="../../src/appearance.cpp" line="89"/>
         <source>Titlebar</source>
         <translation>Γραμμή τίτλου</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.cpp" line="78"/>
+        <location filename="../../src/appearance.cpp" line="90"/>
         <source>None</source>
         <translation>Χωρίς</translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="113"/>
+        <source>Order of titlebar elements separated by &apos;:&apos; into left and right</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="126"/>
+        <source>Active Window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="127"/>
+        <source>Inactive Window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="128"/>
+        <source>Menu Header</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="129"/>
+        <source>Menu Item</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="130"/>
+        <source>On-Screen Display</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="142"/>
+        <source>Theme default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.cpp" line="180"/>
+        <source>Select Font</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>Behaviour</name>
     <message>
-        <location filename="../../src/behaviour.cpp" line="23"/>
+        <location filename="../../src/behaviour.cpp" line="26"/>
         <source>Placement policy for new windows</source>
         <translation>Πολιτική τοποθέτησης για νέα παράθυρα</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="25"/>
+        <location filename="../../src/behaviour.cpp" line="28"/>
         <source>Automatic</source>
         <translation>Αυτόματη</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="26"/>
+        <location filename="../../src/behaviour.cpp" line="29"/>
         <source>Cascade</source>
         <translation>Διαδοχική</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="27"/>
+        <location filename="../../src/behaviour.cpp" line="30"/>
         <source>Center</source>
         <translation>Στο κέντρο</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="28"/>
+        <location filename="../../src/behaviour.cpp" line="31"/>
         <source>Cursor</source>
         <translation>Στον δρομέα</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="43"/>
+        <location filename="../../src/behaviour.cpp" line="46"/>
         <source>Focus is given to window under mouse cursor</source>
         <translation>Η εστίαση δίνεται στο παράθυρο κάτω από τον δείκτη του ποντικιού</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="50"/>
+        <location filename="../../src/behaviour.cpp" line="53"/>
         <source>Requires cursor movement if followMouse is enabled</source>
         <translation>Όταν η εστίαση ακολουθεί το ποντίκι, απαιτείται κίνηση του δείκτη</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="69"/>
+        <location filename="../../src/behaviour.cpp" line="72"/>
         <source>Delay before raising the window</source>
         <translation>Καθυστέρηση πριν το παράθυρο έρθει στο προσκήνιο</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="83"/>
+        <location filename="../../src/behaviour.cpp" line="86"/>
         <source>Distance between windows and output edges when using movement actions</source>
         <translation>Απόσταση μεταξύ παραθύρων και άκρων της οθόνης κατά τη χρήση ενεργειών μετακίνησης</translation>
     </message>
@@ -135,126 +180,368 @@
         <translation></translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="93"/>
+        <location filename="../../src/behaviour.cpp" line="96"/>
         <source>Show an overlay when snapping a window to an output edge</source>
         <translation>Εμφάνιση επικάλυψης όταν ένα παράθυρο προσκολλάται σε άκρο της οθόνης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="105"/>
-        <location filename="../../src/behaviour.cpp" line="170"/>
+        <location filename="../../src/behaviour.cpp" line="154"/>
+        <location filename="../../src/behaviour.cpp" line="219"/>
         <source>Always</source>
         <translation>Πάντα</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="106"/>
+        <location filename="../../src/behaviour.cpp" line="155"/>
         <source>Only on regions</source>
         <translation>Μόνο σε περιοχές</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="107"/>
+        <location filename="../../src/behaviour.cpp" line="156"/>
         <source>Only on edges</source>
         <translation>Μόνο στα άκρα</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="108"/>
-        <location filename="../../src/behaviour.cpp" line="169"/>
+        <location filename="../../src/behaviour.cpp" line="157"/>
+        <location filename="../../src/behaviour.cpp" line="218"/>
         <source>Never</source>
         <translation>Ποτέ</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="136"/>
+        <location filename="../../src/behaviour.cpp" line="185"/>
         <source>Movement of cursor required for a tiled or maximized window to be moved</source>
         <translation>Κίνηση του δείκτη που απαιτείται για να μετακινηθεί ένα παράθυρο σε παράθεση ή μεγιστοποιημένο</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="159"/>
+        <location filename="../../src/behaviour.cpp" line="208"/>
         <source>Specify the thickness of border grab areas for the
 purposes of resizing windows</source>
         <translation>Καθορίζει το πάχος των περιοχών σύλληψης στα
 όρια για την αλλαγή μεγέθους των παραθύρων</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="58"/>
+        <location filename="../../src/behaviour.cpp" line="61"/>
         <source>Raise window to front when focused</source>
         <translation>Φέρνει το παράθυρο στο προσκήνιο όταν εστιάζεται</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="98"/>
+        <location filename="../../src/behaviour.cpp" line="147"/>
         <source>Maximize instead of snapping on top edge</source>
         <translation>Μεγιστοποίηση αντί για προσκόλληση στο επάνω άκρο</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="102"/>
+        <location filename="../../src/behaviour.cpp" line="151"/>
         <source>Snapping windows can trigger corresponding
 tiling events for native Wayland applications</source>
         <translation>Η προσκόλληση παραθύρων μπορεί να ενεργοποιήσει τα αντίστοιχα
 συμβάντα παράθεσης για εγγενείς εφαρμογές Wayland</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="126"/>
+        <location filename="../../src/behaviour.cpp" line="175"/>
         <source>Resist interactive moves and resizes of a window
  across screen edges</source>
         <translation>Αντίσταση στη διαδραστική μετακίνηση και αλλαγή μεγέθους ενός παραθύρου
 πέρα από τα άκρα της οθόνης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="131"/>
+        <location filename="../../src/behaviour.cpp" line="180"/>
         <source>Resist interactive moves and resizes of a window
  across the edges of any other window</source>
         <translation>Αντίσταση στη διαδραστική μετακίνηση και αλλαγή μεγέθους ενός παραθύρου
 πέρα από τα άκρα οποιουδήποτε άλλου παραθύρου</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="141"/>
+        <location filename="../../src/behaviour.cpp" line="190"/>
         <source>One-dimensional movement of cursor required for
 a vertically or horizontally maximized window to be moved</source>
         <translation>Απαιτούμενη μονοδιάστατη κίνηση του δρομέα για τη μετακίνηση
 ενός κατακόρυφα ή οριζόντια μεγιστοποιημένου παραθύρου</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="146"/>
+        <location filename="../../src/behaviour.cpp" line="195"/>
         <source>Application redraws its contents while resizing.
 If disabled, an outlined rectangle is shown</source>
         <translation>Η εφαρμογή επανασχεδιάζει τα περιεχόμενά της κατά την αλλαγή μεγέθους.
 Αν απενεργοποιηθεί, εμφανίζεται ένα ορθογώνιο περίγραμμα</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="153"/>
+        <location filename="../../src/behaviour.cpp" line="202"/>
         <source>Size of corner regions to which all &apos;Corner&apos; mousebinds contexts apply
  as well size of border region for which mouse resizing will apply in any direction.</source>
         <translation>Μέγεθος των γωνιακών περιοχών στις οποίες ισχύουν όλες οι αντιστοιχίσεις ποντικιού «Corner»,
 καθώς και της περιοχής περιγράμματος όπου η αλλαγή μεγέθους με το ποντίκι ισχύει προς οποιαδήποτε κατεύθυνση.</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="167"/>
+        <location filename="../../src/behaviour.cpp" line="216"/>
         <source>Show a small indicator on top of the window when resizing or moving</source>
         <translation>Εμφάνιση μιας μικρής ένδειξης επάνω στο παράθυρο κατά την αλλαγή μεγέθους ή τη μετακίνηση</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="171"/>
+        <location filename="../../src/behaviour.cpp" line="220"/>
         <source>Nonpixel</source>
         <translation>Μόνο με βήματα μεγέθους</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="187"/>
-        <location filename="../../src/behaviour.cpp" line="191"/>
+        <location filename="../../src/behaviour.cpp" line="236"/>
+        <location filename="../../src/behaviour.cpp" line="240"/>
         <source>For full screen magnifier set to -1</source>
         <translation>Ορίστε την τιμή -1 για μεγεθυντή πλήρους οθόνης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="195"/>
+        <location filename="../../src/behaviour.cpp" line="244"/>
         <source>Initial number of times by which magnified image is scaled</source>
         <translation>Αρχικός συντελεστής κλιμάκωσης της μεγεθυμένης εικόνας</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="199"/>
+        <location filename="../../src/behaviour.cpp" line="248"/>
         <source>Steps for changes on each call to &apos;ZoomIn&apos; or &apos;ZoomOut&apos;</source>
         <translation>Βήμα μεταβολής σε κάθε κλήση της ενέργειας «ZoomIn» ή «ZoomOut»</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.cpp" line="203"/>
+        <location filename="../../src/behaviour.cpp" line="252"/>
         <source>Apply a bilinear filter to the magnified image</source>
         <translation>Εφαρμογή διγραμμικού φίλτρου στη μεγεθυμένη εικόνα</translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.cpp" line="257"/>
+        <source>Disabled</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.cpp" line="258"/>
+        <source>Enabled</source>
+        <translation type="unfinished">Ενεργοποιημένη</translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.cpp" line="259"/>
+        <source>Fullscreen only</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Desktops</name>
+    <message>
+        <location filename="../../src/desktops.cpp" line="10"/>
+        <source>Set to 0 to disable the workspace switch OSD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.cpp" line="95"/>
+        <source>Add Workspace</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.cpp" line="95"/>
+        <location filename="../../src/desktops.cpp" line="113"/>
+        <source>Workspace name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.cpp" line="96"/>
+        <source>Workspace %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.cpp" line="113"/>
+        <source>Rename Workspace</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Keybind</name>
+    <message>
+        <location filename="../../src/keybind.cpp" line="289"/>
+        <source>Multiple actions (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind.cpp" line="318"/>
+        <source>(nested)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeybindDialog</name>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="111"/>
+        <source>Edit Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="111"/>
+        <source>Add Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="118"/>
+        <source>Shortcut:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="126"/>
+        <source>Trigger on key release (onRelease)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="130"/>
+        <source>This shortcut uses multiple or nested actions. Only the key combination can be changed here; the underlying XML actions will be preserved intact.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="142"/>
+        <source>Custom...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="143"/>
+        <source>Action:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="188"/>
+        <source>e.g. foot, lxqt-runner</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="189"/>
+        <source>Browse...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="193"/>
+        <source>Command:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="196"/>
+        <source>Select Executable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="216"/>
+        <source>Combine edges when snapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="217"/>
+        <source>Direction:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="229"/>
+        <source>e.g. top-left</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="230"/>
+        <source>Region:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="245"/>
+        <source>Wrap around workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="247"/>
+        <source>Follow window to destination</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="250"/>
+        <source>Destination:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="266"/>
+        <source>Open at cursor position</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="269"/>
+        <source>Menu:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="289"/>
+        <source>e.g. WarpCursor</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="290"/>
+        <source>Action name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="294"/>
+        <source>Attribute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="294"/>
+        <source>Value</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="300"/>
+        <source>Add Parameter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="301"/>
+        <source>Remove Parameter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="498"/>
+        <source>Invalid shortcut syntax (use e.g. W-Return, C-S-r, F12).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-dialog.cpp" line="502"/>
+        <source>Warning: &apos;%1&apos; is already assigned to another shortcut.</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeybindModel</name>
+    <message>
+        <location filename="../../src/keybindmodel.cpp" line="56"/>
+        <source>Shortcut</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybindmodel.cpp" line="58"/>
+        <source>Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybindmodel.cpp" line="60"/>
+        <source>Details</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>KeybindRecorder</name>
+    <message>
+        <location filename="../../src/keybind-recorder.cpp" line="17"/>
+        <source>e.g. W-Return, C-S-r</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-recorder.cpp" line="20"/>
+        <location filename="../../src/keybind-recorder.cpp" line="66"/>
+        <source>Record</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-recorder.cpp" line="23"/>
+        <source>Click and press a key combination (compositor shortcuts can be typed manually)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keybind-recorder.cpp" line="55"/>
+        <source>Press keys...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -505,22 +792,37 @@ If disabled, an outlined rectangle is shown</source>
         <translation>Ενεργοποίηση του Num Lock κατά την αναγνώριση νέου πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.cpp" line="132"/>
+        <location filename="../../src/keyboard.cpp" line="133"/>
+        <source>Global (shared across all windows)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keyboard.cpp" line="134"/>
+        <source>Per window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keyboard.cpp" line="135"/>
+        <source>Whether keyboard layout is global or remembered per window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keyboard.cpp" line="146"/>
         <source>Key combination to switch keyboard layout</source>
         <translation>Συνδυασμός πλήκτρων για την εναλλαγή διάταξης πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.cpp" line="148"/>
+        <location filename="../../src/keyboard.cpp" line="162"/>
         <source>Key</source>
         <translation>Πλήκτρο</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.cpp" line="148"/>
+        <location filename="../../src/keyboard.cpp" line="162"/>
         <source>Description</source>
         <translation>Περιγραφή</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.cpp" line="164"/>
+        <location filename="../../src/keyboard.cpp" line="178"/>
         <source>Select key combination</source>
         <translation>Επιλογή συνδυασμού πλήκτρων</translation>
     </message>
@@ -528,32 +830,67 @@ If disabled, an outlined rectangle is shown</source>
 <context>
     <name>MainDialog</name>
     <message>
-        <location filename="../../src/maindialog.cpp" line="48"/>
+        <location filename="../../src/maindialog.cpp" line="56"/>
         <source>Appearance</source>
         <translation>Εμφάνιση</translation>
     </message>
     <message>
-        <location filename="../../src/maindialog.cpp" line="52"/>
+        <location filename="../../src/maindialog.cpp" line="60"/>
         <source>Behaviour</source>
         <translation>Συμπεριφορά</translation>
     </message>
     <message>
-        <location filename="../../src/maindialog.cpp" line="56"/>
+        <location filename="../../src/maindialog.cpp" line="64"/>
         <source>Mouse &amp; Touchpad</source>
         <translation>Ποντίκι &amp; επιφάνεια αφής</translation>
     </message>
     <message>
-        <location filename="../../src/maindialog.cpp" line="60"/>
+        <location filename="../../src/maindialog.cpp" line="68"/>
+        <source>Mousebinds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="72"/>
         <source>Keyboard</source>
         <translation>Πληκτρολόγιο</translation>
     </message>
     <message>
-        <location filename="../../src/maindialog.cpp" line="64"/>
+        <location filename="../../src/maindialog.cpp" line="77"/>
+        <source>Shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="82"/>
+        <source>Workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="87"/>
+        <source>Window Switcher</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="91"/>
+        <source>Regions &amp; Margins</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="96"/>
+        <source>Window Rules</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="100"/>
         <source>Touchscreen</source>
         <translation>Οθόνη αφής</translation>
     </message>
     <message>
-        <location filename="../../src/maindialog.cpp" line="68"/>
+        <location filename="../../src/maindialog.cpp" line="105"/>
+        <source>Tablet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/maindialog.cpp" line="109"/>
         <source>About</source>
         <translation>Σχετικά</translation>
     </message>
@@ -561,85 +898,181 @@ If disabled, an outlined rectangle is shown</source>
 <context>
     <name>Mouse</name>
     <message>
-        <location filename="../../src/mouse.cpp" line="14"/>
+        <location filename="../../src/mouse.cpp" line="16"/>
         <source>Define Motion curve</source>
         <translation>Ορισμός καμπύλης κίνησης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="15"/>
+        <location filename="../../src/mouse.cpp" line="17"/>
         <source>Define Scroll curve</source>
         <translation>Ορισμός καμπύλης κύλισης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="16"/>
+        <location filename="../../src/mouse.cpp" line="18"/>
         <source>Define Fallback curve</source>
         <translation>Ορισμός εναλλακτικής καμπύλης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="77"/>
+        <location filename="../../src/mouse.cpp" line="84"/>
         <source>Flat</source>
         <translation>Σταθερό</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="78"/>
+        <location filename="../../src/mouse.cpp" line="85"/>
         <source>Adaptive</source>
         <translation>Προσαρμοζόμενο</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="79"/>
+        <location filename="../../src/mouse.cpp" line="86"/>
         <source>Custom</source>
         <translation>Προσαρμοσμένο</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="98"/>
+        <location filename="../../src/mouse.cpp" line="105"/>
         <source>left-right-middle</source>
         <translation>αριστερό-δεξί-μεσαίο</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="99"/>
+        <location filename="../../src/mouse.cpp" line="106"/>
         <source>left-middle-right</source>
         <translation>αριστερό-μεσαίο-δεξί</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="152"/>
-        <location filename="../../src/mouse.cpp" line="173"/>
+        <location filename="../../src/mouse.cpp" line="159"/>
+        <location filename="../../src/mouse.cpp" line="180"/>
         <source>None</source>
         <translation>Χωρίς</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="153"/>
+        <location filename="../../src/mouse.cpp" line="160"/>
         <source>Button Area</source>
         <translation>Περιοχή κουμπιών</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="154"/>
+        <location filename="../../src/mouse.cpp" line="161"/>
         <source>Clickfinger</source>
         <translation>Κλικ με δάχτυλα</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="170"/>
+        <location filename="../../src/mouse.cpp" line="177"/>
         <source>Two Finger</source>
         <translation>Με δύο δάχτυλα</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="171"/>
+        <location filename="../../src/mouse.cpp" line="178"/>
         <source>Edge</source>
         <translation>Στο άκρο</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="172"/>
+        <location filename="../../src/mouse.cpp" line="179"/>
         <source>On Button</source>
         <translation>Με κουμπί</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="194"/>
+        <location filename="../../src/mouse.cpp" line="201"/>
         <source>Enabled</source>
         <translation>Ενεργοποιημένη</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.cpp" line="196"/>
+        <location filename="../../src/mouse.cpp" line="203"/>
         <source>Disable with external mouse</source>
         <translation>Απενεργοποίηση με εξωτερικό ποντίκι</translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.cpp" line="236"/>
+        <source>Default (all devices)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.cpp" line="344"/>
+        <source>Add Libinput Device Profile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.cpp" line="345"/>
+        <source>Category (touchpad, non-touch, touch) or exact device name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>MousebindDialog</name>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="14"/>
+        <source>Edit Mousebind</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="14"/>
+        <source>Add Mousebind</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="47"/>
+        <source>This mousebind uses multiple or nested actions; its actions will be preserved intact.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="74"/>
+        <source>Optional key=value pairs (e.g. menu=client-menu, command=foot)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="90"/>
+        <source>Context:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="91"/>
+        <source>Event:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="92"/>
+        <source>Button / Direction:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="94"/>
+        <source>Action:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebind-dialog.cpp" line="95"/>
+        <source>Parameters:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Mousebinds</name>
+    <message>
+        <location filename="../../src/mousebinds.cpp" line="12"/>
+        <source>All contexts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.cpp" line="19"/>
+        <source>Context</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.cpp" line="19"/>
+        <source>Trigger</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.cpp" line="19"/>
+        <source>Event</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.cpp" line="19"/>
+        <source>Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.cpp" line="19"/>
+        <source>Details</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -656,6 +1089,192 @@ If disabled, an outlined rectangle is shown</source>
     </message>
 </context>
 <context>
+    <name>Regions</name>
+    <message>
+        <location filename="../../src/regions.cpp" line="45"/>
+        <source>Name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="45"/>
+        <source>X</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="45"/>
+        <source>Y</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="45"/>
+        <source>Width</source>
+        <translation type="unfinished">Πλάτος</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="45"/>
+        <source>Height</source>
+        <translation type="unfinished">Ύψος</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="50"/>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="50"/>
+        <source>Top</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="50"/>
+        <source>Bottom</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="50"/>
+        <source>Left</source>
+        <translation type="unfinished">Αριστερά</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="50"/>
+        <source>Right</source>
+        <translation type="unfinished">Δεξιά</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="106"/>
+        <source>All outputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="128"/>
+        <source>Add Snap Region</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="128"/>
+        <source>Edit Snap Region</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="140"/>
+        <source>Name:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="141"/>
+        <source>X (%):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="142"/>
+        <source>Y (%):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="143"/>
+        <source>Width (%):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="144"/>
+        <source>Height (%):</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="179"/>
+        <source>Add Screen Margin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="179"/>
+        <source>Edit Screen Margin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="184"/>
+        <source>Leave empty for all outputs (e.g. HDMI-A-1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="189"/>
+        <source> px</source>
+        <translation type="unfinished"> εικ.</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="198"/>
+        <source>Output:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="199"/>
+        <source>Top:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="200"/>
+        <source>Bottom:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="201"/>
+        <source>Left:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.cpp" line="202"/>
+        <source>Right:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>Tablet</name>
+    <message>
+        <location filename="../../src/tablet.cpp" line="20"/>
+        <source>Absolute</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="21"/>
+        <source>Relative</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="23"/>
+        <source>Leave empty to span all outputs (e.g. HDMI-A-1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="26"/>
+        <source>Tablet / Stylus Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="26"/>
+        <source>Mouse Button</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="130"/>
+        <source>Add Button Mapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="130"/>
+        <source>Edit Button Mapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="151"/>
+        <source>Tablet button:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.cpp" line="152"/>
+        <source>Mouse button:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Touchscreen</name>
     <message>
         <location filename="../../src/touchscreen.cpp" line="23"/>
@@ -663,24 +1282,243 @@ If disabled, an outlined rectangle is shown</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../../src/touchscreen.cpp" line="24"/>
+        <location filename="../../src/touchscreen.cpp" line="28"/>
         <source>Normal</source>
         <translation>Κανονική</translation>
     </message>
     <message>
-        <location filename="../../src/touchscreen.cpp" line="25"/>
+        <location filename="../../src/touchscreen.cpp" line="29"/>
         <source>Left</source>
         <translation>Αριστερά</translation>
     </message>
     <message>
-        <location filename="../../src/touchscreen.cpp" line="26"/>
+        <location filename="../../src/touchscreen.cpp" line="30"/>
         <source>Right</source>
         <translation>Δεξιά</translation>
     </message>
     <message>
-        <location filename="../../src/touchscreen.cpp" line="27"/>
+        <location filename="../../src/touchscreen.cpp" line="31"/>
         <source>Inverted</source>
         <translation>Ανεστραμμένη</translation>
+    </message>
+    <message>
+        <location filename="../../src/touchscreen.cpp" line="60"/>
+        <source>Optional (e.g. ELAN2514:00)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/touchscreen.cpp" line="62"/>
+        <source>Optional (e.g. HDMI-A-1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>WindowRuleDialog</name>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="28"/>
+        <source>Edit Window Rule</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="28"/>
+        <source>Add Window Rule</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="38"/>
+        <source>Match Criteria</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="41"/>
+        <source>app_id / WM_CLASS (wildcards * and ? allowed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="49"/>
+        <source>Match only the first matching window (matchOnce)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="53"/>
+        <source>Identifier:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="54"/>
+        <source>Title:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="55"/>
+        <source>Type:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="56"/>
+        <source>Sandbox engine:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="57"/>
+        <source>Sandbox app ID:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="62"/>
+        <source>Window Properties</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="66"/>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="67"/>
+        <source>Yes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="68"/>
+        <source>No</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="83"/>
+        <source>Actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="86"/>
+        <source>Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="86"/>
+        <source>Parameters</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="95"/>
+        <source>Add Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="96"/>
+        <source>Remove Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="105"/>
+        <source>Nested actions in this rule will be preserved intact.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="145"/>
+        <source>Add Rule Action</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="170"/>
+        <source>Optional key=value pairs (e.g. x=0 y=0)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="172"/>
+        <source>Action:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrule-dialog.cpp" line="173"/>
+        <source>Parameters:</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>WindowRules</name>
+    <message>
+        <location filename="../../src/windowrules.cpp" line="13"/>
+        <source>Identifier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrules.cpp" line="13"/>
+        <source>Title</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrules.cpp" line="13"/>
+        <source>Properties / Actions</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>WindowSwitcher</name>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="18"/>
+        <source>Classic</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="19"/>
+        <source>Thumbnail</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="21"/>
+        <source>All outputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="22"/>
+        <source>Focused output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="25"/>
+        <source>Content</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="25"/>
+        <source>Width</source>
+        <translation type="unfinished">Πλάτος</translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="25"/>
+        <source>Format</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="143"/>
+        <source>Add Field</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="143"/>
+        <source>Edit Field</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="162"/>
+        <source>Used when content is &apos;custom&apos;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="164"/>
+        <source>Content:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="165"/>
+        <source>Width:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.cpp" line="166"/>
+        <source>Format:</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -755,42 +1593,92 @@ If disabled, an outlined rectangle is shown</source>
         <translation>Θέμα εικονιδίων</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="64"/>
+        <location filename="../../src/appearance.ui" line="61"/>
+        <source>Fallback app icon</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="74"/>
         <source>Window Drop Shadows</source>
         <translation>Σκιές παραθύρων</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="76"/>
+        <location filename="../../src/appearance.ui" line="86"/>
         <source>Enable shadows</source>
         <translation>Ενεργοποίηση σκιών</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="83"/>
+        <location filename="../../src/appearance.ui" line="93"/>
         <source>Enable on tiled windows</source>
         <translation>Ενεργοποίηση σε παράθυρα σε παράθεση</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="100"/>
+        <location filename="../../src/appearance.ui" line="110"/>
         <source>Titlebar</source>
         <translation>Γραμμή τίτλου</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="112"/>
+        <location filename="../../src/appearance.ui" line="122"/>
         <source>Corner radius</source>
         <translation>Ακτίνα γωνιών</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="146"/>
+        <location filename="../../src/appearance.ui" line="153"/>
+        <source>Button layout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="167"/>
+        <source>Show window title in titlebar</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="174"/>
+        <source>Keep window border when titlebar is hidden</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="184"/>
+        <source>Fonts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="196"/>
+        <source>Element</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="206"/>
+        <source>Font</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="213"/>
+        <source>Theme default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="220"/>
+        <source>Choose...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="227"/>
+        <source>Reset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/appearance.ui" line="237"/>
         <source>Advanced</source>
         <translation>Για προχωρημένους</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="158"/>
+        <location filename="../../src/appearance.ui" line="249"/>
         <source>Decoration mode</source>
         <translation>Λειτουργία διακόσμησης</translation>
     </message>
     <message>
-        <location filename="../../src/appearance.ui" line="133"/>
+        <location filename="../../src/appearance.ui" line="143"/>
         <source>Maximized decoration</source>
         <translation>Διακόσμηση μεγιστοποιημένων παραθύρων</translation>
     </message>
@@ -830,14 +1718,16 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.ui" line="64"/>
         <location filename="../../src/behaviour.ui" line="208"/>
-        <location filename="../../src/behaviour.ui" line="268"/>
-        <location filename="../../src/behaviour.ui" line="292"/>
-        <location filename="../../src/behaviour.ui" line="309"/>
-        <location filename="../../src/behaviour.ui" line="323"/>
-        <location filename="../../src/behaviour.ui" line="358"/>
-        <location filename="../../src/behaviour.ui" line="379"/>
-        <location filename="../../src/behaviour.ui" line="425"/>
-        <location filename="../../src/behaviour.ui" line="455"/>
+        <location filename="../../src/behaviour.ui" line="255"/>
+        <location filename="../../src/behaviour.ui" line="265"/>
+        <location filename="../../src/behaviour.ui" line="330"/>
+        <location filename="../../src/behaviour.ui" line="354"/>
+        <location filename="../../src/behaviour.ui" line="371"/>
+        <location filename="../../src/behaviour.ui" line="385"/>
+        <location filename="../../src/behaviour.ui" line="420"/>
+        <location filename="../../src/behaviour.ui" line="441"/>
+        <location filename="../../src/behaviour.ui" line="487"/>
+        <location filename="../../src/behaviour.ui" line="517"/>
         <source> px</source>
         <translation> εικ.</translation>
     </message>
@@ -853,6 +1743,9 @@ If disabled, an outlined rectangle is shown</source>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="176"/>
+        <location filename="../../src/behaviour.ui" line="286"/>
+        <location filename="../../src/behaviour.ui" line="296"/>
+        <location filename="../../src/behaviour.ui" line="690"/>
         <source> ms</source>
         <translation> ms</translation>
     </message>
@@ -863,7 +1756,7 @@ If disabled, an outlined rectangle is shown</source>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="201"/>
-        <location filename="../../src/behaviour.ui" line="351"/>
+        <location filename="../../src/behaviour.ui" line="413"/>
         <source>Corner range</source>
         <translation>Εύρος γωνιών</translation>
     </message>
@@ -883,79 +1776,212 @@ If disabled, an outlined rectangle is shown</source>
         <translation>Εμφάνιση επικάλυψης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="508"/>
+        <location filename="../../src/behaviour.ui" line="246"/>
+        <source>Edge snap range (inner / outer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="277"/>
+        <source>Overlay delay (inner / outer)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="570"/>
         <source>Use bilinear filter</source>
         <translation>Χρήση διγραμμικού φίλτρου</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="249"/>
+        <location filename="../../src/behaviour.ui" line="580"/>
+        <source>Core &amp; Outputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="592"/>
+        <source>Adaptive sync (VRR)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="609"/>
+        <source>Allow tearing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="616"/>
+        <source>Enable primary selection (middle-click paste)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="623"/>
+        <source>Keep XWayland running persistently</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="630"/>
+        <source>Auto-enable newly connected outputs</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="637"/>
+        <source>Reuse output mode on hotplug</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="644"/>
+        <source>Prompt command</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="657"/>
+        <source>Menu</source>
+        <translation type="unfinished">Menu</translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="669"/>
+        <source>Show icons in menus</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="683"/>
+        <source>Ignore button release period</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/behaviour.ui" line="311"/>
         <source>Resistance</source>
         <translation>Αντίσταση</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="261"/>
+        <location filename="../../src/behaviour.ui" line="323"/>
         <source>Screen edge strength</source>
         <translation>Ισχύς αντίστασης στα άκρα της οθόνης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="285"/>
+        <location filename="../../src/behaviour.ui" line="347"/>
         <source>Window edge strength</source>
         <translation>Ισχύς αντίστασης στα άκρα των παραθύρων</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="302"/>
+        <location filename="../../src/behaviour.ui" line="364"/>
         <source>Threshold to unsnap</source>
         <translation>Κατώφλι αποκόλλησης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="316"/>
+        <location filename="../../src/behaviour.ui" line="378"/>
         <source>Threshold to unmaximize</source>
         <translation>Κατώφλι αναίρεσης μεγιστοποίησης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="339"/>
+        <location filename="../../src/behaviour.ui" line="401"/>
         <source>Resize</source>
         <translation>Αλλαγή μεγέθους</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="372"/>
+        <location filename="../../src/behaviour.ui" line="434"/>
         <source>Grab thickness</source>
         <translation>Πάχος περιοχής σύλληψης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="396"/>
+        <location filename="../../src/behaviour.ui" line="458"/>
         <source>Draw contents</source>
         <translation>Σχεδίαση περιεχομένων</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="386"/>
+        <location filename="../../src/behaviour.ui" line="448"/>
         <source>Show popup</source>
         <translation>Εμφάνιση αναδυόμενης ένδειξης</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="406"/>
+        <location filename="../../src/behaviour.ui" line="468"/>
         <source>Magnifier</source>
         <translation>Μεγεθυντής</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="418"/>
+        <location filename="../../src/behaviour.ui" line="480"/>
         <source>Width</source>
         <translation>Πλάτος</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="448"/>
+        <location filename="../../src/behaviour.ui" line="510"/>
         <source>Height</source>
         <translation>Ύψος</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="471"/>
+        <location filename="../../src/behaviour.ui" line="533"/>
         <source>Initial scale</source>
         <translation>Αρχική κλίμακα</translation>
     </message>
     <message>
-        <location filename="../../src/behaviour.ui" line="491"/>
+        <location filename="../../src/behaviour.ui" line="553"/>
         <source>Increment</source>
         <translation>Βήμα</translation>
+    </message>
+</context>
+<context>
+    <name>pageDesktops</name>
+    <message>
+        <location filename="../../src/desktops.ui" line="12"/>
+        <source>Workspace Switch OSD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="24"/>
+        <source>Popup duration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="31"/>
+        <source> ms</source>
+        <translation type="unfinished"> ms</translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="54"/>
+        <source>Workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="65"/>
+        <source>Named workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="72"/>
+        <source>Numbered workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="108"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="115"/>
+        <source>Rename</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="122"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="129"/>
+        <source>Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="136"/>
+        <source>Down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="176"/>
+        <source>Number of workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/desktops.ui" line="200"/>
+        <source>Name prefix</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -991,22 +2017,27 @@ If disabled, an outlined rectangle is shown</source>
         <translation>Ενεργοποίηση κατά την εκκίνηση</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.ui" line="90"/>
+        <location filename="../../src/keyboard.ui" line="86"/>
+        <source>Layout scope</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/keyboard.ui" line="100"/>
         <source>Keyboard Layout</source>
         <translation>Διάταξη πληκτρολογίου</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.ui" line="120"/>
+        <location filename="../../src/keyboard.ui" line="130"/>
         <source>Add</source>
         <translation>Προσθήκη</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.ui" line="127"/>
+        <location filename="../../src/keyboard.ui" line="137"/>
         <source>Remove</source>
         <translation>Αφαίρεση</translation>
     </message>
     <message>
-        <location filename="../../src/keyboard.ui" line="136"/>
+        <location filename="../../src/keyboard.ui" line="146"/>
         <source>Layout switch</source>
         <translation>Εναλλαγή διάταξης</translation>
     </message>
@@ -1014,32 +2045,32 @@ If disabled, an outlined rectangle is shown</source>
 <context>
     <name>pageMouse</name>
     <message>
-        <location filename="../../src/mouse.ui" line="137"/>
+        <location filename="../../src/mouse.ui" line="178"/>
         <source>Natural scroll</source>
         <translation>Φυσική κύλιση</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="78"/>
+        <location filename="../../src/mouse.ui" line="119"/>
         <source>Pointer speed</source>
         <translation>Ταχύτητα δείκτη</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="101"/>
+        <location filename="../../src/mouse.ui" line="142"/>
         <source>Acceleration profile</source>
         <translation>Προφίλ επιτάχυνσης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="188"/>
+        <location filename="../../src/mouse.ui" line="229"/>
         <source>Status</source>
         <translation>Κατάσταση</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="245"/>
+        <location filename="../../src/mouse.ui" line="286"/>
         <source>Tap to click</source>
         <translation>Κτύπημα για κλικ</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="205"/>
+        <location filename="../../src/mouse.ui" line="246"/>
         <source>Tap button map</source>
         <translation>Αντιστοίχιση κουμπιών κτυπήματος</translation>
     </message>
@@ -1060,68 +2091,281 @@ If disabled, an outlined rectangle is shown</source>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="66"/>
+        <source>Libinput Device Profile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.ui" line="72"/>
+        <source>Profile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.ui" line="82"/>
+        <source>Add Profile...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.ui" line="89"/>
+        <source>Remove Profile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mouse.ui" line="107"/>
         <source>Pointer General</source>
         <translation>Γενικά για τον δείκτη</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="144"/>
+        <location filename="../../src/mouse.ui" line="185"/>
         <source>Left handed mode</source>
         <translation>Λειτουργία αριστερόχειρα</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="154"/>
+        <location filename="../../src/mouse.ui" line="195"/>
         <source>Custom acceleration curves</source>
         <translation>Προσαρμοσμένες καμπύλες επιτάχυνσης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="160"/>
+        <location filename="../../src/mouse.ui" line="201"/>
         <source>Undefined Motion and Scroll curves use Fallback. If Fallback is undefined, unspecified movement types have no acceleration.</source>
         <translation>Οι μη καθορισμένες καμπύλες κίνησης και κύλισης χρησιμοποιούν την εναλλακτική καμπύλη. Αν δεν έχει οριστεί εναλλακτική καμπύλη, οι τύποι κίνησης χωρίς καθορισμένη καμπύλη δεν έχουν επιτάχυνση.</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="255"/>
+        <location filename="../../src/mouse.ui" line="296"/>
         <source>Tap and drag</source>
         <translation>Κτύπημα και σύρσιμο</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="278"/>
+        <location filename="../../src/mouse.ui" line="319"/>
         <source>Drag lock</source>
         <translation>Κλείδωμα συρσίματος</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="292"/>
+        <location filename="../../src/mouse.ui" line="333"/>
         <source>Three finger drag</source>
         <translation>Σύρσιμο με τρία δάχτυλα</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="299"/>
+        <location filename="../../src/mouse.ui" line="340"/>
         <source>Middle button emulation</source>
         <translation>Εξομοίωση μεσαίου κουμπιού</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="306"/>
+        <location filename="../../src/mouse.ui" line="347"/>
         <source>Disable while typing</source>
         <translation>Απενεργοποίηση κατά την πληκτρολόγηση</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="215"/>
+        <location filename="../../src/mouse.ui" line="256"/>
         <source>Click method</source>
         <translation>Μέθοδος κλικ</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="225"/>
+        <location filename="../../src/mouse.ui" line="266"/>
         <source>Scroll method</source>
         <translation>Μέθοδος κύλισης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="111"/>
+        <location filename="../../src/mouse.ui" line="152"/>
         <source>Scroll factor</source>
         <translation>Συντελεστής κύλισης</translation>
     </message>
     <message>
-        <location filename="../../src/mouse.ui" line="174"/>
+        <location filename="../../src/mouse.ui" line="215"/>
         <source>Touchpad</source>
         <translation>Επιφάνεια αφής</translation>
+    </message>
+</context>
+<context>
+    <name>pageMousebinds</name>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="14"/>
+        <source>Double click time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="21"/>
+        <source> ms</source>
+        <translation type="unfinished"> ms</translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="34"/>
+        <source>Include default mousebinds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="55"/>
+        <source>Search mousebinds...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="91"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="98"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/mousebinds.ui" line="105"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
+    </message>
+</context>
+<context>
+    <name>pageRegions</name>
+    <message>
+        <location filename="../../src/regions.ui" line="12"/>
+        <source>Snap Regions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.ui" line="39"/>
+        <location filename="../../src/regions.ui" line="106"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.ui" line="46"/>
+        <location filename="../../src/regions.ui" line="113"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.ui" line="53"/>
+        <location filename="../../src/regions.ui" line="120"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.ui" line="60"/>
+        <source>Load 3x3 Presets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/regions.ui" line="79"/>
+        <source>Screen Margins</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>pageShortcuts</name>
+    <message>
+        <location filename="../../src/shortcuts.ui" line="14"/>
+        <source>Search shortcuts...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/shortcuts.ui" line="24"/>
+        <source>Include default labwc keybinds</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/shortcuts.ui" line="57"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/shortcuts.ui" line="64"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/shortcuts.ui" line="71"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
+    </message>
+</context>
+<context>
+    <name>pageTablet</name>
+    <message>
+        <location filename="../../src/tablet.ui" line="22"/>
+        <source>Tablet</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="34"/>
+        <source>Rotation</source>
+        <translation type="unfinished">Περιστροφή</translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="44"/>
+        <source>Map to output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="54"/>
+        <source>Force mouse emulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="64"/>
+        <source>Active Area (mm)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="76"/>
+        <source>Top</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="86"/>
+        <location filename="../../src/tablet.ui" line="103"/>
+        <location filename="../../src/tablet.ui" line="120"/>
+        <location filename="../../src/tablet.ui" line="137"/>
+        <source> mm</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="93"/>
+        <source>Left</source>
+        <translation type="unfinished">Αριστερά</translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="110"/>
+        <source>Width</source>
+        <translation type="unfinished">Πλάτος</translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="127"/>
+        <source>Height</source>
+        <translation type="unfinished">Ύψος</translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="147"/>
+        <source>Tablet Tool</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="159"/>
+        <source>Motion mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="176"/>
+        <source>Relative motion sensitivity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="202"/>
+        <source>Button Mapping</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="229"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="236"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/tablet.ui" line="243"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
     </message>
 </context>
 <context>
@@ -1183,6 +2427,132 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/touchscreen.ui" line="34"/>
         <source>Rotation</source>
         <translation>Περιστροφή</translation>
+    </message>
+    <message>
+        <location filename="../../src/touchscreen.ui" line="54"/>
+        <source>Touch Output &amp; Emulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/touchscreen.ui" line="66"/>
+        <source>Device name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/touchscreen.ui" line="76"/>
+        <source>Map to output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/touchscreen.ui" line="86"/>
+        <source>Emulate mouse events from touch input</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>pageWindowRules</name>
+    <message>
+        <location filename="../../src/windowrules.ui" line="12"/>
+        <source>Search window rules...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrules.ui" line="46"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrules.ui" line="53"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowrules.ui" line="60"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
+    </message>
+</context>
+<context>
+    <name>pageWindowSwitcher</name>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="12"/>
+        <source>Switcher Behaviour</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="24"/>
+        <source>Preview selected window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="31"/>
+        <source>Show window outlines</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="45"/>
+        <source>Include all workspaces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="52"/>
+        <source>Unshade selected window</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="62"/>
+        <source>On-Screen Display (OSD)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="74"/>
+        <source>Show OSD</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="88"/>
+        <source>Style</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="98"/>
+        <source>Output</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="108"/>
+        <source>Thumbnail label format</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="121"/>
+        <source>Fields</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="148"/>
+        <source>Add</source>
+        <translation type="unfinished">Προσθήκη</translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="155"/>
+        <source>Edit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="162"/>
+        <source>Remove</source>
+        <translation type="unfinished">Αφαίρεση</translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="169"/>
+        <source>Up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/windowswitcher.ui" line="176"/>
+        <source>Down</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>
