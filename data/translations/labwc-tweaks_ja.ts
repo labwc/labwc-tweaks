@@ -54,7 +54,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="61"/>
         <source>Fallback icon name used when a window provides no icon</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウがアイコンを提供しない場合に使用する、フォールバックのアイコン名</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="65"/>
@@ -89,42 +89,42 @@
     <message>
         <location filename="../../src/appearance.cpp" line="113"/>
         <source>Order of titlebar elements separated by &apos;:&apos; into left and right</source>
-        <translation type="unfinished"></translation>
+        <translation>タイトルバーの要素の順序を、&apos;:&apos; で区切って左右に分ける</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="126"/>
         <source>Active Window</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブウィンドウ</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="127"/>
         <source>Inactive Window</source>
-        <translation type="unfinished"></translation>
+        <translation>非アクティブウィンドウ</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="128"/>
         <source>Menu Header</source>
-        <translation type="unfinished"></translation>
+        <translation>メニューヘッダー</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="129"/>
         <source>Menu Item</source>
-        <translation type="unfinished"></translation>
+        <translation>メニュー項目</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="130"/>
         <source>On-Screen Display</source>
-        <translation type="unfinished"></translation>
+        <translation>オンスクリーンディスプレイ</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="142"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>テーマのデフォルト</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="180"/>
         <source>Select Font</source>
-        <translation type="unfinished"></translation>
+        <translation>フォントを選択</translation>
     </message>
 </context>
 <context>
@@ -303,7 +303,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.cpp" line="257"/>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>無効</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="258"/>
@@ -313,7 +313,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.cpp" line="259"/>
         <source>Fullscreen only</source>
-        <translation type="unfinished"></translation>
+        <translation>全画面のみ</translation>
     </message>
 </context>
 <context>
@@ -321,28 +321,28 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.cpp" line="10"/>
         <source>Set to 0 to disable the workspace switch OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークスペース切り替え時の OSD を無効にするには、0 に設定してください</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <source>Add Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークスペースを追加</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Workspace name:</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークスペース名:</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="96"/>
         <source>Workspace %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークスペース %1</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Rename Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークスペースの名前を変更</translation>
     </message>
 </context>
 <context>
@@ -350,7 +350,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind.cpp" line="289"/>
         <source>Multiple actions (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>複数のアクション (%1)</translation>
     </message>
     <message>
         <location filename="../../src/keybind.cpp" line="318"/>
@@ -363,7 +363,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Edit Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカットを編集</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
@@ -373,7 +373,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="118"/>
         <source>Shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカット:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="126"/>
@@ -493,7 +493,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="498"/>
         <source>Invalid shortcut syntax (use e.g. W-Return, C-S-r, F12).</source>
-        <translation type="unfinished"></translation>
+        <translation>無効なショートカット構文です（W-Return、C-S-r、F12 のようにしてください）。</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="502"/>
@@ -506,7 +506,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="56"/>
         <source>Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカット</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="58"/>
@@ -535,7 +535,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="23"/>
         <source>Click and press a key combination (compositor shortcuts can be typed manually)</source>
-        <translation type="unfinished"></translation>
+        <translation>クリックしてキーの組み合わせを押してください（コンポジターのショートカットは手動で入力できます）</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="55"/>
@@ -798,7 +798,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keyboard.cpp" line="134"/>
         <source>Per window</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウごと</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="135"/>
@@ -846,7 +846,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="68"/>
         <source>Mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>マウス割り当て</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="72"/>
@@ -856,27 +856,27 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="77"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカット</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="82"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークスペース</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="87"/>
         <source>Window Switcher</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウ切り替え</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="91"/>
         <source>Regions &amp; Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>領域と余白</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="96"/>
         <source>Window Rules</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウのルール</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="100"/>
@@ -886,7 +886,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="105"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>タブレット</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="109"/>
@@ -980,17 +980,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mouse.cpp" line="236"/>
         <source>Default (all devices)</source>
-        <translation type="unfinished"></translation>
+        <translation>デフォルト (すべてのデバイス)</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="344"/>
         <source>Add Libinput Device Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Libinput のデバイスプロファイルを追加</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="345"/>
         <source>Category (touchpad, non-touch, touch) or exact device name:</source>
-        <translation type="unfinished"></translation>
+        <translation>カテゴリー（タッチパッド、非タッチ、タッチ）または正確なデバイス名:</translation>
     </message>
 </context>
 <context>
@@ -1018,27 +1018,27 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="90"/>
         <source>Context:</source>
-        <translation type="unfinished"></translation>
+        <translation>コンテキスト:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="91"/>
         <source>Event:</source>
-        <translation type="unfinished"></translation>
+        <translation>イベント:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="92"/>
         <source>Button / Direction:</source>
-        <translation type="unfinished"></translation>
+        <translation>ボタン/方向:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="94"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>アクション:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="95"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>パラメーター:</translation>
     </message>
 </context>
 <context>
@@ -1046,32 +1046,32 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.cpp" line="12"/>
         <source>All contexts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのコンテキスト</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Context</source>
-        <translation type="unfinished"></translation>
+        <translation>コンテキスト</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Trigger</source>
-        <translation type="unfinished"></translation>
+        <translation>トリガー</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Event</source>
-        <translation type="unfinished"></translation>
+        <translation>イベント</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>アクション</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>詳細</translation>
     </message>
 </context>
 <context>
@@ -1371,7 +1371,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="66"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>デフォルト</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="67"/>
@@ -1584,32 +1584,32 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/appearance.ui" line="34"/>
         <source>Labwc theme</source>
-        <translation>Labwc テーマ</translation>
+        <translation>Labwc のテーマ</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="51"/>
         <source>Icon theme</source>
-        <translation>アイコンテーマ</translation>
+        <translation>アイコンのテーマ</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="61"/>
         <source>Fallback app icon</source>
-        <translation type="unfinished"></translation>
+        <translation>フォールバック時のアプリアイコン</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="74"/>
         <source>Window Drop Shadows</source>
-        <translation>ウィンドウの下の影</translation>
+        <translation>ウィンドウのドロップシャドウ</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="86"/>
         <source>Enable shadows</source>
-        <translation>影を有効にする</translation>
+        <translation>シャドウを有効にする</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="93"/>
         <source>Enable on tiled windows</source>
-        <translation>タイルウィンドウで有効</translation>
+        <translation>タイルウィンドウで有効にする</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="110"/>
@@ -1624,52 +1624,52 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/appearance.ui" line="153"/>
         <source>Button layout</source>
-        <translation type="unfinished"></translation>
+        <translation>ボタン配置</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="167"/>
         <source>Show window title in titlebar</source>
-        <translation type="unfinished"></translation>
+        <translation>タイトルバーにウィンドウタイトルを表示する</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="174"/>
         <source>Keep window border when titlebar is hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>タイトルバー非表示時にウィンドウ枠を保持する</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="184"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>フォント</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="196"/>
         <source>Element</source>
-        <translation type="unfinished"></translation>
+        <translation>要素</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="206"/>
         <source>Font</source>
-        <translation type="unfinished"></translation>
+        <translation>フォント</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="213"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>テーマのデフォルト</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="220"/>
         <source>Choose...</source>
-        <translation type="unfinished"></translation>
+        <translation>選択...</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="227"/>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>リセット</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="237"/>
         <source>Advanced</source>
-        <translation>高度</translation>
+        <translation>高度な設定</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="249"/>
@@ -1757,7 +1757,7 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/behaviour.ui" line="201"/>
         <location filename="../../src/behaviour.ui" line="413"/>
         <source>Corner range</source>
-        <translation>コーナー範囲</translation>
+        <translation>コーナーの範囲</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="222"/>
@@ -1777,12 +1777,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.ui" line="246"/>
         <source>Edge snap range (inner / outer)</source>
-        <translation type="unfinished"></translation>
+        <translation>エッジスナップの範囲（内側/外側）</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="277"/>
         <source>Overlay delay (inner / outer)</source>
-        <translation type="unfinished"></translation>
+        <translation>オーバーレイの遅延（内側/外側）</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="570"/>
@@ -1792,57 +1792,57 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.ui" line="580"/>
         <source>Core &amp; Outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>コアと出力</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="592"/>
         <source>Adaptive sync (VRR)</source>
-        <translation type="unfinished"></translation>
+        <translation>アダプティブシンク (VRR)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="609"/>
         <source>Allow tearing</source>
-        <translation type="unfinished"></translation>
+        <translation>ティアリングを許可</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="616"/>
         <source>Enable primary selection (middle-click paste)</source>
-        <translation type="unfinished"></translation>
+        <translation>プライマリー選択（中クリックで貼り付け）を有効にする</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="623"/>
         <source>Keep XWayland running persistently</source>
-        <translation type="unfinished"></translation>
+        <translation>XWayland を常に実行し続ける</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="630"/>
         <source>Auto-enable newly connected outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>新しく接続された出力を自動的に有効にする</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="637"/>
         <source>Reuse output mode on hotplug</source>
-        <translation type="unfinished"></translation>
+        <translation>ホットプラグ時に出力モードを再利用する</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="644"/>
         <source>Prompt command</source>
-        <translation type="unfinished"></translation>
+        <translation>プロンプトコマンド</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="657"/>
         <source>Menu</source>
-        <translation type="unfinished">Menu</translation>
+        <translation>メニュー</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="669"/>
         <source>Show icons in menus</source>
-        <translation type="unfinished"></translation>
+        <translation>メニューにアイコンを表示する</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="683"/>
         <source>Ignore button release period</source>
-        <translation type="unfinished"></translation>
+        <translation>ボタンを離していることを無視する時間</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="311"/>
@@ -1955,7 +1955,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.ui" line="115"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を変更</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="122"/>
@@ -1965,12 +1965,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.ui" line="129"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>上</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="136"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>下</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="176"/>
@@ -2018,7 +2018,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keyboard.ui" line="86"/>
         <source>Layout scope</source>
-        <translation type="unfinished"></translation>
+        <translation>レイアウトの範囲</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="100"/>
@@ -2091,22 +2091,22 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mouse.ui" line="66"/>
         <source>Libinput Device Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Libinput のデバイスプロファイル</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="72"/>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイル</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="82"/>
         <source>Add Profile...</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルを追加...</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="89"/>
         <source>Remove Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルを削除</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="107"/>
@@ -2126,7 +2126,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mouse.ui" line="201"/>
         <source>Undefined Motion and Scroll curves use Fallback. If Fallback is undefined, unspecified movement types have no acceleration.</source>
-        <translation>無定義のモーション曲線やスクロール曲線にはフォールバックが適用されます。フォールバックが定義されていない場合、指定のない移動タイプには加速度が適用されません。</translation>
+        <translation>モーション曲線とスクロール曲線が定義されていない場合は、フォールバックを使用します。フォールバックが定義されていない場合は、未指定の移動タイプに加速度が使用されません。</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="296"/>
@@ -2179,37 +2179,37 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.ui" line="14"/>
         <source>Double click time</source>
-        <translation type="unfinished"></translation>
+        <translation>ダブルクリックの間隔</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="21"/>
         <source> ms</source>
-        <translation type="unfinished"> ms</translation>
+        <translation> ms</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="34"/>
         <source>Include default mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>デフォルトのマウス割り当てを含める</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="55"/>
         <source>Search mousebinds...</source>
-        <translation type="unfinished"></translation>
+        <translation>マウス割り当てを検索...</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="91"/>
         <source>Add</source>
-        <translation type="unfinished">追加</translation>
+        <translation>追加</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="98"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>編集</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="105"/>
         <source>Remove</source>
-        <translation type="unfinished">削除</translation>
+        <translation>削除</translation>
     </message>
 </context>
 <context>
@@ -2217,35 +2217,35 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.ui" line="12"/>
         <source>Snap Regions</source>
-        <translation type="unfinished"></translation>
+        <translation>スナップ領域</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="39"/>
         <location filename="../../src/regions.ui" line="106"/>
         <source>Add</source>
-        <translation type="unfinished">追加</translation>
+        <translation>追加</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="46"/>
         <location filename="../../src/regions.ui" line="113"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>編集</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="53"/>
         <location filename="../../src/regions.ui" line="120"/>
         <source>Remove</source>
-        <translation type="unfinished">削除</translation>
+        <translation>削除</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="60"/>
         <source>Load 3x3 Presets</source>
-        <translation type="unfinished"></translation>
+        <translation>3x3 プリセットを読み込む</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="79"/>
         <source>Screen Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>画面の余白</translation>
     </message>
 </context>
 <context>
@@ -2253,22 +2253,22 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/shortcuts.ui" line="14"/>
         <source>Search shortcuts...</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカットを検索...</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="24"/>
         <source>Include default labwc keybinds</source>
-        <translation type="unfinished"></translation>
+        <translation>デフォルトの labwc キーバインドを含める</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="57"/>
         <source>Add</source>
-        <translation type="unfinished">追加</translation>
+        <translation>追加</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="64"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>編集</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="71"/>
@@ -2281,12 +2281,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="22"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>タブレット</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="34"/>
         <source>Rotation</source>
-        <translation type="unfinished">回転</translation>
+        <translation>回転</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="44"/>

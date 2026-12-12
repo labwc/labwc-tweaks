@@ -54,7 +54,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="61"/>
         <source>Fallback icon name used when a window provides no icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Rezerves ikonas nosaukums, ko izmanto, ja logam nav savas ikonas</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="65"/>
@@ -89,42 +89,42 @@
     <message>
         <location filename="../../src/appearance.cpp" line="113"/>
         <source>Order of titlebar elements separated by &apos;:&apos; into left and right</source>
-        <translation type="unfinished"></translation>
+        <translation>Virsraksta joslas elementu secība; „:” atdala kreiso un labo daļu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="126"/>
         <source>Active Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktīvais logs</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="127"/>
         <source>Inactive Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Neaktīvais logs</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="128"/>
         <source>Menu Header</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlnes galvene</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="129"/>
         <source>Menu Item</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlnes vienums</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="130"/>
         <source>On-Screen Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekrāna paziņojums</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="142"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>Motīva noklusējums</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="180"/>
         <source>Select Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlieties fontu</translation>
     </message>
 </context>
 <context>
@@ -304,17 +304,17 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/behaviour.cpp" line="257"/>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Atspējots</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="258"/>
         <source>Enabled</source>
-        <translation type="unfinished">Iespējots</translation>
+        <translation>Iespējots</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="259"/>
         <source>Fullscreen only</source>
-        <translation type="unfinished"></translation>
+        <translation>Tikai pilnekrāna režīmā</translation>
     </message>
 </context>
 <context>
@@ -322,28 +322,28 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/desktops.cpp" line="10"/>
         <source>Set to 0 to disable the workspace switch OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>Iestatiet 0, lai atspējotu darba vietu pārslēgšanas paziņojumu</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <source>Add Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot darba vietu</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Workspace name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Darba vietas nosaukums:</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="96"/>
         <source>Workspace %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Darba vieta %1</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Rename Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārdēvēt darba vietu</translation>
     </message>
 </context>
 <context>
@@ -351,12 +351,12 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keybind.cpp" line="289"/>
         <source>Multiple actions (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vairākas darbības (%1)</translation>
     </message>
     <message>
         <location filename="../../src/keybind.cpp" line="318"/>
         <source>(nested)</source>
-        <translation type="unfinished"></translation>
+        <translation>(ligzdota)</translation>
     </message>
 </context>
 <context>
@@ -364,142 +364,142 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Edit Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt saīsni</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Add Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot saīsni</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="118"/>
         <source>Shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>Saīsne:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="126"/>
         <source>Trigger on key release (onRelease)</source>
-        <translation type="unfinished"></translation>
+        <translation>Izpildīt, atlaižot taustiņu (onRelease)</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="130"/>
         <source>This shortcut uses multiple or nested actions. Only the key combination can be changed here; the underlying XML actions will be preserved intact.</source>
-        <translation type="unfinished"></translation>
+        <translation>Šī saīsne izmanto vairākas vai ligzdotas darbības. Šeit var mainīt tikai taustiņu kombināciju; pamatā esošās XML darbības tiks saglabātas nemainītas.</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="142"/>
         <source>Custom...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pielāgota...</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="143"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbība:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="188"/>
         <source>e.g. foot, lxqt-runner</source>
-        <translation type="unfinished"></translation>
+        <translation>piem., foot, lxqt-runner</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="189"/>
         <source>Browse...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārlūkot...</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="193"/>
         <source>Command:</source>
-        <translation type="unfinished"></translation>
+        <translation>Komanda:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="196"/>
         <source>Select Executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlieties izpildāmo datni</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="216"/>
         <source>Combine edges when snapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Piesaistot apvienot malas</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="217"/>
         <source>Direction:</source>
-        <translation type="unfinished"></translation>
+        <translation>Virziens:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="229"/>
         <source>e.g. top-left</source>
-        <translation type="unfinished"></translation>
+        <translation>piem., top-left</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="230"/>
         <source>Region:</source>
-        <translation type="unfinished"></translation>
+        <translation>Apgabals:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="245"/>
         <source>Wrap around workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārslēgt darba vietas pa apli</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="247"/>
         <source>Follow window to destination</source>
-        <translation type="unfinished"></translation>
+        <translation>Sekot logam uz galamērķi</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="250"/>
         <source>Destination:</source>
-        <translation type="unfinished"></translation>
+        <translation>Galamērķis:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="266"/>
         <source>Open at cursor position</source>
-        <translation type="unfinished"></translation>
+        <translation>Atvērt pie kursora</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="269"/>
         <source>Menu:</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlne:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="289"/>
         <source>e.g. WarpCursor</source>
-        <translation type="unfinished"></translation>
+        <translation>piem., WarpCursor</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="290"/>
         <source>Action name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbības nosaukums:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="294"/>
         <source>Attribute</source>
-        <translation type="unfinished"></translation>
+        <translation>Atribūts</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="294"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Vērtība</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="300"/>
         <source>Add Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot parametru</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="301"/>
         <source>Remove Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Noņemt parametru</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="498"/>
         <source>Invalid shortcut syntax (use e.g. W-Return, C-S-r, F12).</source>
-        <translation type="unfinished"></translation>
+        <translation>Nederīga saīsnes sintakse (lietojiet, piem., W-Return, C-S-r, F12).</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="502"/>
         <source>Warning: &apos;%1&apos; is already assigned to another shortcut.</source>
-        <translation type="unfinished"></translation>
+        <translation>Brīdinājums: „%1” jau ir piešķirta citai saīsnei.</translation>
     </message>
 </context>
 <context>
@@ -507,17 +507,17 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="56"/>
         <source>Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="58"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbība</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="60"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Sīkāka informācija</translation>
     </message>
 </context>
 <context>
@@ -525,23 +525,23 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="17"/>
         <source>e.g. W-Return, C-S-r</source>
-        <translation type="unfinished"></translation>
+        <translation>piem., W-Return, C-S-r</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="20"/>
         <location filename="../../src/keybind-recorder.cpp" line="66"/>
         <source>Record</source>
-        <translation type="unfinished"></translation>
+        <translation>Ierakstīt</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="23"/>
         <source>Click and press a key combination (compositor shortcuts can be typed manually)</source>
-        <translation type="unfinished"></translation>
+        <translation>Noklikšķiniet un nospiediet taustiņu kombināciju (kompozitora saīsnes var ierakstīt ar roku)</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="55"/>
         <source>Press keys...</source>
-        <translation type="unfinished"></translation>
+        <translation>Nospiediet taustiņus...</translation>
     </message>
 </context>
 <context>
@@ -794,17 +794,17 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="133"/>
         <source>Global (shared across all windows)</source>
-        <translation type="unfinished"></translation>
+        <translation>Globāls (kopīgs visiem logiem)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="134"/>
         <source>Per window</source>
-        <translation type="unfinished"></translation>
+        <translation>Katram logam atsevišķi</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="135"/>
         <source>Whether keyboard layout is global or remembered per window</source>
-        <translation type="unfinished"></translation>
+        <translation>Vai tastatūras izkārtojums ir globāls vai tiek atcerēts katram logam atsevišķi</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="146"/>
@@ -847,7 +847,7 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/maindialog.cpp" line="68"/>
         <source>Mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>Peles sasaistes</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="72"/>
@@ -857,27 +857,27 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/maindialog.cpp" line="77"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Saīsnes</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="82"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Darba vietas</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="87"/>
         <source>Window Switcher</source>
-        <translation type="unfinished"></translation>
+        <translation>Logu pārslēdzējs</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="91"/>
         <source>Regions &amp; Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>Apgabali un malas</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="96"/>
         <source>Window Rules</source>
-        <translation type="unfinished"></translation>
+        <translation>Logu noteikumi</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="100"/>
@@ -887,7 +887,7 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/maindialog.cpp" line="105"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>Planšete</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="109"/>
@@ -981,17 +981,17 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/mouse.cpp" line="236"/>
         <source>Default (all devices)</source>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējums (visas ierīces)</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="344"/>
         <source>Add Libinput Device Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot libinput ierīces profilu</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="345"/>
         <source>Category (touchpad, non-touch, touch) or exact device name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kategorija (touchpad, non-touch, touch) vai precīzs ierīces nosaukums:</translation>
     </message>
 </context>
 <context>
@@ -999,47 +999,47 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="14"/>
         <source>Edit Mousebind</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt peles sasaisti</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="14"/>
         <source>Add Mousebind</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot peles sasaisti</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="47"/>
         <source>This mousebind uses multiple or nested actions; its actions will be preserved intact.</source>
-        <translation type="unfinished"></translation>
+        <translation>Šī peles sasaiste izmanto vairākas vai ligzdotas darbības; tās darbības tiks saglabātas nemainītas.</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="74"/>
         <source>Optional key=value pairs (e.g. menu=client-menu, command=foot)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neobligāti pāri atslēga=vērtība (piem., menu=client-menu, command=foot)</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="90"/>
         <source>Context:</source>
-        <translation type="unfinished"></translation>
+        <translation>Konteksts:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="91"/>
         <source>Event:</source>
-        <translation type="unfinished"></translation>
+        <translation>Notikums:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="92"/>
         <source>Button / Direction:</source>
-        <translation type="unfinished"></translation>
+        <translation>Poga / virziens:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="94"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbība:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="95"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametri:</translation>
     </message>
 </context>
 <context>
@@ -1047,32 +1047,32 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/mousebinds.cpp" line="12"/>
         <source>All contexts</source>
-        <translation type="unfinished"></translation>
+        <translation>Visi konteksti</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Context</source>
-        <translation type="unfinished"></translation>
+        <translation>Konteksts</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Trigger</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktivizētājs</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Event</source>
-        <translation type="unfinished"></translation>
+        <translation>Notikums</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbība</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Sīkāka informācija</translation>
     </message>
 </context>
 <context>
@@ -1093,137 +1093,137 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nosaukums</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>X</source>
-        <translation type="unfinished"></translation>
+        <translation>X</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Width</source>
-        <translation type="unfinished">Platums</translation>
+        <translation>Platums</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Height</source>
-        <translation type="unfinished">Augstums</translation>
+        <translation>Augstums</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvade</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Augšā</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>Apakšā</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Left</source>
-        <translation type="unfinished">Pa kreisi</translation>
+        <translation>Pa kreisi</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Right</source>
-        <translation type="unfinished">Pa labi</translation>
+        <translation>Pa labi</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="106"/>
         <source>All outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Visas izvades</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="128"/>
         <source>Add Snap Region</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot piesaistes apgabalu</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="128"/>
         <source>Edit Snap Region</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt piesaistes apgabalu</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="140"/>
         <source>Name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nosaukums:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="141"/>
         <source>X (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>X (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="142"/>
         <source>Y (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Y (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="143"/>
         <source>Width (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Platums (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="144"/>
         <source>Height (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Augstums (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="179"/>
         <source>Add Screen Margin</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot ekrāna malu</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="179"/>
         <source>Edit Screen Margin</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt ekrāna malu</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="184"/>
         <source>Leave empty for all outputs (e.g. HDMI-A-1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Atstājiet tukšu, lai attiektos uz visām izvadēm (piem., HDMI-A-1)</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="189"/>
         <source> px</source>
-        <translation type="unfinished"> px</translation>
+        <translation> px</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="198"/>
         <source>Output:</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvade:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="199"/>
         <source>Top:</source>
-        <translation type="unfinished"></translation>
+        <translation>Augšā:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="200"/>
         <source>Bottom:</source>
-        <translation type="unfinished"></translation>
+        <translation>Apakšā:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="201"/>
         <source>Left:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pa kreisi:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="202"/>
         <source>Right:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pa labi:</translation>
     </message>
 </context>
 <context>
@@ -1231,47 +1231,47 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/tablet.cpp" line="20"/>
         <source>Absolute</source>
-        <translation type="unfinished"></translation>
+        <translation>Absolūts</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="21"/>
         <source>Relative</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatīvs</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="23"/>
         <source>Leave empty to span all outputs (e.g. HDMI-A-1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Atstājiet tukšu, lai aptvertu visas izvades (piem., HDMI-A-1)</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="26"/>
         <source>Tablet / Stylus Button</source>
-        <translation type="unfinished"></translation>
+        <translation>Planšetes / irbuļa poga</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="26"/>
         <source>Mouse Button</source>
-        <translation type="unfinished"></translation>
+        <translation>Peles poga</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="130"/>
         <source>Add Button Mapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot pogas kartējumu</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="130"/>
         <source>Edit Button Mapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt pogas kartējumu</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="151"/>
         <source>Tablet button:</source>
-        <translation type="unfinished"></translation>
+        <translation>Planšetes poga:</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="152"/>
         <source>Mouse button:</source>
-        <translation type="unfinished"></translation>
+        <translation>Peles poga:</translation>
     </message>
 </context>
 <context>
@@ -1304,12 +1304,12 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/touchscreen.cpp" line="60"/>
         <source>Optional (e.g. ELAN2514:00)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neobligāti (piem., ELAN2514:00)</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.cpp" line="62"/>
         <source>Optional (e.g. HDMI-A-1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neobligāti (piem., HDMI-A-1)</translation>
     </message>
 </context>
 <context>
@@ -1317,122 +1317,122 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="28"/>
         <source>Edit Window Rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt loga noteikumu</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="28"/>
         <source>Add Window Rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot loga noteikumu</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="38"/>
         <source>Match Criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>Atbilstības kritēriji</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="41"/>
         <source>app_id / WM_CLASS (wildcards * and ? allowed)</source>
-        <translation type="unfinished"></translation>
+        <translation>app_id / WM_CLASS (atļautas aizstājējzīmes * un ?)</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="49"/>
         <source>Match only the first matching window (matchOnce)</source>
-        <translation type="unfinished"></translation>
+        <translation>Piemērot tikai pirmajam atbilstošajam logam (matchOnce)</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="53"/>
         <source>Identifier:</source>
-        <translation type="unfinished"></translation>
+        <translation>Identifikators:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="54"/>
         <source>Title:</source>
-        <translation type="unfinished"></translation>
+        <translation>Virsraksts:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="55"/>
         <source>Type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tips:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="56"/>
         <source>Sandbox engine:</source>
-        <translation type="unfinished"></translation>
+        <translation>Smilškastes dzinējs:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="57"/>
         <source>Sandbox app ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>Smilškastes lietotnes ID:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="62"/>
         <source>Window Properties</source>
-        <translation type="unfinished"></translation>
+        <translation>Loga īpašības</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="66"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējums</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="67"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Jā</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="68"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>Nē</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="83"/>
         <source>Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbības</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="86"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbība</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="86"/>
         <source>Parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametri</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="95"/>
         <source>Add Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot darbību</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="96"/>
         <source>Remove Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Noņemt darbību</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="105"/>
         <source>Nested actions in this rule will be preserved intact.</source>
-        <translation type="unfinished"></translation>
+        <translation>Šī noteikuma ligzdotās darbības tiks saglabātas nemainītas.</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="145"/>
         <source>Add Rule Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot noteikuma darbību</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="170"/>
         <source>Optional key=value pairs (e.g. x=0 y=0)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neobligāti pāri atslēga=vērtība (piem., x=0 y=0)</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="172"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Darbība:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="173"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametri:</translation>
     </message>
 </context>
 <context>
@@ -1440,17 +1440,17 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Identifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Identifikators</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Virsraksts</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Properties / Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Īpašības / darbības</translation>
     </message>
 </context>
 <context>
@@ -1458,67 +1458,67 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="18"/>
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>Klasisks</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="19"/>
         <source>Thumbnail</source>
-        <translation type="unfinished"></translation>
+        <translation>Sīktēli</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="21"/>
         <source>All outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Visas izvades</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="22"/>
         <source>Focused output</source>
-        <translation type="unfinished"></translation>
+        <translation>Fokusētā izvade</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Saturs</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Width</source>
-        <translation type="unfinished">Platums</translation>
+        <translation>Platums</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Formāts</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="143"/>
         <source>Add Field</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot lauku</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="143"/>
         <source>Edit Field</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt lauku</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="162"/>
         <source>Used when content is &apos;custom&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Izmanto, ja saturs ir „custom”</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="164"/>
         <source>Content:</source>
-        <translation type="unfinished"></translation>
+        <translation>Saturs:</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="165"/>
         <source>Width:</source>
-        <translation type="unfinished"></translation>
+        <translation>Platums:</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="166"/>
         <source>Format:</source>
-        <translation type="unfinished"></translation>
+        <translation>Formāts:</translation>
     </message>
 </context>
 <context>
@@ -1595,7 +1595,7 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/appearance.ui" line="61"/>
         <source>Fallback app icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Rezerves lietotnes ikona</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="74"/>
@@ -1625,47 +1625,47 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/appearance.ui" line="153"/>
         <source>Button layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Pogu izkārtojums</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="167"/>
         <source>Show window title in titlebar</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt loga virsrakstu virsraksta joslā</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="174"/>
         <source>Keep window border when titlebar is hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Saglabāt loga apmali, ja virsraksta josla ir paslēpta</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="184"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonti</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="196"/>
         <source>Element</source>
-        <translation type="unfinished"></translation>
+        <translation>Elements</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="206"/>
         <source>Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Fonts</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="213"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>Motīva noklusējums</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="220"/>
         <source>Choose...</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvēlēties...</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="227"/>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Atiestatīt</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="237"/>
@@ -1778,12 +1778,12 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/behaviour.ui" line="246"/>
         <source>Edge snap range (inner / outer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Malu piesaistes attālums (iekšējais / ārējais)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="277"/>
         <source>Overlay delay (inner / outer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārklājuma aizture (iekšējā / ārējā)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="570"/>
@@ -1793,57 +1793,57 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/behaviour.ui" line="580"/>
         <source>Core &amp; Outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Kodols un izvades</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="592"/>
         <source>Adaptive sync (VRR)</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaptīvā sinhronizācija (VRR)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="609"/>
         <source>Allow tearing</source>
-        <translation type="unfinished"></translation>
+        <translation>Atļaut kadru plīšanu</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="616"/>
         <source>Enable primary selection (middle-click paste)</source>
-        <translation type="unfinished"></translation>
+        <translation>Iespējot primāro atlasi (ielīmēšana ar vidējo klikšķi)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="623"/>
         <source>Keep XWayland running persistently</source>
-        <translation type="unfinished"></translation>
+        <translation>Uzturēt XWayland pastāvīgi darbībā</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="630"/>
         <source>Auto-enable newly connected outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Automātiski iespējot jaunpievienotās izvades</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="637"/>
         <source>Reuse output mode on hotplug</source>
-        <translation type="unfinished"></translation>
+        <translation>Karstajā pievienošanā atkārtoti izmantot izvades režīmu</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="644"/>
         <source>Prompt command</source>
-        <translation type="unfinished"></translation>
+        <translation>Uzvednes komanda</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="657"/>
         <source>Menu</source>
-        <translation type="unfinished">Menu</translation>
+        <translation>Izvēlne</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="669"/>
         <source>Show icons in menus</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt ikonas izvēlnēs</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="683"/>
         <source>Ignore button release period</source>
-        <translation type="unfinished"></translation>
+        <translation>Pogas atlaišanas ignorēšanas periods</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="311"/>
@@ -1921,67 +1921,67 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/desktops.ui" line="12"/>
         <source>Workspace Switch OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>Darba vietu pārslēgšanas paziņojums</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="24"/>
         <source>Popup duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Uznirstošā loga ilgums</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="31"/>
         <source> ms</source>
-        <translation type="unfinished"> ms</translation>
+        <translation> ms</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="54"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Darba vietas</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="65"/>
         <source>Named workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Nosauktas darba vietas</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="72"/>
         <source>Numbered workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Numurētas darba vietas</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="108"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="115"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārdēvēt</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="122"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="129"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>Uz augšu</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="136"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Uz leju</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="176"/>
         <source>Number of workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Darba vietu skaits</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="200"/>
         <source>Name prefix</source>
-        <translation type="unfinished"></translation>
+        <translation>Nosaukuma prefikss</translation>
     </message>
 </context>
 <context>
@@ -2019,7 +2019,7 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keyboard.ui" line="86"/>
         <source>Layout scope</source>
-        <translation type="unfinished"></translation>
+        <translation>Izkārtojuma tvērums</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="100"/>
@@ -2092,22 +2092,22 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/mouse.ui" line="66"/>
         <source>Libinput Device Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Libinput ierīces profils</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="72"/>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profils</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="82"/>
         <source>Add Profile...</source>
-        <translation type="unfinished"></translation>
+        <translation>Pievienot profilu...</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="89"/>
         <source>Remove Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Noņemt profilu</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="107"/>
@@ -2180,37 +2180,37 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/mousebinds.ui" line="14"/>
         <source>Double click time</source>
-        <translation type="unfinished"></translation>
+        <translation>Dubultklikšķa laiks</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="21"/>
         <source> ms</source>
-        <translation type="unfinished"> ms</translation>
+        <translation> ms</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="34"/>
         <source>Include default mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>Iekļaut noklusējuma peles sasaistes</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="55"/>
         <source>Search mousebinds...</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklēt peles sasaistes...</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="91"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="98"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="105"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
 </context>
 <context>
@@ -2218,35 +2218,35 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/regions.ui" line="12"/>
         <source>Snap Regions</source>
-        <translation type="unfinished"></translation>
+        <translation>Piesaistes apgabali</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="39"/>
         <location filename="../../src/regions.ui" line="106"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="46"/>
         <location filename="../../src/regions.ui" line="113"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="53"/>
         <location filename="../../src/regions.ui" line="120"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="60"/>
         <source>Load 3x3 Presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Ielādēt 3x3 sagataves</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="79"/>
         <source>Screen Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekrāna malas</translation>
     </message>
 </context>
 <context>
@@ -2254,27 +2254,27 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/shortcuts.ui" line="14"/>
         <source>Search shortcuts...</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklēt saīsnes...</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="24"/>
         <source>Include default labwc keybinds</source>
-        <translation type="unfinished"></translation>
+        <translation>Iekļaut labwc noklusējuma taustiņu sasaistes</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="57"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="64"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="71"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
 </context>
 <context>
@@ -2282,32 +2282,32 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/tablet.ui" line="22"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>Planšete</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="34"/>
         <source>Rotation</source>
-        <translation type="unfinished">Pagriešana</translation>
+        <translation>Pagriešana</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="44"/>
         <source>Map to output</source>
-        <translation type="unfinished"></translation>
+        <translation>Kartēt uz izvadi</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="54"/>
         <source>Force mouse emulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Piespiedu peles emulācija</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="64"/>
         <source>Active Area (mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktīvais laukums (mm)</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="76"/>
         <source>Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Augšā</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="86"/>
@@ -2315,57 +2315,57 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
         <location filename="../../src/tablet.ui" line="120"/>
         <location filename="../../src/tablet.ui" line="137"/>
         <source> mm</source>
-        <translation type="unfinished"></translation>
+        <translation> mm</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="93"/>
         <source>Left</source>
-        <translation type="unfinished">Pa kreisi</translation>
+        <translation>Pa kreisi</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="110"/>
         <source>Width</source>
-        <translation type="unfinished">Platums</translation>
+        <translation>Platums</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="127"/>
         <source>Height</source>
-        <translation type="unfinished">Augstums</translation>
+        <translation>Augstums</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="147"/>
         <source>Tablet Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Planšetes rīks</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="159"/>
         <source>Motion mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Kustības režīms</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="176"/>
         <source>Relative motion sensitivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Relatīvās kustības jutība</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="202"/>
         <source>Button Mapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Pogu kartēšana</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="229"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="236"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="243"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
 </context>
 <context>
@@ -2431,22 +2431,22 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/touchscreen.ui" line="54"/>
         <source>Touch Output &amp; Emulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Skāriena izvade un emulācija</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.ui" line="66"/>
         <source>Device name</source>
-        <translation type="unfinished"></translation>
+        <translation>Ierīces nosaukums</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.ui" line="76"/>
         <source>Map to output</source>
-        <translation type="unfinished"></translation>
+        <translation>Kartēt uz izvadi</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.ui" line="86"/>
         <source>Emulate mouse events from touch input</source>
-        <translation type="unfinished"></translation>
+        <translation>Emulēt peles notikumus no skāriena ievades</translation>
     </message>
 </context>
 <context>
@@ -2454,22 +2454,22 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/windowrules.ui" line="12"/>
         <source>Search window rules...</source>
-        <translation type="unfinished"></translation>
+        <translation>Meklēt logu noteikumus...</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="46"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="53"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="60"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
 </context>
 <context>
@@ -2477,82 +2477,82 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/windowswitcher.ui" line="12"/>
         <source>Switcher Behaviour</source>
-        <translation type="unfinished"></translation>
+        <translation>Pārslēdzēja uzvedība</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="24"/>
         <source>Preview selected window</source>
-        <translation type="unfinished"></translation>
+        <translation>Priekšskatīt atlasīto logu</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="31"/>
         <source>Show window outlines</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt logu kontūras</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="45"/>
         <source>Include all workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Iekļaut visas darba vietas</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="52"/>
         <source>Unshade selected window</source>
-        <translation type="unfinished"></translation>
+        <translation>Atrullēt atlasīto logu</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="62"/>
         <source>On-Screen Display (OSD)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ekrāna paziņojums (OSD)</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="74"/>
         <source>Show OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt ekrāna paziņojumu</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="88"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Stils</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="98"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvade</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="108"/>
         <source>Thumbnail label format</source>
-        <translation type="unfinished"></translation>
+        <translation>Sīktēla etiķetes formāts</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="121"/>
         <source>Fields</source>
-        <translation type="unfinished"></translation>
+        <translation>Lauki</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="148"/>
         <source>Add</source>
-        <translation type="unfinished">Pievienot</translation>
+        <translation>Pievienot</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="155"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Rediģēt</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="162"/>
         <source>Remove</source>
-        <translation type="unfinished">Noņemt</translation>
+        <translation>Noņemt</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="169"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>Uz augšu</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="176"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Uz leju</translation>
     </message>
 </context>
 </TS>
