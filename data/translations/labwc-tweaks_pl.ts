@@ -54,7 +54,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="61"/>
         <source>Fallback icon name used when a window provides no icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwa ikony zastępczej używana, gdy okno nie dostarcza własnej ikony</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="65"/>
@@ -74,7 +74,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="86"/>
         <source>Show server side decorations on maximized windows</source>
-        <translation>Pokaż dekoracje po stronie serwera w&#xa0;zmaksymalizowanych oknach</translation>
+        <translation>Pokaż dekoracje po stronie serwera w zmaksymalizowanych oknach</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="89"/>
@@ -89,42 +89,42 @@
     <message>
         <location filename="../../src/appearance.cpp" line="113"/>
         <source>Order of titlebar elements separated by &apos;:&apos; into left and right</source>
-        <translation type="unfinished"></translation>
+        <translation>Kolejność elementów paska tytułu, rozdzielonych znakiem „:” na część lewą i prawą</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="126"/>
         <source>Active Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktywne okno</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="127"/>
         <source>Inactive Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Nieaktywne okno</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="128"/>
         <source>Menu Header</source>
-        <translation type="unfinished"></translation>
+        <translation>Nagłówek menu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="129"/>
         <source>Menu Item</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozycja menu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="130"/>
         <source>On-Screen Display</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyświetlacz ekranowy</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="142"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>Domyślny motyw</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="180"/>
         <source>Select Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz czcionkę</translation>
     </message>
 </context>
 <context>
@@ -239,14 +239,14 @@ kafelkowania dla natywnych aplikacji Wayland</translation>
         <location filename="../../src/behaviour.cpp" line="175"/>
         <source>Resist interactive moves and resizes of a window
  across screen edges</source>
-        <translation>Ograniczaj interaktywne ruchy i&#xa0;zmiany rozmiaru
+        <translation>Ograniczaj interaktywne ruchy i zmiany rozmiaru
 okna na krawędziach ekranu</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="180"/>
         <source>Resist interactive moves and resizes of a window
  across the edges of any other window</source>
-        <translation>Zapobiegaj interaktywnym ruchom i&#xa0;zmianom rozmiaru
+        <translation>Zapobiegaj interaktywnym ruchom i zmianom rozmiaru
 okna na krawędziach dowolnego innego okna</translation>
     </message>
     <message>
@@ -304,17 +304,17 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/behaviour.cpp" line="257"/>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyłączone</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="258"/>
         <source>Enabled</source>
-        <translation type="unfinished">Włączone</translation>
+        <translation>Włączone</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="259"/>
         <source>Fullscreen only</source>
-        <translation type="unfinished"></translation>
+        <translation>Tylko pełny ekran</translation>
     </message>
 </context>
 <context>
@@ -322,28 +322,28 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/desktops.cpp" line="10"/>
         <source>Set to 0 to disable the workspace switch OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>Ustaw na 0, aby wyłączyć OSD przełącznika obszarów roboczych</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <source>Add Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj obszar roboczy</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Workspace name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwa obszaru roboczego:</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="96"/>
         <source>Workspace %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Obszar roboczy %1</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Rename Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Zmień nazwę obszaru roboczego</translation>
     </message>
 </context>
 <context>
@@ -351,12 +351,12 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/keybind.cpp" line="289"/>
         <source>Multiple actions (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Wiele czynności (%1)</translation>
     </message>
     <message>
         <location filename="../../src/keybind.cpp" line="318"/>
         <source>(nested)</source>
-        <translation type="unfinished"></translation>
+        <translation>(zagnieżdżone)</translation>
     </message>
 </context>
 <context>
@@ -364,142 +364,142 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Edit Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj skrót</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Add Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj skrót</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="118"/>
         <source>Shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrót:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="126"/>
         <source>Trigger on key release (onRelease)</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyzwalanie przy zwolnieniu klawisza (onRelease)</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="130"/>
         <source>This shortcut uses multiple or nested actions. Only the key combination can be changed here; the underlying XML actions will be preserved intact.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ten skrót wykorzystuje wiele działań lub działania zagnieżdżone. W tym miejscu można zmienić jedynie kombinację klawiszy; bazowe działania zapisane w formacie XML pozostaną nienaruszone.</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="142"/>
         <source>Custom...</source>
-        <translation type="unfinished"></translation>
+        <translation>Niestandardowe...</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="143"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynność:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="188"/>
         <source>e.g. foot, lxqt-runner</source>
-        <translation type="unfinished"></translation>
+        <translation>np. foot, lxqt-runner</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="189"/>
         <source>Browse...</source>
-        <translation type="unfinished"></translation>
+        <translation>Przeglądaj...</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="193"/>
         <source>Command:</source>
-        <translation type="unfinished"></translation>
+        <translation>Polecenie:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="196"/>
         <source>Select Executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz plik wykonywalny</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="216"/>
         <source>Combine edges when snapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Łącz krawędzie podczas przyciągania</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="217"/>
         <source>Direction:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kierunek:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="229"/>
         <source>e.g. top-left</source>
-        <translation type="unfinished"></translation>
+        <translation>np. w lewym górnym rogu</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="230"/>
         <source>Region:</source>
-        <translation type="unfinished"></translation>
+        <translation>Obszar:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="245"/>
         <source>Wrap around workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Zawijaj wokół obszarów roboczych</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="247"/>
         <source>Follow window to destination</source>
-        <translation type="unfinished"></translation>
+        <translation>Podążaj za oknem do celu</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="250"/>
         <source>Destination:</source>
-        <translation type="unfinished"></translation>
+        <translation>Cel:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="266"/>
         <source>Open at cursor position</source>
-        <translation type="unfinished"></translation>
+        <translation>Otwórz w miejscu kursora</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="269"/>
         <source>Menu:</source>
-        <translation type="unfinished"></translation>
+        <translation>Menu:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="289"/>
         <source>e.g. WarpCursor</source>
-        <translation type="unfinished"></translation>
+        <translation>np. WarpCursor</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="290"/>
         <source>Action name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwa czynności:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="294"/>
         <source>Attribute</source>
-        <translation type="unfinished"></translation>
+        <translation>Atrybut</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="294"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>Wartość</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="300"/>
         <source>Add Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj parametr</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="301"/>
         <source>Remove Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń parametr</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="498"/>
         <source>Invalid shortcut syntax (use e.g. W-Return, C-S-r, F12).</source>
-        <translation type="unfinished"></translation>
+        <translation>Nieprawidłowa składnia skrótu (użyj np. W-Return, C-S-r, F12).</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="502"/>
         <source>Warning: &apos;%1&apos; is already assigned to another shortcut.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ostrzeżenie: „%1” jest już przypisany do innego skrótu.</translation>
     </message>
 </context>
 <context>
@@ -507,17 +507,17 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/keybindmodel.cpp" line="56"/>
         <source>Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrót</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="58"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynność</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="60"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Szczegóły</translation>
     </message>
 </context>
 <context>
@@ -525,23 +525,23 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="17"/>
         <source>e.g. W-Return, C-S-r</source>
-        <translation type="unfinished"></translation>
+        <translation>np. W-Return, C-S-r</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="20"/>
         <location filename="../../src/keybind-recorder.cpp" line="66"/>
         <source>Record</source>
-        <translation type="unfinished"></translation>
+        <translation>Nagraj</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="23"/>
         <source>Click and press a key combination (compositor shortcuts can be typed manually)</source>
-        <translation type="unfinished"></translation>
+        <translation>Kliknij i naciśnij kombinację klawiszy (skróty kompozytora można wprowadzić ręcznie)</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="55"/>
         <source>Press keys...</source>
-        <translation type="unfinished"></translation>
+        <translation>Naciśnij klawisze...</translation>
     </message>
 </context>
 <context>
@@ -794,17 +794,17 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/keyboard.cpp" line="133"/>
         <source>Global (shared across all windows)</source>
-        <translation type="unfinished"></translation>
+        <translation>Globalne (wspólne dla wszystkich okien)</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="134"/>
         <source>Per window</source>
-        <translation type="unfinished"></translation>
+        <translation>Na okno</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="135"/>
         <source>Whether keyboard layout is global or remembered per window</source>
-        <translation type="unfinished"></translation>
+        <translation>Czy układ klawiatury jest globalny, czy zapamiętywany dla każdego okna z osobna</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="146"/>
@@ -847,7 +847,7 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/maindialog.cpp" line="68"/>
         <source>Mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>Przypisania przycisków myszy</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="72"/>
@@ -857,27 +857,27 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/maindialog.cpp" line="77"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Skróty</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="82"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Obszary robocze</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="87"/>
         <source>Window Switcher</source>
-        <translation type="unfinished"></translation>
+        <translation>Przełącznik okien</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="91"/>
         <source>Regions &amp; Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>Regiony i obrzeża</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="96"/>
         <source>Window Rules</source>
-        <translation type="unfinished"></translation>
+        <translation>Reguły okien</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="100"/>
@@ -887,7 +887,7 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/maindialog.cpp" line="105"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablet</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="109"/>
@@ -981,17 +981,17 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/mouse.cpp" line="236"/>
         <source>Default (all devices)</source>
-        <translation type="unfinished"></translation>
+        <translation>Domyślne (wszystkie urządzenia)</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="344"/>
         <source>Add Libinput Device Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj profil urządzenia Libinput</translation>
     </message>
     <message>
         <location filename="../../src/mouse.cpp" line="345"/>
         <source>Category (touchpad, non-touch, touch) or exact device name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kategoria (panel dotykowy, bez ekranu dotykowego, z ekranem dotykowym) lub dokładna nazwa urządzenia:</translation>
     </message>
 </context>
 <context>
@@ -999,47 +999,47 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="14"/>
         <source>Edit Mousebind</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj przypisanie myszy</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="14"/>
         <source>Add Mousebind</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj przypisanie myszy</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="47"/>
         <source>This mousebind uses multiple or nested actions; its actions will be preserved intact.</source>
-        <translation type="unfinished"></translation>
+        <translation>To przypisanie przycisku myszy wykorzystuje czynności złożone lub zagnieżdżone; zostaną one zachowane w niezmienionej formie.</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="74"/>
         <source>Optional key=value pairs (e.g. menu=client-menu, command=foot)</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcjonalne pary klucz=wartość (np. menu=client-menu, command=foot)</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="90"/>
         <source>Context:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontekst:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="91"/>
         <source>Event:</source>
-        <translation type="unfinished"></translation>
+        <translation>Zdarzenie:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="92"/>
         <source>Button / Direction:</source>
-        <translation type="unfinished"></translation>
+        <translation>Przycisk / kierunek:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="94"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynność:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="95"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametry:</translation>
     </message>
 </context>
 <context>
@@ -1047,32 +1047,32 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/mousebinds.cpp" line="12"/>
         <source>All contexts</source>
-        <translation type="unfinished"></translation>
+        <translation>Wszystkie konteksty</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Context</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontekst</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Trigger</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyzwalacz</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Event</source>
-        <translation type="unfinished"></translation>
+        <translation>Zdarzenie</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynność</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Szczegóły</translation>
     </message>
 </context>
 <context>
@@ -1093,137 +1093,137 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwa</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>X</source>
-        <translation type="unfinished"></translation>
+        <translation>X</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Width</source>
-        <translation type="unfinished">Szerokość</translation>
+        <translation>Szerokość</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Height</source>
-        <translation type="unfinished">Wysokość</translation>
+        <translation>Wysokość</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyjście</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Góra</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>Dół</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Left</source>
-        <translation type="unfinished">Lewy</translation>
+        <translation>Lewo</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Right</source>
-        <translation type="unfinished">Prawy</translation>
+        <translation>Prawo</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="106"/>
         <source>All outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Wszystkie wyjścia</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="128"/>
         <source>Add Snap Region</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj obszar przyciągania</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="128"/>
         <source>Edit Snap Region</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj obszar przyciągania</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="140"/>
         <source>Name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwa:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="141"/>
         <source>X (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>X (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="142"/>
         <source>Y (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Y (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="143"/>
         <source>Width (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Szerokość (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="144"/>
         <source>Height (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Wysokość (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="179"/>
         <source>Add Screen Margin</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj margines ekranu</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="179"/>
         <source>Edit Screen Margin</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj margines ekranu</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="184"/>
         <source>Leave empty for all outputs (e.g. HDMI-A-1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozostaw puste dla wszystkich wyjść (np. HDMI-A-1)</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="189"/>
         <source> px</source>
-        <translation type="unfinished"> px</translation>
+        <translation> px</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="198"/>
         <source>Output:</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyjście:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="199"/>
         <source>Top:</source>
-        <translation type="unfinished"></translation>
+        <translation>Góra:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="200"/>
         <source>Bottom:</source>
-        <translation type="unfinished"></translation>
+        <translation>Dół:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="201"/>
         <source>Left:</source>
-        <translation type="unfinished"></translation>
+        <translation>Lewo:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="202"/>
         <source>Right:</source>
-        <translation type="unfinished"></translation>
+        <translation>Prawo:</translation>
     </message>
 </context>
 <context>
@@ -1231,47 +1231,47 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/tablet.cpp" line="20"/>
         <source>Absolute</source>
-        <translation type="unfinished"></translation>
+        <translation>Bezwzględne</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="21"/>
         <source>Relative</source>
-        <translation type="unfinished"></translation>
+        <translation>Względne</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="23"/>
         <source>Leave empty to span all outputs (e.g. HDMI-A-1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozostaw puste, aby objąć wszystkie wyjścia (np. HDMI-A-1)</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="26"/>
         <source>Tablet / Stylus Button</source>
-        <translation type="unfinished"></translation>
+        <translation>Przycisk tabletu / rysika</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="26"/>
         <source>Mouse Button</source>
-        <translation type="unfinished"></translation>
+        <translation>Przycisk myszy</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="130"/>
         <source>Add Button Mapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj przypisanie przycisków</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="130"/>
         <source>Edit Button Mapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj przypisanie przycisków</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="151"/>
         <source>Tablet button:</source>
-        <translation type="unfinished"></translation>
+        <translation>Przycisk tabletu:</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="152"/>
         <source>Mouse button:</source>
-        <translation type="unfinished"></translation>
+        <translation>Przycisk myszy:</translation>
     </message>
 </context>
 <context>
@@ -1304,12 +1304,12 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/touchscreen.cpp" line="60"/>
         <source>Optional (e.g. ELAN2514:00)</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcjonalnie (np. ELAN2514:00)</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.cpp" line="62"/>
         <source>Optional (e.g. HDMI-A-1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcjonalnie (np. HDMI-A-1)</translation>
     </message>
 </context>
 <context>
@@ -1317,122 +1317,122 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="28"/>
         <source>Edit Window Rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj regułę okna</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="28"/>
         <source>Add Window Rule</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj regułę okna</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="38"/>
         <source>Match Criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>Kryteria dopasowania</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="41"/>
         <source>app_id / WM_CLASS (wildcards * and ? allowed)</source>
-        <translation type="unfinished"></translation>
+        <translation>app_id / WM_CLASS (dozwolone znaki wieloznaczne * oraz ?)</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="49"/>
         <source>Match only the first matching window (matchOnce)</source>
-        <translation type="unfinished"></translation>
+        <translation>Dopasuj tylko pierwsze pasujące okno (matchOnce)</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="53"/>
         <source>Identifier:</source>
-        <translation type="unfinished"></translation>
+        <translation>Identyfikator:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="54"/>
         <source>Title:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tytuł:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="55"/>
         <source>Type:</source>
-        <translation type="unfinished"></translation>
+        <translation>Typ:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="56"/>
         <source>Sandbox engine:</source>
-        <translation type="unfinished"></translation>
+        <translation>Silnik izolacji:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="57"/>
         <source>Sandbox app ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>Identyfikator aplikacji izolacji:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="62"/>
         <source>Window Properties</source>
-        <translation type="unfinished"></translation>
+        <translation>Właściwości okna</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="66"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Domyślne</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="67"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>Tak</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="68"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>Nie</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="83"/>
         <source>Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynności</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="86"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynność</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="86"/>
         <source>Parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametry</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="95"/>
         <source>Add Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj czynność</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="96"/>
         <source>Remove Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń czynność</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="105"/>
         <source>Nested actions in this rule will be preserved intact.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zagnieżdżone czynności w tej regule zostaną zachowane w niezmienionej formie.</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="145"/>
         <source>Add Rule Action</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj czynność reguły</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="170"/>
         <source>Optional key=value pairs (e.g. x=0 y=0)</source>
-        <translation type="unfinished"></translation>
+        <translation>Opcjonalne pary klucz=wartość (np. x=0 y=0)</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="172"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Czynność:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="173"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>Parametry:</translation>
     </message>
 </context>
 <context>
@@ -1440,17 +1440,17 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Identifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Identyfikator</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>Tytuł</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Properties / Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Właściwości / czynności</translation>
     </message>
 </context>
 <context>
@@ -1458,67 +1458,67 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/windowswitcher.cpp" line="18"/>
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>Klasyczny</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="19"/>
         <source>Thumbnail</source>
-        <translation type="unfinished"></translation>
+        <translation>Miniatura</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="21"/>
         <source>All outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Wszystkie wyjścia</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="22"/>
         <source>Focused output</source>
-        <translation type="unfinished"></translation>
+        <translation>Sfokusowane wyjście</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Content</source>
-        <translation type="unfinished"></translation>
+        <translation>Zawartość</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Width</source>
-        <translation type="unfinished">Szerokość</translation>
+        <translation>Szerokość</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="143"/>
         <source>Add Field</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj pole</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="143"/>
         <source>Edit Field</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj pole</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="162"/>
         <source>Used when content is &apos;custom&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Stosowane, gdy zawartość jest „niestandardowa”</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="164"/>
         <source>Content:</source>
-        <translation type="unfinished"></translation>
+        <translation>Zawartość:</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="165"/>
         <source>Width:</source>
-        <translation type="unfinished"></translation>
+        <translation>Szerokość:</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="166"/>
         <source>Format:</source>
-        <translation type="unfinished"></translation>
+        <translation>Format:</translation>
     </message>
 </context>
 <context>
@@ -1595,7 +1595,7 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/appearance.ui" line="61"/>
         <source>Fallback app icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Zastępcza ikona aplikacji</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="74"/>
@@ -1625,47 +1625,47 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/appearance.ui" line="153"/>
         <source>Button layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Układ przycisków</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="167"/>
         <source>Show window title in titlebar</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyświetlaj tytuł okna na pasku tytułu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="174"/>
         <source>Keep window border when titlebar is hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Zachowaj obramowanie okna, gdy pasek tytułu jest ukryty</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="184"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>Czcionki</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="196"/>
         <source>Element</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozycja</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="206"/>
         <source>Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Czcionka</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="213"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>Domyślny motyw</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="220"/>
         <source>Choose...</source>
-        <translation type="unfinished"></translation>
+        <translation>Wybierz...</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="227"/>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>Resetuj</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="237"/>
@@ -1778,12 +1778,12 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/behaviour.ui" line="246"/>
         <source>Edge snap range (inner / outer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zakres przyciągania do krawędzi (wewnętrzny / zewnętrzny)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="277"/>
         <source>Overlay delay (inner / outer)</source>
-        <translation type="unfinished"></translation>
+        <translation>Opóźnienie nakładki (wewnętrzne / zewnętrzne)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="570"/>
@@ -1793,57 +1793,57 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/behaviour.ui" line="580"/>
         <source>Core &amp; Outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Rdzeń i wyjścia</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="592"/>
         <source>Adaptive sync (VRR)</source>
-        <translation type="unfinished"></translation>
+        <translation>Synchronizacja adaptacyjna (VRR)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="609"/>
         <source>Allow tearing</source>
-        <translation type="unfinished"></translation>
+        <translation>Zezwalaj na rozrywanie</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="616"/>
         <source>Enable primary selection (middle-click paste)</source>
-        <translation type="unfinished"></translation>
+        <translation>Włącz zaznaczenie podstawowe (wklejanie środkowym przyciskiem myszy)</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="623"/>
         <source>Keep XWayland running persistently</source>
-        <translation type="unfinished"></translation>
+        <translation>Utrzymuj XWayland stale uruchomiony</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="630"/>
         <source>Auto-enable newly connected outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatycznie aktywuj nowo podłączone wyjścia</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="637"/>
         <source>Reuse output mode on hotplug</source>
-        <translation type="unfinished"></translation>
+        <translation>Użyj ponownie trybu wyjścia przy podłączeniu urządzenia</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="644"/>
         <source>Prompt command</source>
-        <translation type="unfinished"></translation>
+        <translation>Polecenie w wierszu poleceń</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="657"/>
         <source>Menu</source>
-        <translation type="unfinished">Menu</translation>
+        <translation>Menu</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="669"/>
         <source>Show icons in menus</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokaż ikony w menu</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="683"/>
         <source>Ignore button release period</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignoruj okres zwolnienia przycisku</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="311"/>
@@ -1921,67 +1921,67 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/desktops.ui" line="12"/>
         <source>Workspace Switch OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>OSD przełączania obszarów roboczych</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="24"/>
         <source>Popup duration</source>
-        <translation type="unfinished"></translation>
+        <translation>Czas wyświetlania wyskakującego okna</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="31"/>
         <source> ms</source>
-        <translation type="unfinished"> ms</translation>
+        <translation> ms</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="54"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Obszary robocze</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="65"/>
         <source>Named workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwane obszary robocze</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="72"/>
         <source>Numbered workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponumerowane obszary robocze</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="108"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="115"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Zmień nazwę</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="122"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="129"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>W górę</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="136"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>W dół</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="176"/>
         <source>Number of workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Liczba obszarów roboczych</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="200"/>
         <source>Name prefix</source>
-        <translation type="unfinished"></translation>
+        <translation>Przedrostek nazwy</translation>
     </message>
 </context>
 <context>
@@ -2019,7 +2019,7 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/keyboard.ui" line="86"/>
         <source>Layout scope</source>
-        <translation type="unfinished"></translation>
+        <translation>Zakres układu</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.ui" line="100"/>
@@ -2092,22 +2092,22 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/mouse.ui" line="66"/>
         <source>Libinput Device Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil urządzenia libinput</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="72"/>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="82"/>
         <source>Add Profile...</source>
-        <translation type="unfinished"></translation>
+        <translation>Dodaj profil...</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="89"/>
         <source>Remove Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Usuń profil</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="107"/>
@@ -2180,37 +2180,37 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/mousebinds.ui" line="14"/>
         <source>Double click time</source>
-        <translation type="unfinished"></translation>
+        <translation>Czas podwójnego kliknięcia</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="21"/>
         <source> ms</source>
-        <translation type="unfinished"> ms</translation>
+        <translation> ms</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="34"/>
         <source>Include default mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>Uwzględnij domyślne przypisania myszy</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="55"/>
         <source>Search mousebinds...</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyszukaj przypisania myszy...</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="91"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="98"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="105"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
 </context>
 <context>
@@ -2218,35 +2218,35 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/regions.ui" line="12"/>
         <source>Snap Regions</source>
-        <translation type="unfinished"></translation>
+        <translation>Obszary przyciągania</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="39"/>
         <location filename="../../src/regions.ui" line="106"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="46"/>
         <location filename="../../src/regions.ui" line="113"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="53"/>
         <location filename="../../src/regions.ui" line="120"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="60"/>
         <source>Load 3x3 Presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Wczytaj ustawienia wstępne 3x3</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="79"/>
         <source>Screen Margins</source>
-        <translation type="unfinished"></translation>
+        <translation>Marginesy ekranu</translation>
     </message>
 </context>
 <context>
@@ -2254,27 +2254,27 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/shortcuts.ui" line="14"/>
         <source>Search shortcuts...</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyszukaj skróty...</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="24"/>
         <source>Include default labwc keybinds</source>
-        <translation type="unfinished"></translation>
+        <translation>Uwzględnij domyślne skróty klawiszowe labwc</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="57"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="64"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="71"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
 </context>
 <context>
@@ -2282,32 +2282,32 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/tablet.ui" line="22"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>Tablet</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="34"/>
         <source>Rotation</source>
-        <translation type="unfinished">Obrót</translation>
+        <translation>Obrót</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="44"/>
         <source>Map to output</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapuj na wyjście</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="54"/>
         <source>Force mouse emulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Wymuś emulację myszy</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="64"/>
         <source>Active Area (mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Obszar aktywny (mm)</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="76"/>
         <source>Top</source>
-        <translation type="unfinished"></translation>
+        <translation>Góra</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="86"/>
@@ -2315,57 +2315,57 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
         <location filename="../../src/tablet.ui" line="120"/>
         <location filename="../../src/tablet.ui" line="137"/>
         <source> mm</source>
-        <translation type="unfinished"></translation>
+        <translation> mm</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="93"/>
         <source>Left</source>
-        <translation type="unfinished">Lewy</translation>
+        <translation>Lewo</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="110"/>
         <source>Width</source>
-        <translation type="unfinished">Szerokość</translation>
+        <translation>Szerokość</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="127"/>
         <source>Height</source>
-        <translation type="unfinished">Wysokość</translation>
+        <translation>Wysokość</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="147"/>
         <source>Tablet Tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Narzędzie tabletu</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="159"/>
         <source>Motion mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Tryb ruchu</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="176"/>
         <source>Relative motion sensitivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Wrażliwość na ruch względny</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="202"/>
         <source>Button Mapping</source>
-        <translation type="unfinished"></translation>
+        <translation>Przypisanie przycisków</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="229"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="236"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="243"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
 </context>
 <context>
@@ -2431,22 +2431,22 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/touchscreen.ui" line="54"/>
         <source>Touch Output &amp; Emulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyjście dotykowe i emulacja</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.ui" line="66"/>
         <source>Device name</source>
-        <translation type="unfinished"></translation>
+        <translation>Nazwa urządzenia</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.ui" line="76"/>
         <source>Map to output</source>
-        <translation type="unfinished"></translation>
+        <translation>Mapuj na wyjście</translation>
     </message>
     <message>
         <location filename="../../src/touchscreen.ui" line="86"/>
         <source>Emulate mouse events from touch input</source>
-        <translation type="unfinished"></translation>
+        <translation>Emulowanie zdarzeń myszy na podstawie danych wejściowych z ekranu dotykowego</translation>
     </message>
 </context>
 <context>
@@ -2454,22 +2454,22 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/windowrules.ui" line="12"/>
         <source>Search window rules...</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyszukaj reguły okien...</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="46"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="53"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="60"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
 </context>
 <context>
@@ -2477,82 +2477,82 @@ a także rozmiar obszaru obramowania, do którego będzie stosowana zmiana rozmi
     <message>
         <location filename="../../src/windowswitcher.ui" line="12"/>
         <source>Switcher Behaviour</source>
-        <translation type="unfinished"></translation>
+        <translation>Zachowanie przełącznika</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="24"/>
         <source>Preview selected window</source>
-        <translation type="unfinished"></translation>
+        <translation>Podgląd wybranego okna</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="31"/>
         <source>Show window outlines</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokaż zarysy okien</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="45"/>
         <source>Include all workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>Uwzględnij wszystkie obszary robocze</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="52"/>
         <source>Unshade selected window</source>
-        <translation type="unfinished"></translation>
+        <translation>Przywróć widoczność zwiniętego okna</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="62"/>
         <source>On-Screen Display (OSD)</source>
-        <translation type="unfinished"></translation>
+        <translation>Menu ekranowe (OSD)</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="74"/>
         <source>Show OSD</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokaż OSD</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="88"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>Styl</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="98"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Wyjście</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="108"/>
         <source>Thumbnail label format</source>
-        <translation type="unfinished"></translation>
+        <translation>Format etykiety miniatury</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="121"/>
         <source>Fields</source>
-        <translation type="unfinished"></translation>
+        <translation>Pola</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="148"/>
         <source>Add</source>
-        <translation type="unfinished">Dodaj</translation>
+        <translation>Dodaj</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="155"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>Edytuj</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="162"/>
         <source>Remove</source>
-        <translation type="unfinished">Usuń</translation>
+        <translation>Usuń</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="169"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>W górę</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="176"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>W dół</translation>
     </message>
 </context>
 </TS>
