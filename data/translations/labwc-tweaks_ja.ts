@@ -39,7 +39,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="34"/>
         <source>Radius of server side decoration top corners</source>
-        <translation>サーバー側の装飾の、上隅の半径</translation>
+        <translation>サーバーサイドデコレーションの上隅の半径</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="39"/>
@@ -64,17 +64,17 @@
     <message>
         <location filename="../../src/appearance.cpp" line="69"/>
         <source>Server Side Decoration (SSD)</source>
-        <translation>サーバー側で装飾（SSD）</translation>
+        <translation>サーバーサイドデコレーション (SSD)</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="71"/>
         <source>Client Side Decoration (CSD)</source>
-        <translation>クライアント側で装飾（CSD）</translation>
+        <translation>クライアントサイドデコレーション (CSD)</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="86"/>
         <source>Show server side decorations on maximized windows</source>
-        <translation>最大化したウィンドウにサーバー側の装飾を表示する</translation>
+        <translation>最大化したウィンドウにサーバーサイドデコレーションを表示する</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="89"/>
