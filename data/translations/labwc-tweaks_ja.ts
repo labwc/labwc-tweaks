@@ -266,7 +266,7 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/behaviour.cpp" line="202"/>
         <source>Size of corner regions to which all &apos;Corner&apos; mousebinds contexts apply
  as well size of border region for which mouse resizing will apply in any direction.</source>
-        <translation>すべての「隅」に対するマウス割り当てのコンテキストが適用される隅の領域のサイズ、
+        <translation>四隅に対するマウス割り当てのコンテキストが適用される隅の領域のサイズ、
 およびどの方向にもマウスによるサイズ変更が適用される境界領域のサイズ。</translation>
     </message>
     <message>
@@ -1341,7 +1341,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="53"/>
         <source>Identifier:</source>
-        <translation>識別子:</translation>
+        <translation>ID:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="54"/>
@@ -1439,7 +1439,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Identifier</source>
-        <translation>識別子</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
@@ -1619,7 +1619,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/appearance.ui" line="122"/>
         <source>Corner radius</source>
-        <translation>隅の半径</translation>
+        <translation>両隅の半径</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="153"/>
@@ -1702,7 +1702,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.ui" line="57"/>
         <source>Gap</source>
-        <translation>ギャップ</translation>
+        <translation>間隔</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="22"/>
@@ -1757,7 +1757,7 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/behaviour.ui" line="201"/>
         <location filename="../../src/behaviour.ui" line="413"/>
         <source>Corner range</source>
-        <translation>隅の範囲</translation>
+        <translation>四隅の範囲</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="222"/>
