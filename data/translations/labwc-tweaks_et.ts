@@ -94,22 +94,22 @@
     <message>
         <location filename="../../src/appearance.cpp" line="126"/>
         <source>Active Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktiivne aken</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="127"/>
         <source>Inactive Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Mitteaktiivne aken</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="128"/>
         <source>Menu Header</source>
-        <translation type="unfinished"></translation>
+        <translation>Menüüpäis</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="129"/>
         <source>Menu Item</source>
-        <translation type="unfinished"></translation>
+        <translation>Menüükirje</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="130"/>
@@ -124,7 +124,7 @@
     <message>
         <location filename="../../src/appearance.cpp" line="180"/>
         <source>Select Font</source>
-        <translation type="unfinished"></translation>
+        <translation>Vali kirjatüüp</translation>
     </message>
 </context>
 <context>
@@ -303,7 +303,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.cpp" line="258"/>
         <source>Enabled</source>
-        <translation type="unfinished">Kasutusel</translation>
+        <translation>Kasutusel</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="259"/>
@@ -358,17 +358,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Edit Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Muuda kiirklahvi</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Add Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>Lisa kiirklahvi</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="118"/>
         <source>Shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kiirklahv:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="126"/>
@@ -388,7 +388,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="143"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Tegevus:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="188"/>
@@ -398,7 +398,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="189"/>
         <source>Browse...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sirvi…</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="193"/>
@@ -1102,12 +1102,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Width</source>
-        <translation type="unfinished">Laius</translation>
+        <translation>Laius</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Height</source>
-        <translation type="unfinished">Kõrgus</translation>
+        <translation>Kõrgus</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
@@ -1127,12 +1127,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Left</source>
-        <translation type="unfinished">Vasakul</translation>
+        <translation>Vasakul</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Right</source>
-        <translation type="unfinished">Paremal</translation>
+        <translation>Paremal</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="106"/>
@@ -1192,7 +1192,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.cpp" line="189"/>
         <source> px</source>
-        <translation type="unfinished"> pix</translation>
+        <translation> pix</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="198"/>
@@ -1477,7 +1477,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Width</source>
-        <translation type="unfinished">Laius</translation>
+        <translation>Laius</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
@@ -1827,7 +1827,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.ui" line="657"/>
         <source>Menu</source>
-        <translation type="unfinished">Menüü</translation>
+        <translation>Menüü</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="669"/>
@@ -1945,7 +1945,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.ui" line="108"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="115"/>
@@ -1955,7 +1955,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.ui" line="122"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="129"/>
@@ -2194,7 +2194,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.ui" line="91"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="98"/>
@@ -2204,7 +2204,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.ui" line="105"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
 </context>
 <context>
@@ -2218,7 +2218,7 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/regions.ui" line="39"/>
         <location filename="../../src/regions.ui" line="106"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="46"/>
@@ -2230,7 +2230,7 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/regions.ui" line="53"/>
         <location filename="../../src/regions.ui" line="120"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="60"/>
@@ -2258,7 +2258,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/shortcuts.ui" line="57"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="64"/>
@@ -2268,7 +2268,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/shortcuts.ui" line="71"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
 </context>
 <context>
@@ -2281,7 +2281,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="34"/>
         <source>Rotation</source>
-        <translation type="unfinished">Pööramine</translation>
+        <translation>Pööramine</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="44"/>
@@ -2314,17 +2314,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="93"/>
         <source>Left</source>
-        <translation type="unfinished">Vasakul</translation>
+        <translation>Vasakul</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="110"/>
         <source>Width</source>
-        <translation type="unfinished">Laius</translation>
+        <translation>Laius</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="127"/>
         <source>Height</source>
-        <translation type="unfinished">Kõrgus</translation>
+        <translation>Kõrgus</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="147"/>
@@ -2349,7 +2349,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="229"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="236"/>
@@ -2359,7 +2359,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="243"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
 </context>
 <context>
@@ -2453,7 +2453,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrules.ui" line="46"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="53"/>
@@ -2463,7 +2463,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrules.ui" line="60"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
 </context>
 <context>
@@ -2526,7 +2526,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.ui" line="148"/>
         <source>Add</source>
-        <translation type="unfinished">Lisa</translation>
+        <translation>Lisa</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="155"/>
@@ -2536,7 +2536,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.ui" line="162"/>
         <source>Remove</source>
-        <translation type="unfinished">Eemalda</translation>
+        <translation>Eemalda</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="169"/>
