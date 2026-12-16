@@ -2078,7 +2078,7 @@ Se disabilitato, viene visualizzato un rettangolo contornato</translation>
     <message>
         <location filename="../../src/mouse.ui" line="23"/>
         <source>Cursor</source>
-        <translation>Puntatore</translation>
+        <translation>Cursore</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="35"/>
