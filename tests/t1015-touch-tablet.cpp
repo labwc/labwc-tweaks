@@ -80,7 +80,7 @@ int main(int argc, char *argv[])
     ok1(tabletPage.findChild<QDoubleSpinBox *>("areaWidth")->value() == 150.0);
     ok1(tabletPage.findChild<QTableWidget *>("mapsTable")->rowCount() == 2);
     ok1(tabletPage.findChild<QComboBox *>("toolMotion")->currentData().toString() == "relative");
-    ok1(tabletPage.findChild<QDoubleSpinBox *>("relativeMotionSensitivity")->value() == 1.8);
+    ok1(qFuzzyCompare(tabletPage.findChild<QDoubleSpinBox *>("relativeMotionSensitivity")->value(), 1.8));
 
     // Edit both pages and apply twice (idempotent)
     auto *calCombo = touchPage.findChild<QComboBox *>("calibrationMatrix");
@@ -116,7 +116,7 @@ int main(int argc, char *argv[])
     ok1(cfg.rotate == 180 && cfg.mouseEmulation && cfg.mapToOutput == "DP-1");
     ok1(cfg.areaTop == 1.5 && cfg.areaHeight == 120.0);
     ok1(cfg.maps.size() == 2 && cfg.maps[0].button == "Tip");
-    ok1(cfg.toolMotion == "absolute" && cfg.relativeMotionSensitivity == 1.8);
+    ok1(cfg.toolMotion == "absolute" && qFuzzyCompare(cfg.relativeMotionSensitivity, 1.8));
 
     // Resetting area to all zeros removes <area> from XML
     cfg.areaTop = 0.0;
