@@ -31,6 +31,7 @@ signals:
 private:
     LibinputDeviceProfile captureUiProfile(const QString &category) const;
     void applyProfileToUi(const LibinputDeviceProfile &profile);
+    void updateTouchpadWidgetsState(const QString &category);
     void onProfileChanged(int newIndex);
     void addDeviceProfile();
     void removeDeviceProfile();
@@ -38,7 +39,9 @@ private:
     Ui::pageMouse *ui;
     std::array<AccelCurveEditor *, 3> m_curves;
     LibinputDeviceProfile m_defaultProfile;
+    LibinputDeviceProfile m_savedDefaultProfile;
     bool m_defaultDirty = false;
+    bool m_usedMultiProfiles = false;
     QVector<LibinputDeviceProfile> m_extraProfiles;
     QVector<void *> m_deletedProfiles;
     int m_currentProfileIndex = 0;

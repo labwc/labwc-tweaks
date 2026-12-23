@@ -134,7 +134,9 @@ void Mouse::activate()
     settingsAddXmlBoo("/labwc_config/libinput/device/dragLock", false);
     ui->dragLock->setChecked(getBool("/labwc_config/libinput/device/dragLock"));
     ui->dragLock->setEnabled(ui->tapAndDrag->isChecked());
-    connect(ui->tapAndDrag, &QCheckBox::toggled, ui->dragLock, &QWidget::setEnabled);
+    connect(ui->tapAndDrag, &QCheckBox::toggled, this, [this](bool checked) {
+        ui->dragLock->setEnabled(checked && ui->tapAndDrag->isEnabled());
+    });
 
     /*
      * Three Finger Drag
@@ -223,12 +225,15 @@ void Mouse::activate()
 
     m_extraProfiles = loadExtraLibinputProfiles();
     m_deletedProfiles.clear();
+    m_usedMultiProfiles = hasMultipleLibinputDevices() || !m_extraProfiles.isEmpty();
     if (hasMultipleLibinputDevices()) {
         m_defaultProfile = loadDefaultLibinputProfile();
         applyProfileToUi(m_defaultProfile);
     } else {
         m_defaultProfile = captureUiProfile(QStringLiteral("default"));
+        updateTouchpadWidgetsState(m_defaultProfile.category);
     }
+    m_savedDefaultProfile = m_defaultProfile;
     m_defaultDirty = false;
 
     const QSignalBlocker blocker(ui->deviceProfileCombo);
@@ -274,6 +279,27 @@ static void selectComboByData(QComboBox *combo, const QString &value)
     }
 }
 
+void Mouse::updateTouchpadWidgetsState(const QString &category)
+{
+    const bool pointerOnly = isPointerOnlyProfileCategory(category);
+    const bool touchpadEnabled = !pointerOnly;
+    const bool isTouch = !category.trimmed().compare(QStringLiteral("touch"), Qt::CaseInsensitive);
+
+    ui->label_sendEventsMode->setEnabled(touchpadEnabled);
+    ui->sendEventsMode->setEnabled(touchpadEnabled);
+    ui->label_tapButtonMap->setEnabled(touchpadEnabled);
+    ui->tapButtonMap->setEnabled(touchpadEnabled);
+    ui->label_clickMethod->setEnabled(touchpadEnabled);
+    ui->clickMethod->setEnabled(touchpadEnabled);
+    ui->tap->setEnabled(touchpadEnabled);
+    ui->tapAndDrag->setEnabled(touchpadEnabled);
+    ui->dragLock->setEnabled(touchpadEnabled && ui->tapAndDrag->isChecked());
+    ui->threeFingerDrag->setEnabled(touchpadEnabled);
+    ui->disableWhileTyping->setEnabled(touchpadEnabled);
+    ui->label_scrollMethod->setEnabled(!isTouch);
+    ui->scrollMethod->setEnabled(!isTouch);
+}
+
 void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
 {
     ui->naturalScroll->setChecked(p.naturalScroll);
@@ -284,7 +310,6 @@ void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
     selectComboByData(ui->tapButtonMap, p.tapButtonMap);
     ui->tapAndDrag->setChecked(p.tapAndDrag);
     ui->dragLock->setChecked(p.dragLock);
-    ui->dragLock->setEnabled(ui->tapAndDrag->isChecked());
     ui->threeFingerDrag->setChecked(p.threeFingerDrag);
     ui->middleEmulation->setChecked(p.middleEmulation);
     ui->disableWhileTyping->setChecked(p.disableWhileTyping);
@@ -292,6 +317,7 @@ void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
     selectComboByData(ui->scrollMethod, p.scrollMethod);
     selectComboByData(ui->sendEventsMode, p.sendEventsMode);
     ui->scrollFactor->setValue(p.scrollFactor);
+    updateTouchpadWidgetsState(p.category);
 
     const bool custom = ui->accelProfile->currentData().toString() == "custom";
     ui->pointerSpeed->setEnabled(!custom);
@@ -358,8 +384,10 @@ void Mouse::addDeviceProfile()
 
     LibinputDeviceProfile p;
     p.category = trimmed;
+    p.scrollMethod = defaultScrollMethodForCategory(trimmed);
     p.isNew = true;
     p.dirty = true;
+    m_usedMultiProfiles = true;
     m_extraProfiles.append(p);
     ui->deviceProfileCombo->addItem(trimmed, trimmed);
     ui->deviceProfileCombo->setCurrentIndex(ui->deviceProfileCombo->count() - 1);
@@ -408,16 +436,23 @@ void Mouse::onApply()
         return;
     }
 
+    const bool multi = m_usedMultiProfiles || hasMultipleLibinputDevices()
+            || !m_extraProfiles.isEmpty() || !m_deletedProfiles.isEmpty();
+    if (multi) {
+        m_usedMultiProfiles = true;
+    }
+
     if (m_currentProfileIndex == 0) {
         if (ui->accelProfile->currentData().toString() == "custom") {
             for (auto curve : m_curves) {
                 curve->onApply();
             }
         }
-        if (hasMultipleLibinputDevices()) {
+        if (multi) {
             LibinputDeviceProfile updated = captureUiProfile(QStringLiteral("default"));
-            saveDefaultLibinputProfile(updated, m_defaultProfile);
+            saveDefaultLibinputProfile(updated, m_savedDefaultProfile);
             m_defaultProfile = updated;
+            m_savedDefaultProfile = updated;
         } else {
             /* ~/.config/labwc/rc.xml */
             setBool("/labwc_config/libinput/device/naturalScroll", ui->naturalScroll->isChecked());
@@ -442,6 +477,7 @@ void Mouse::onApply()
             setStr("/labwc_config/libinput/device/sendEventsMode", DATA(ui->sendEventsMode));
             setFloat("/labwc_config/libinput/device/scrollFactor", ui->scrollFactor->value());
             m_defaultProfile = captureUiProfile(QStringLiteral("default"));
+            m_savedDefaultProfile = m_defaultProfile;
         }
         m_defaultDirty = false;
     } else {
@@ -455,8 +491,15 @@ void Mouse::onApply()
                 active = updated;
             }
         }
-        if (m_defaultDirty) {
-            saveDefaultLibinputProfile(m_defaultProfile, loadDefaultLibinputProfile());
+        if (m_defaultDirty || !m_defaultProfile.hasSameValues(m_savedDefaultProfile)) {
+            if (!m_defaultProfile.accelProfile.compare(QStringLiteral("custom"),
+                                                      Qt::CaseInsensitive)) {
+                for (auto curve : m_curves) {
+                    curve->onApply();
+                }
+            }
+            saveDefaultLibinputProfile(m_defaultProfile, m_savedDefaultProfile);
+            m_savedDefaultProfile = m_defaultProfile;
             m_defaultDirty = false;
         }
     }
