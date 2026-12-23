@@ -51,7 +51,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(25);
+    plan(35);
 
     std::vector<std::shared_ptr<Setting>> settings;
     settingsInit(&settings);
@@ -67,8 +67,24 @@ int main(int argc, char *argv[])
     ok1(profileCombo->itemData(2).toString() == "non-touch");
     ok1(!page.findChild<QCheckBox *>("naturalScroll")->isChecked());
 
-    // Switch to touchpad profile and verify UI updates
+    // Switch to non-touch profile and verify touchpad-only controls are disabled
+    profileCombo->setCurrentIndex(2);
+    ok1(!page.findChild<QCheckBox *>("tap")->isEnabled()
+        && !page.findChild<QCheckBox *>("tapAndDrag")->isEnabled()
+        && !page.findChild<QCheckBox *>("dragLock")->isEnabled()
+        && !page.findChild<QCheckBox *>("threeFingerDrag")->isEnabled()
+        && !page.findChild<QCheckBox *>("disableWhileTyping")->isEnabled()
+        && !page.findChild<QComboBox *>("tapButtonMap")->isEnabled()
+        && !page.findChild<QComboBox *>("clickMethod")->isEnabled()
+        && !page.findChild<QComboBox *>("sendEventsMode")->isEnabled());
+    ok1(page.findChild<QCheckBox *>("middleEmulation")->isEnabled()
+        && page.findChild<QSlider *>("pointerSpeed")->isEnabled()
+        && page.findChild<QComboBox *>("scrollMethod")->isEnabled());
+
+    // Switch to touchpad profile and verify UI updates and re-enables touchpad controls
     profileCombo->setCurrentIndex(1);
+    ok1(page.findChild<QCheckBox *>("tap")->isEnabled()
+        && page.findChild<QComboBox *>("clickMethod")->isEnabled());
     ok1(!page.findChild<QCheckBox *>("naturalScroll")->isChecked());
     ok1(page.findChild<QSlider *>("pointerSpeed")->value() == 3);
     ok1(page.findChild<QDoubleSpinBox *>("scrollFactor")->value() == 1.5);
@@ -117,6 +133,23 @@ int main(int argc, char *argv[])
     saveExtraLibinputProfiles(extra, deleted);
     xml_save();
     xml_finish();
+
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        const std::string mxText = ss.str();
+        const std::size_t mxPos = mxText.find("category=\"Logitech MX Master\"");
+        const std::size_t mxEnd = mxPos != std::string::npos ? mxText.find("</device>", mxPos)
+                                                            : std::string::npos;
+        const std::string mxSlice =
+                (mxPos != std::string::npos && mxEnd != std::string::npos)
+                ? mxText.substr(mxPos, mxEnd - mxPos)
+                : std::string();
+        ok1(!mxSlice.empty() && mxSlice.find("<tap>") == std::string::npos
+            && mxSlice.find("<threeFingerDrag>") == std::string::npos
+            && mxSlice.find("<disableWhileTyping>") == std::string::npos);
+    }
 
     ok1(xml_init(filename));
     QVector<LibinputDeviceProfile> reloaded = loadExtraLibinputProfiles();
@@ -180,6 +213,85 @@ int main(int argc, char *argv[])
     ok1(xml_init(filename));
     ok1(!loadDefaultAccelCurve(QStringLiteral("motionCurve")).defined
         && QString(xml_get("points.motionCurve.device.libinput.labwc_config")) == "0 0.5");
+    xml_finish();
+
+    // Non-touch diff isolation + preserving default edits across profile switches back to index 0
+    {
+        std::ofstream file(filename);
+        file << "<labwc_config>\n"
+                "  <libinput>\n"
+                "    <device category=\"default\">\n"
+                "      <naturalScroll>no</naturalScroll>\n"
+                "    </device>\n"
+                "    <device category=\"non-touch\">\n"
+                "      <accelProfile>flat</accelProfile>\n"
+                "    </device>\n"
+                "  </libinput>\n"
+                "</labwc_config>\n";
+    }
+
+    settings.clear();
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+
+    {
+        Mouse isoPage;
+        isoPage.activate();
+        auto *combo = isoPage.findChild<QComboBox *>("deviceProfileCombo");
+        isoPage.findChild<QCheckBox *>("leftHanded")->setChecked(true);
+        combo->setCurrentIndex(1); // non-touch
+        isoPage.findChild<QSlider *>("pointerSpeed")->setValue(-3);
+        isoPage.findChild<QCheckBox *>("middleEmulation")->setChecked(true);
+        combo->setCurrentIndex(0); // switch back to default before Apply
+        isoPage.onApply();
+        xml_save();
+    }
+    xml_finish();
+
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        const std::string isoXml = ss.str();
+        const std::size_t defPos = isoXml.find("category=\"default\"");
+        const std::size_t defEnd = defPos != std::string::npos ? isoXml.find("</device>", defPos)
+                                                              : std::string::npos;
+        const std::string defSlice =
+                (defPos != std::string::npos && defEnd != std::string::npos)
+                ? isoXml.substr(defPos, defEnd - defPos)
+                : std::string();
+        ok1(defSlice.find("<leftHanded>yes</leftHanded>") != std::string::npos);
+
+        const std::size_t ntPos = isoXml.find("category=\"non-touch\"");
+        const std::size_t ntEnd = ntPos != std::string::npos ? isoXml.find("</device>", ntPos)
+                                                            : std::string::npos;
+        const std::string ntSlice =
+                (ntPos != std::string::npos && ntEnd != std::string::npos)
+                ? isoXml.substr(ntPos, ntEnd - ntPos)
+                : std::string();
+        ok1(ntSlice.find("<accelProfile>flat</accelProfile>") != std::string::npos
+            && ntSlice.find("<pointerSpeed>-0.3</pointerSpeed>") != std::string::npos
+            && ntSlice.find("<middleEmulation>yes</middleEmulation>") != std::string::npos);
+        ok1(ntSlice.find("<tap>") == std::string::npos
+            && ntSlice.find("<tapButtonMap>") == std::string::npos
+            && ntSlice.find("<tapAndDrag>") == std::string::npos
+            && ntSlice.find("<threeFingerDrag>") == std::string::npos
+            && ntSlice.find("<disableWhileTyping>") == std::string::npos
+            && ntSlice.find("<clickMethod>") == std::string::npos
+            && ntSlice.find("<sendEventsMode>") == std::string::npos
+            && ntSlice.find("<scrollMethod>") == std::string::npos);
+    }
+
+    settings.clear();
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+    {
+        const LibinputDeviceProfile defReloaded = loadDefaultLibinputProfile();
+        const QVector<LibinputDeviceProfile> extraReloaded = loadExtraLibinputProfiles();
+        ok1(defReloaded.leftHanded && extraReloaded.size() == 1
+            && qFuzzyCompare(extraReloaded[0].pointerSpeed + 10.0f, -0.3f + 10.0f)
+            && extraReloaded[0].middleEmulation);
+    }
     xml_finish();
 
     unlink(filename);

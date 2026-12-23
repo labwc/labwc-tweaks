@@ -30,6 +30,10 @@ struct LibinputDeviceProfile
     bool hasSameValues(const LibinputDeviceProfile &other) const;
 };
 
+bool isTouchpadProfileCategory(const QString &category);
+bool isPointerOnlyProfileCategory(const QString &category);
+QString defaultScrollMethodForCategory(const QString &category);
+
 struct AccelCurveData
 {
     bool defined = false;
