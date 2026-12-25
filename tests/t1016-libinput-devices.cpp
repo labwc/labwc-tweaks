@@ -2,10 +2,13 @@
 #include <QApplication>
 #include <QCheckBox>
 #include <QComboBox>
+#include <QDir>
 #include <QDoubleSpinBox>
+#include <QFile>
 #include <QGroupBox>
 #include <QLineEdit>
 #include <QSlider>
+#include <QTemporaryDir>
 #include <fstream>
 #include <memory>
 #include <sstream>
@@ -51,7 +54,7 @@ int main(int argc, char *argv[])
                 "</labwc_config>\n";
     }
 
-    plan(25);
+    plan(35);
 
     std::vector<std::shared_ptr<Setting>> settings;
     settingsInit(&settings);
@@ -181,6 +184,125 @@ int main(int argc, char *argv[])
     ok1(!loadDefaultAccelCurve(QStringLiteral("motionCurve")).defined
         && QString(xml_get("points.motionCurve.device.libinput.labwc_config")) == "0 0.5");
     xml_finish();
+
+    // scrollButton UI + XML persistence
+    {
+        std::ofstream file(filename);
+        file << "<labwc_config>\n"
+                "  <libinput>\n"
+                "    <device category=\"default\">\n"
+                "      <naturalScroll>no</naturalScroll>\n"
+                "    </device>\n"
+                "    <device category=\"non-touch\">\n"
+                "      <accelProfile>flat</accelProfile>\n"
+                "    </device>\n"
+                "  </libinput>\n"
+                "</labwc_config>\n";
+    }
+
+    settings.clear();
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+    {
+        Mouse sbPage;
+        sbPage.activate();
+        auto *profile = sbPage.findChild<QComboBox *>("deviceProfileCombo");
+        profile->setCurrentIndex(1); // non-touch
+        auto *smCombo = sbPage.findChild<QComboBox *>("scrollMethod");
+        auto *sbCombo = sbPage.findChild<QComboBox *>("scrollButton");
+        ok1(!sbCombo->isEnabled());
+
+        smCombo->setCurrentIndex(smCombo->findData("onbutton"));
+        ok1(sbCombo->isEnabled());
+        sbCombo->setCurrentIndex(sbCombo->findData(274));
+        sbPage.onApply();
+        xml_save();
+    }
+    xml_finish();
+
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        const std::string sbXml = ss.str();
+        ok1(sbXml.find("<scrollMethod>onbutton</scrollMethod>") != std::string::npos
+            && sbXml.find("<scrollButton>274</scrollButton>") != std::string::npos);
+    }
+
+    settings.clear();
+    settingsInit(&settings);
+    ok1(xml_init(filename));
+    {
+        const QVector<LibinputDeviceProfile> reloadedSb = loadExtraLibinputProfiles();
+        ok1(reloadedSb.size() == 1 && reloadedSb[0].scrollMethod == "onbutton"
+            && reloadedSb[0].scrollButton == 274);
+
+        Mouse sbPage2;
+        sbPage2.activate();
+        auto *profile2 = sbPage2.findChild<QComboBox *>("deviceProfileCombo");
+        profile2->setCurrentIndex(1);
+        auto *smCombo2 = sbPage2.findChild<QComboBox *>("scrollMethod");
+        auto *sbCombo2 = sbPage2.findChild<QComboBox *>("scrollButton");
+        smCombo2->setCurrentIndex(smCombo2->findData("none"));
+        ok1(!sbCombo2->isEnabled());
+        sbPage2.onApply();
+        xml_save();
+    }
+    xml_finish();
+
+    {
+        std::ifstream in(filename);
+        std::ostringstream ss;
+        ss << in.rdbuf();
+        const std::string sbClearedXml = ss.str();
+        // Verify <scrollButton> was removed when scrollMethod changed away from onbutton
+        ok1(sbClearedXml.find("<scrollButton>") == std::string::npos);
+    }
+
+    // Sysfs pointing-device detection (using native sizeof(unsigned long) * 8 word width)
+    QTemporaryDir mockDir;
+    ok1(mockDir.isValid());
+    auto formatKeyBitmap = [](int bit) {
+        static constexpr int kBits = static_cast<int>(sizeof(unsigned long) * 8);
+        const int wordIdx = bit / kBits;
+        const qulonglong mask = 1ULL << (bit % kBits);
+        QStringList words;
+        words << QString::number(mask, 16);
+        for (int i = 0; i < wordIdx; ++i) {
+            words << QStringLiteral("0");
+        }
+        return words.join(QLatin1Char(' '));
+    };
+    auto writeMockEvent = [&](const QString &ev, const QString &name, const QString &rel,
+                              const QString &abs, const QString &key) {
+        const QString capDir = mockDir.filePath(ev + QStringLiteral("/device/capabilities"));
+        QDir().mkpath(capDir);
+        auto writeTxt = [](const QString &p, const QString &txt) {
+            QFile f(p);
+            if (f.open(QIODevice::WriteOnly | QIODevice::Text)) {
+                f.write(txt.toUtf8());
+            }
+        };
+        writeTxt(mockDir.filePath(ev + QStringLiteral("/device/name")), name + QStringLiteral("\n"));
+        writeTxt(capDir + QStringLiteral("/rel"), rel + QStringLiteral("\n"));
+        writeTxt(capDir + QStringLiteral("/abs"), abs + QStringLiteral("\n"));
+        writeTxt(capDir + QStringLiteral("/key"), key + QStringLiteral("\n"));
+    };
+
+    writeMockEvent(QStringLiteral("event0"), QStringLiteral("USB Keyboard"), QStringLiteral("0"),
+                   QStringLiteral("0"), formatKeyBitmap(30));
+    writeMockEvent(QStringLiteral("event1"), QStringLiteral("Example Trackball Mouse"),
+                   QStringLiteral("1943"), QStringLiteral("0"), formatKeyBitmap(272));
+    writeMockEvent(QStringLiteral("event2"), QStringLiteral("Consumer Control"),
+                   QStringLiteral("1040"), QStringLiteral("0"), formatKeyBitmap(115));
+    writeMockEvent(QStringLiteral("event3"), QStringLiteral("Example Touchpad"),
+                   QStringLiteral("0"), QStringLiteral("3"), formatKeyBitmap(325));
+    writeMockEvent(QStringLiteral("event4"), QStringLiteral("Example Trackball Mouse"),
+                   QStringLiteral("3"), QStringLiteral("0"), formatKeyBitmap(272));
+
+    const QStringList detected = detectInputDeviceNames(mockDir.path());
+    ok1(detected == QStringList({ QStringLiteral("Example Trackball Mouse"),
+                                  QStringLiteral("Example Touchpad") }));
 
     unlink(filename);
     return exit_status();

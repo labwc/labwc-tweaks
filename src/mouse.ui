@@ -270,6 +270,16 @@
             <item row="3" column="1">
              <widget class="QComboBox" name="scrollMethod"/>
             </item>
+            <item row="4" column="0">
+             <widget class="QLabel" name="label_scrollButton">
+              <property name="text">
+               <string>Scroll button</string>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="1">
+             <widget class="QComboBox" name="scrollButton"/>
+            </item>
            </layout>
           </item>
           <item>
