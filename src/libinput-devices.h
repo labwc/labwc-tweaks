@@ -2,6 +2,7 @@
 #pragma once
 
 #include <QString>
+#include <QStringList>
 #include <QVector>
 
 struct LibinputDeviceProfile
@@ -20,6 +21,7 @@ struct LibinputDeviceProfile
     bool disableWhileTyping = true;
     QString clickMethod = QStringLiteral("none");
     QString scrollMethod = QStringLiteral("twoFinger");
+    int scrollButton = 0;
     QString sendEventsMode = QStringLiteral("yes");
     float scrollFactor = 1.0f;
 
@@ -49,3 +51,4 @@ void saveDefaultCalibrationMatrix(const QString &matrix);
 QVector<LibinputDeviceProfile> loadExtraLibinputProfiles();
 void saveExtraLibinputProfiles(QVector<LibinputDeviceProfile> &profiles,
                                QVector<void *> &deletedNodes);
+QStringList detectInputDeviceNames(const QString &sysInputPath = QStringLiteral("/sys/class/input"));

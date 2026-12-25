@@ -1,6 +1,9 @@
 // SPDX-License-Identifier: GPL-2.0-only
 #include "libinput-devices.h"
+#include <QDir>
+#include <QFile>
 #include <QtMath>
+#include <algorithm>
 #include <libxml/tree.h>
 #include "xml-utils.h"
 #include "xml.h"
@@ -16,7 +19,8 @@ bool LibinputDeviceProfile::hasSameValues(const LibinputDeviceProfile &other) co
             && dragLock == other.dragLock && threeFingerDrag == other.threeFingerDrag
             && middleEmulation == other.middleEmulation
             && disableWhileTyping == other.disableWhileTyping && clickMethod == other.clickMethod
-            && scrollMethod == other.scrollMethod && sendEventsMode == other.sendEventsMode
+            && scrollMethod == other.scrollMethod && scrollButton == other.scrollButton
+            && sendEventsMode == other.sendEventsMode
             && qFuzzyCompare(scrollFactor + 10.0f, other.scrollFactor + 10.0f);
 }
 
@@ -57,6 +61,14 @@ static void populateProfileFromNode(xmlNode *node, LibinputDeviceProfile &p)
     const QString scrollM = getAttrOrChildText(node, "scrollMethod");
     if (!scrollM.isEmpty()) {
         p.scrollMethod = scrollM;
+    }
+    const QString scrollBtnStr = getAttrOrChildText(node, "scrollButton");
+    if (!scrollBtnStr.isEmpty()) {
+        bool ok = false;
+        const int btn = scrollBtnStr.toInt(&ok);
+        if (ok && btn > 0) {
+            p.scrollButton = btn;
+        }
     }
     const QString sendM = getAttrOrChildText(node, "sendEventsMode");
     if (!sendM.isEmpty()) {
@@ -192,6 +204,20 @@ void saveDefaultLibinputProfile(const LibinputDeviceProfile &p, const LibinputDe
     }
     if (p.scrollMethod != prev.scrollMethod) {
         writeField("scrollMethod", p.scrollMethod);
+    }
+    const bool useScrollBtn =
+            !p.scrollMethod.compare(QStringLiteral("onbutton"), Qt::CaseInsensitive)
+            && p.scrollButton > 0;
+    const bool hadScrollBtn =
+            !prev.scrollMethod.compare(QStringLiteral("onbutton"), Qt::CaseInsensitive)
+            && prev.scrollButton > 0;
+    if (useScrollBtn) {
+        if (!hadScrollBtn || p.scrollButton != prev.scrollButton) {
+            writeField("scrollButton", QString::number(p.scrollButton));
+        }
+    } else if (hadScrollBtn) {
+        removeAttrCaseInsensitive(dev, "scrollButton");
+        removeChildElementsNamed(dev, "scrollButton");
     }
     if (p.sendEventsMode != prev.sendEventsMode) {
         writeField("sendEventsMode", p.sendEventsMode);
@@ -342,6 +368,13 @@ static void writeProfileFields(xmlNode *devNode, const LibinputDeviceProfile &p)
     writeField("disableWhileTyping", yesNo(p.disableWhileTyping));
     writeField("clickMethod", p.clickMethod);
     writeField("scrollMethod", p.scrollMethod);
+    if (!p.scrollMethod.compare(QStringLiteral("onbutton"), Qt::CaseInsensitive)
+        && p.scrollButton > 0) {
+        writeField("scrollButton", QString::number(p.scrollButton));
+    } else {
+        removeAttrCaseInsensitive(devNode, "scrollButton");
+        removeChildElementsNamed(devNode, "scrollButton");
+    }
     writeField("sendEventsMode", p.sendEventsMode);
     writeField("scrollFactor", QString::number(static_cast<double>(p.scrollFactor), 'g', 4));
 }
@@ -399,4 +432,76 @@ void saveExtraLibinputProfiles(QVector<LibinputDeviceProfile> &profiles,
             p.dirty = false;
         }
     }
+}
+
+static QString readTrimmedFile(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        return QString();
+    }
+    return QString::fromUtf8(file.readAll()).trimmed();
+}
+
+static bool hasCapabilityBit(const QString &bitmapText, int bit)
+{
+    if (bitmapText.isEmpty() || bit < 0) {
+        return false;
+    }
+    const QStringList words = bitmapText.split(QLatin1Char(' '), Qt::SkipEmptyParts);
+    static constexpr int kBitsPerWord = static_cast<int>(sizeof(unsigned long) * 8);
+    const int wordIdxFromRight = bit / kBitsPerWord;
+    if (wordIdxFromRight >= words.size()) {
+        return false;
+    }
+    const int bitOffset = bit % kBitsPerWord;
+    bool ok = false;
+    const qulonglong word = words[words.size() - 1 - wordIdxFromRight].toULongLong(&ok, 16);
+    if (!ok) {
+        return false;
+    }
+    return (word & (1ULL << bitOffset)) != 0;
+}
+
+QStringList detectInputDeviceNames(const QString &sysInputPath)
+{
+    QStringList names;
+    const QDir dir(sysInputPath);
+    if (!dir.exists()) {
+        return names;
+    }
+
+    QStringList events = dir.entryList(QStringList() << QStringLiteral("event*"),
+                                       QDir::Dirs | QDir::NoDotAndDotDot);
+    std::sort(events.begin(), events.end(), [](const QString &a, const QString &b) {
+        bool okA = false;
+        bool okB = false;
+        const int numA = a.mid(5).toInt(&okA);
+        const int numB = b.mid(5).toInt(&okB);
+        if (okA && okB && numA != numB) {
+            return numA < numB;
+        }
+        return a < b;
+    });
+
+    for (const QString &ev : events) {
+        const QString devDir = dir.filePath(ev + QStringLiteral("/device"));
+        const QString name = readTrimmedFile(devDir + QStringLiteral("/name"));
+        if (name.isEmpty()) {
+            continue;
+        }
+        const QString rel = readTrimmedFile(devDir + QStringLiteral("/capabilities/rel"));
+        const QString abs = readTrimmedFile(devDir + QStringLiteral("/capabilities/abs"));
+        const QString key = readTrimmedFile(devDir + QStringLiteral("/capabilities/key"));
+
+        // Relative pointer (REL_X=0, REL_Y=1, BTN_LEFT=272) or touchpad (ABS_X=0, ABS_Y=1, BTN_TOOL_FINGER=325)
+        const bool isRelPointer =
+                hasCapabilityBit(rel, 0) && hasCapabilityBit(rel, 1) && hasCapabilityBit(key, 272);
+        const bool isTouchpad =
+                hasCapabilityBit(abs, 0) && hasCapabilityBit(abs, 1) && hasCapabilityBit(key, 325);
+        if ((isRelPointer || isTouchpad) && !names.contains(name)) {
+            names.append(name);
+        }
+    }
+    return names;
 }

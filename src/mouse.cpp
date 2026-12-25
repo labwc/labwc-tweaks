@@ -7,7 +7,23 @@
 #include "macros.h"
 #include "pair.h"
 #include "settings.h"
+#include "xml.h"
 #include "./ui_mouse.h"
+
+static void selectScrollButtonCombo(QComboBox *combo, int btn)
+{
+    if (btn <= 0) {
+        combo->setCurrentIndex(0);
+        return;
+    }
+    const int idx = combo->findData(btn);
+    if (idx >= 0) {
+        combo->setCurrentIndex(idx);
+        return;
+    }
+    combo->addItem(QObject::tr("Button %1").arg(btn), btn);
+    combo->setCurrentIndex(combo->count() - 1);
+}
 
 Mouse::Mouse(QWidget *parent) : QWidget(parent), ui(new Ui::pageMouse)
 {
@@ -32,6 +48,12 @@ Mouse::Mouse(QWidget *parent) : QWidget(parent), ui(new Ui::pageMouse)
     });
     connect(ui->deviceProfileCombo, &QComboBox::currentIndexChanged, this,
             &Mouse::onProfileChanged);
+    connect(ui->scrollMethod, &QComboBox::currentIndexChanged, this, [this] {
+        const bool onBtn = !ui->scrollMethod->currentData().toString().compare(
+                QStringLiteral("onbutton"), Qt::CaseInsensitive);
+        ui->label_scrollButton->setEnabled(onBtn);
+        ui->scrollButton->setEnabled(onBtn);
+    });
     connect(ui->addProfileButton, &QPushButton::clicked, this, &Mouse::addDeviceProfile);
     connect(ui->removeProfileButton, &QPushButton::clicked, this, &Mouse::removeDeviceProfile);
 }
@@ -190,6 +212,24 @@ void Mouse::activate()
         }
     }
 
+    /* Scroll Button */
+    settingsAddXmlInt("/labwc_config/libinput/device/scrollButton", 0);
+    ui->scrollButton->addItem(tr("Default"), 0);
+    ui->scrollButton->addItem(tr("Middle (274)"), 274);
+    ui->scrollButton->addItem(tr("Side / Back (275)"), 275);
+    ui->scrollButton->addItem(tr("Extra / Forward (276)"), 276);
+    ui->scrollButton->addItem(tr("Left (272)"), 272);
+    ui->scrollButton->addItem(tr("Right (273)"), 273);
+    ui->scrollButton->addItem(tr("Forward (277)"), 277);
+    ui->scrollButton->addItem(tr("Back (278)"), 278);
+    ui->scrollButton->addItem(tr("Task (279)"), 279);
+    const int current_scrollbtn = getInt("/labwc_config/libinput/device/scrollButton");
+    selectScrollButtonCombo(ui->scrollButton, current_scrollbtn == LAB_INVALID ? 0 : current_scrollbtn);
+    const bool onBtn = !current_scrollmethod.compare(QStringLiteral("onbutton"),
+                                                     Qt::CaseInsensitive);
+    ui->label_scrollButton->setEnabled(onBtn);
+    ui->scrollButton->setEnabled(onBtn);
+
     /*
      * Send Events Mode
      *
@@ -259,6 +299,7 @@ LibinputDeviceProfile Mouse::captureUiProfile(const QString &category) const
     p.disableWhileTyping = ui->disableWhileTyping->isChecked();
     p.clickMethod = DATA(ui->clickMethod);
     p.scrollMethod = DATA(ui->scrollMethod);
+    p.scrollButton = ui->scrollButton->currentData().toInt();
     p.sendEventsMode = DATA(ui->sendEventsMode);
     p.scrollFactor = static_cast<float>(ui->scrollFactor->value());
     return p;
@@ -290,6 +331,10 @@ void Mouse::applyProfileToUi(const LibinputDeviceProfile &p)
     ui->disableWhileTyping->setChecked(p.disableWhileTyping);
     selectComboByData(ui->clickMethod, p.clickMethod);
     selectComboByData(ui->scrollMethod, p.scrollMethod);
+    selectScrollButtonCombo(ui->scrollButton, p.scrollButton);
+    const bool onBtn = !p.scrollMethod.compare(QStringLiteral("onbutton"), Qt::CaseInsensitive);
+    ui->label_scrollButton->setEnabled(onBtn);
+    ui->scrollButton->setEnabled(onBtn);
     selectComboByData(ui->sendEventsMode, p.sendEventsMode);
     ui->scrollFactor->setValue(p.scrollFactor);
 
@@ -339,6 +384,12 @@ void Mouse::addDeviceProfile()
 {
     QStringList suggestions = { QStringLiteral("touchpad"), QStringLiteral("non-touch"),
                                 QStringLiteral("touch") };
+    const QStringList detected = detectInputDeviceNames();
+    for (const QString &name : detected) {
+        if (!suggestions.contains(name)) {
+            suggestions.append(name);
+        }
+    }
     bool ok = false;
     const QString category = QInputDialog::getItem(
             this, tr("Add Libinput Device Profile"),
@@ -439,6 +490,15 @@ void Mouse::onApply()
                     ui->disableWhileTyping->isChecked());
             setStr("/labwc_config/libinput/device/clickMethod", DATA(ui->clickMethod));
             setStr("/labwc_config/libinput/device/scrollMethod", DATA(ui->scrollMethod));
+            const int scrollBtn = ui->scrollButton->currentData().toInt();
+            if (!ui->scrollMethod->currentData().toString().compare(QStringLiteral("onbutton"),
+                                                                    Qt::CaseInsensitive)
+                && scrollBtn > 0) {
+                setInt("/labwc_config/libinput/device/scrollButton", scrollBtn);
+            } else if (xml_node_exists("/labwc_config/libinput/device/scrollButton")) {
+                settingsRemoveXml("/labwc_config/libinput/device/scrollButton");
+                settingsAddXmlInt("/labwc_config/libinput/device/scrollButton", 0);
+            }
             setStr("/labwc_config/libinput/device/sendEventsMode", DATA(ui->sendEventsMode));
             setFloat("/labwc_config/libinput/device/scrollFactor", ui->scrollFactor->value());
             m_defaultProfile = captureUiProfile(QStringLiteral("default"));
