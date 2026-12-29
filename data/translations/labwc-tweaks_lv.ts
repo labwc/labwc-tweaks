@@ -789,7 +789,7 @@ Ja atspējots, tiek rādīts taisnstūra kontūrs</translation>
     <message>
         <location filename="../../src/keyboard.cpp" line="128"/>
         <source>Enable Num Lock when recognizing a new keyboard</source>
-        <translation>Atpazīstot jaunu tastatūru, ieslēgt Num Lock</translation>
+        <translation>Atpazīstot jaunu tastatūru, iespējot Num Lock</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="133"/>

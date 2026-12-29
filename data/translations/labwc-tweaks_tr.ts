@@ -6,32 +6,32 @@
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="30"/>
         <source>Positive spacing between input-speed samples.</source>
-        <translation type="unfinished"></translation>
+        <translation>Giriş hızı örnekleri arasındaki pozitif aralık.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="31"/>
         <source>Step</source>
-        <translation type="unfinished"></translation>
+        <translation>Adım</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="34"/>
         <source>2 to 32 non-negative output speeds, separated by spaces. Labwc interpolates between samples and extrapolates beyond the last two.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boşluklarla ayrılmış, 2 ila 32 arasında negatif olmayan çıkış hızı. Labwc, örnekler arasında enterpolasyon yapar ve son iki örneğin ötesine ekstrapolasyon yapar.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="36"/>
         <source>Points</source>
-        <translation type="unfinished"></translation>
+        <translation>Puanlar</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="80"/>
         <source>Step must be a positive, finite number.</source>
-        <translation type="unfinished"></translation>
+        <translation>Adım, pozitif ve sonlu bir sayı olmalıdır.</translation>
     </message>
     <message>
         <location filename="../../src/accel-curve-editor.cpp" line="83"/>
         <source>Enter 2 to 32 finite, non-negative numbers separated by spaces.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boşluklarla ayrılmış 2 ila 32 adet sonlu, negatif olmayan sayı girin.</translation>
     </message>
 </context>
 <context>
@@ -39,37 +39,37 @@
     <message>
         <location filename="../../src/appearance.cpp" line="34"/>
         <source>Radius of server side decoration top corners</source>
-        <translation type="unfinished"></translation>
+        <translation>Sunucu tarafında süslemenin üst köşelerinin yarıçapı</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="39"/>
         <source>Render drop-shadows behind windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Pencerelerin arkasına gölge efekti ekle</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="44"/>
         <source>Render drop-shadows behind tiled windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Döşeme şeklinde dizilmiş pencerelerin arkasına gölge efekti ekle</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="61"/>
         <source>Fallback icon name used when a window provides no icon</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir pencere simge sağlamadığında kullanılan yedek simge adı</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="65"/>
         <source>Specify decorations for xdg-shell windows</source>
-        <translation type="unfinished"></translation>
+        <translation>xdg-shell pencereleri için süslemeleri belirleyin</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="69"/>
         <source>Server Side Decoration (SSD)</source>
-        <translation type="unfinished"></translation>
+        <translation>Sunucu Tarafı Dekorasyon (SSD)</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="71"/>
         <source>Client Side Decoration (CSD)</source>
-        <translation type="unfinished"></translation>
+        <translation>İstemci Tarafında Süsleme (CSD)</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="86"/>
@@ -79,12 +79,12 @@
     <message>
         <location filename="../../src/appearance.cpp" line="89"/>
         <source>Titlebar</source>
-        <translation type="unfinished"></translation>
+        <translation>Başlık Çubuğu</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="90"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Hiçbiri</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="113"/>
