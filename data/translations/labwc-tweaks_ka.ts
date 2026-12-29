@@ -94,37 +94,37 @@
     <message>
         <location filename="../../src/appearance.cpp" line="126"/>
         <source>Active Window</source>
-        <translation type="unfinished"></translation>
+        <translation>აქტიური ფანჯარა</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="127"/>
         <source>Inactive Window</source>
-        <translation type="unfinished"></translation>
+        <translation>არააქტიური ფანჯარა</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="128"/>
         <source>Menu Header</source>
-        <translation type="unfinished"></translation>
+        <translation>მენიუს სათაური</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="129"/>
         <source>Menu Item</source>
-        <translation type="unfinished"></translation>
+        <translation>მენიუს პუნქტი</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="130"/>
         <source>On-Screen Display</source>
-        <translation type="unfinished"></translation>
+        <translation>ეკრანზე ჩვენება</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="142"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>თემის ნაგულისხმევი</translation>
     </message>
     <message>
         <location filename="../../src/appearance.cpp" line="180"/>
         <source>Select Font</source>
-        <translation type="unfinished"></translation>
+        <translation>ფონტის არჩევა</translation>
     </message>
 </context>
 <context>
@@ -297,17 +297,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.cpp" line="257"/>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>გათიშულია</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="258"/>
         <source>Enabled</source>
-        <translation type="unfinished">ჩართულია</translation>
+        <translation>ჩართულია</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.cpp" line="259"/>
         <source>Fullscreen only</source>
-        <translation type="unfinished"></translation>
+        <translation>მხოლოდ სრულ ეკრანზე</translation>
     </message>
 </context>
 <context>
@@ -320,23 +320,23 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <source>Add Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო სივრცის დამატება</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="95"/>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Workspace name:</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო სივრცის სახელი:</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="96"/>
         <source>Workspace %1</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო სივრცე %1</translation>
     </message>
     <message>
         <location filename="../../src/desktops.cpp" line="113"/>
         <source>Rename Workspace</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო სივრცის სახელის გადარქმევა</translation>
     </message>
 </context>
 <context>
@@ -349,7 +349,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind.cpp" line="318"/>
         <source>(nested)</source>
-        <translation type="unfinished"></translation>
+        <translation>(ერთმანეთში ჩალაგებულია)</translation>
     </message>
 </context>
 <context>
@@ -357,17 +357,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Edit Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>მალსახმობის ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="111"/>
         <source>Add Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>მალსახმობის დამატება</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="118"/>
         <source>Shortcut:</source>
-        <translation type="unfinished"></translation>
+        <translation>მალსახმობი:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="126"/>
@@ -382,12 +382,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="142"/>
         <source>Custom...</source>
-        <translation type="unfinished"></translation>
+        <translation>მორგებული...</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="143"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედება:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="188"/>
@@ -397,17 +397,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="189"/>
         <source>Browse...</source>
-        <translation type="unfinished"></translation>
+        <translation>დათვალიერება...</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="193"/>
         <source>Command:</source>
-        <translation type="unfinished"></translation>
+        <translation>ბრძანება:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="196"/>
         <source>Select Executable</source>
-        <translation type="unfinished"></translation>
+        <translation>აირჩიეთ გამშვები ფაილი</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="216"/>
@@ -417,17 +417,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="217"/>
         <source>Direction:</source>
-        <translation type="unfinished"></translation>
+        <translation>მიმართულება:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="229"/>
         <source>e.g. top-left</source>
-        <translation type="unfinished"></translation>
+        <translation>მაგ: ზედა მარცხენა</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="230"/>
         <source>Region:</source>
-        <translation type="unfinished"></translation>
+        <translation>რეგიონი:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="245"/>
@@ -442,7 +442,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="250"/>
         <source>Destination:</source>
-        <translation type="unfinished"></translation>
+        <translation>სამიზნე:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="266"/>
@@ -452,37 +452,37 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="269"/>
         <source>Menu:</source>
-        <translation type="unfinished"></translation>
+        <translation>მენიუ:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="289"/>
         <source>e.g. WarpCursor</source>
-        <translation type="unfinished"></translation>
+        <translation>მაგ: WarpCursor</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="290"/>
         <source>Action name:</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედების სახელი:</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="294"/>
         <source>Attribute</source>
-        <translation type="unfinished"></translation>
+        <translation>ატრიბუტი</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="294"/>
         <source>Value</source>
-        <translation type="unfinished"></translation>
+        <translation>მნიშვნელობა</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="300"/>
         <source>Add Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>პარამეტრის დამატება</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="301"/>
         <source>Remove Parameter</source>
-        <translation type="unfinished"></translation>
+        <translation>პარამეტრის წაშლა</translation>
     </message>
     <message>
         <location filename="../../src/keybind-dialog.cpp" line="498"/>
@@ -500,17 +500,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="56"/>
         <source>Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>მალსახმობი</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="58"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედება</translation>
     </message>
     <message>
         <location filename="../../src/keybindmodel.cpp" line="60"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>დეტალები</translation>
     </message>
 </context>
 <context>
@@ -524,7 +524,7 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/keybind-recorder.cpp" line="20"/>
         <location filename="../../src/keybind-recorder.cpp" line="66"/>
         <source>Record</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩაწერა</translation>
     </message>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="23"/>
@@ -534,7 +534,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keybind-recorder.cpp" line="55"/>
         <source>Press keys...</source>
-        <translation type="unfinished"></translation>
+        <translation>დააჭირეთ ღილაკებს...</translation>
     </message>
 </context>
 <context>
@@ -792,7 +792,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/keyboard.cpp" line="134"/>
         <source>Per window</source>
-        <translation type="unfinished"></translation>
+        <translation>თითოეული ფანჯრისთვის</translation>
     </message>
     <message>
         <location filename="../../src/keyboard.cpp" line="135"/>
@@ -840,7 +840,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="68"/>
         <source>Mousebinds</source>
-        <translation type="unfinished"></translation>
+        <translation>თაგუნას მალსახმობები</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="72"/>
@@ -850,17 +850,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="77"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>მალსახმობები</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="82"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო სივრცეები</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="87"/>
         <source>Window Switcher</source>
-        <translation type="unfinished"></translation>
+        <translation>ფანჯრის გადამრთველი</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="91"/>
@@ -870,7 +870,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="96"/>
         <source>Window Rules</source>
-        <translation type="unfinished"></translation>
+        <translation>ფანჯრის წესები</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="100"/>
@@ -880,7 +880,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="105"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>ტაბლეტი</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="109"/>
@@ -992,12 +992,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="14"/>
         <source>Edit Mousebind</source>
-        <translation type="unfinished"></translation>
+        <translation>თაგუნას ღილაკების ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="14"/>
         <source>Add Mousebind</source>
-        <translation type="unfinished"></translation>
+        <translation>თაგუნას ღილაკების დამატება</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="47"/>
@@ -1012,12 +1012,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="90"/>
         <source>Context:</source>
-        <translation type="unfinished"></translation>
+        <translation>კონტექსტი:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="91"/>
         <source>Event:</source>
-        <translation type="unfinished"></translation>
+        <translation>მოვლენა:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="92"/>
@@ -1027,12 +1027,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="94"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედება:</translation>
     </message>
     <message>
         <location filename="../../src/mousebind-dialog.cpp" line="95"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>პარამეტრები:</translation>
     </message>
 </context>
 <context>
@@ -1040,32 +1040,32 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.cpp" line="12"/>
         <source>All contexts</source>
-        <translation type="unfinished"></translation>
+        <translation>ყველა კონტექსტი</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Context</source>
-        <translation type="unfinished"></translation>
+        <translation>კონტექსტი</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Trigger</source>
-        <translation type="unfinished"></translation>
+        <translation>ტრიგერი</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Event</source>
-        <translation type="unfinished"></translation>
+        <translation>მოვლენა</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედება</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.cpp" line="19"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>დეტალები</translation>
     </message>
 </context>
 <context>
@@ -1086,57 +1086,57 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Name</source>
-        <translation type="unfinished"></translation>
+        <translation>სახელი</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>X</source>
-        <translation type="unfinished"></translation>
+        <translation>X</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Y</source>
-        <translation type="unfinished"></translation>
+        <translation>Y</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Width</source>
-        <translation type="unfinished">სიგანე</translation>
+        <translation>სიგანე</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="45"/>
         <source>Height</source>
-        <translation type="unfinished">სიმაღლე</translation>
+        <translation>სიმაღლე</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>გამოტანა</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Top</source>
-        <translation type="unfinished"></translation>
+        <translation>ზედა</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>ქვედა</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Left</source>
-        <translation type="unfinished">მარცხენა</translation>
+        <translation>მარცხენა</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="50"/>
         <source>Right</source>
-        <translation type="unfinished">მარჯვენა</translation>
+        <translation>მარჯვენა</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="106"/>
         <source>All outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>ყველა გამოტანა</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="128"/>
@@ -1151,27 +1151,27 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.cpp" line="140"/>
         <source>Name:</source>
-        <translation type="unfinished"></translation>
+        <translation>სახელი:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="141"/>
         <source>X (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>X (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="142"/>
         <source>Y (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>Y (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="143"/>
         <source>Width (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>სიგანე (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="144"/>
         <source>Height (%):</source>
-        <translation type="unfinished"></translation>
+        <translation>სიმაღლე (%):</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="179"/>
@@ -1191,32 +1191,32 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/regions.cpp" line="189"/>
         <source> px</source>
-        <translation type="unfinished"> პქს</translation>
+        <translation> პქს</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="198"/>
         <source>Output:</source>
-        <translation type="unfinished"></translation>
+        <translation>გამოტანა:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="199"/>
         <source>Top:</source>
-        <translation type="unfinished"></translation>
+        <translation>ზედა:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="200"/>
         <source>Bottom:</source>
-        <translation type="unfinished"></translation>
+        <translation>ქვედა:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="201"/>
         <source>Left:</source>
-        <translation type="unfinished"></translation>
+        <translation>მარცხენა:</translation>
     </message>
     <message>
         <location filename="../../src/regions.cpp" line="202"/>
         <source>Right:</source>
-        <translation type="unfinished"></translation>
+        <translation>მარჯვენა:</translation>
     </message>
 </context>
 <context>
@@ -1224,12 +1224,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.cpp" line="20"/>
         <source>Absolute</source>
-        <translation type="unfinished"></translation>
+        <translation>აბსოლუტური</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="21"/>
         <source>Relative</source>
-        <translation type="unfinished"></translation>
+        <translation>ფარდობითი</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="23"/>
@@ -1244,7 +1244,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.cpp" line="26"/>
         <source>Mouse Button</source>
-        <translation type="unfinished"></translation>
+        <translation>თაგუნას ღილაკი</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="130"/>
@@ -1259,12 +1259,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.cpp" line="151"/>
         <source>Tablet button:</source>
-        <translation type="unfinished"></translation>
+        <translation>ტაბლეტის ღილაკი:</translation>
     </message>
     <message>
         <location filename="../../src/tablet.cpp" line="152"/>
         <source>Mouse button:</source>
-        <translation type="unfinished"></translation>
+        <translation>თაგუნას ღილაკი:</translation>
     </message>
 </context>
 <context>
@@ -1320,7 +1320,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="38"/>
         <source>Match Criteria</source>
-        <translation type="unfinished"></translation>
+        <translation>პირობის დამთხვევა</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="41"/>
@@ -1335,22 +1335,22 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="53"/>
         <source>Identifier:</source>
-        <translation type="unfinished"></translation>
+        <translation>იდენტიფიკატორი:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="54"/>
         <source>Title:</source>
-        <translation type="unfinished"></translation>
+        <translation>სათაური:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="55"/>
         <source>Type:</source>
-        <translation type="unfinished"></translation>
+        <translation>ტიპი:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="56"/>
         <source>Sandbox engine:</source>
-        <translation type="unfinished"></translation>
+        <translation>სენდბოქსის ძრავა:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="57"/>
@@ -1360,47 +1360,47 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="62"/>
         <source>Window Properties</source>
-        <translation type="unfinished"></translation>
+        <translation>ფანჯრის თვისებები</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="66"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>ნაგულისხმევი</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="67"/>
         <source>Yes</source>
-        <translation type="unfinished"></translation>
+        <translation>დიახ</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="68"/>
         <source>No</source>
-        <translation type="unfinished"></translation>
+        <translation>არა</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="83"/>
         <source>Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედებები</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="86"/>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედება</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="86"/>
         <source>Parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>პარამეტრები</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="95"/>
         <source>Add Action</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედების დამატება</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="96"/>
         <source>Remove Action</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედების წაშლა</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="105"/>
@@ -1420,12 +1420,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="172"/>
         <source>Action:</source>
-        <translation type="unfinished"></translation>
+        <translation>ქმედება:</translation>
     </message>
     <message>
         <location filename="../../src/windowrule-dialog.cpp" line="173"/>
         <source>Parameters:</source>
-        <translation type="unfinished"></translation>
+        <translation>პარამეტრები:</translation>
     </message>
 </context>
 <context>
@@ -1433,12 +1433,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Identifier</source>
-        <translation type="unfinished"></translation>
+        <translation>იდენტიფიკატორი</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
         <source>Title</source>
-        <translation type="unfinished"></translation>
+        <translation>სათაური</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.cpp" line="13"/>
@@ -1451,47 +1451,47 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="18"/>
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>კლასიკური</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="19"/>
         <source>Thumbnail</source>
-        <translation type="unfinished"></translation>
+        <translation>მინიატურა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="21"/>
         <source>All outputs</source>
-        <translation type="unfinished"></translation>
+        <translation>ყველა გამოტანა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="22"/>
         <source>Focused output</source>
-        <translation type="unfinished"></translation>
+        <translation>ფოკუსის მქონე გამოტანა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Content</source>
-        <translation type="unfinished"></translation>
+        <translation>შემცველობა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Width</source>
-        <translation type="unfinished">სიგანე</translation>
+        <translation>სიგანე</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="25"/>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>ფორმატი</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="143"/>
         <source>Add Field</source>
-        <translation type="unfinished"></translation>
+        <translation>ველის დამატება</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="143"/>
         <source>Edit Field</source>
-        <translation type="unfinished"></translation>
+        <translation>ველის ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="162"/>
@@ -1501,17 +1501,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="164"/>
         <source>Content:</source>
-        <translation type="unfinished"></translation>
+        <translation>შემცველობა:</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="165"/>
         <source>Width:</source>
-        <translation type="unfinished"></translation>
+        <translation>სიგანე:</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.cpp" line="166"/>
         <source>Format:</source>
-        <translation type="unfinished"></translation>
+        <translation>ფორმატი:</translation>
     </message>
 </context>
 <context>
@@ -1618,7 +1618,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/appearance.ui" line="153"/>
         <source>Button layout</source>
-        <translation type="unfinished"></translation>
+        <translation>ღილაკის განლაგება</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="167"/>
@@ -1633,32 +1633,32 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/appearance.ui" line="184"/>
         <source>Fonts</source>
-        <translation type="unfinished"></translation>
+        <translation>ფონტები</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="196"/>
         <source>Element</source>
-        <translation type="unfinished"></translation>
+        <translation>ელემენტი</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="206"/>
         <source>Font</source>
-        <translation type="unfinished"></translation>
+        <translation>ფონტი</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="213"/>
         <source>Theme default</source>
-        <translation type="unfinished"></translation>
+        <translation>თემის ნაგულისხმევი</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="220"/>
         <source>Choose...</source>
-        <translation type="unfinished"></translation>
+        <translation>აირჩიეთ...</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="227"/>
         <source>Reset</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩამოყრა</translation>
     </message>
     <message>
         <location filename="../../src/appearance.ui" line="237"/>
@@ -1826,7 +1826,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/behaviour.ui" line="657"/>
         <source>Menu</source>
-        <translation type="unfinished">მენიუ</translation>
+        <translation>მენიუ</translation>
     </message>
     <message>
         <location filename="../../src/behaviour.ui" line="669"/>
@@ -1919,22 +1919,22 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.ui" line="24"/>
         <source>Popup duration</source>
-        <translation type="unfinished"></translation>
+        <translation>მხტუნარას ხანგრძლივობა</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="31"/>
         <source> ms</source>
-        <translation type="unfinished"> მწმ</translation>
+        <translation> მწმ</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="54"/>
         <source>Workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო სივრცეები</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="65"/>
         <source>Named workspaces</source>
-        <translation type="unfinished"></translation>
+        <translation>სახელიანი სამუშაო სივრცეები</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="72"/>
@@ -1944,27 +1944,27 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/desktops.ui" line="108"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="115"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>სახელის გადარქმევა</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="122"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="129"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>მაღლა</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="136"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>დაბლა</translation>
     </message>
     <message>
         <location filename="../../src/desktops.ui" line="176"/>
@@ -2090,7 +2090,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mouse.ui" line="72"/>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>პროფილი</translation>
     </message>
     <message>
         <location filename="../../src/mouse.ui" line="82"/>
@@ -2178,7 +2178,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.ui" line="21"/>
         <source> ms</source>
-        <translation type="unfinished"> მწმ</translation>
+        <translation> მწმ</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="34"/>
@@ -2193,17 +2193,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/mousebinds.ui" line="91"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="98"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/mousebinds.ui" line="105"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
 </context>
 <context>
@@ -2217,19 +2217,19 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/regions.ui" line="39"/>
         <location filename="../../src/regions.ui" line="106"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="46"/>
         <location filename="../../src/regions.ui" line="113"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="53"/>
         <location filename="../../src/regions.ui" line="120"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
     <message>
         <location filename="../../src/regions.ui" line="60"/>
@@ -2257,17 +2257,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/shortcuts.ui" line="57"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="64"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/shortcuts.ui" line="71"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
 </context>
 <context>
@@ -2275,12 +2275,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="22"/>
         <source>Tablet</source>
-        <translation type="unfinished"></translation>
+        <translation>ტაბლეტი</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="34"/>
         <source>Rotation</source>
-        <translation type="unfinished">შემობრუნება</translation>
+        <translation>ბრუნვა</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="44"/>
@@ -2300,7 +2300,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="76"/>
         <source>Top</source>
-        <translation type="unfinished"></translation>
+        <translation>ზედა</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="86"/>
@@ -2308,22 +2308,22 @@ If disabled, an outlined rectangle is shown</source>
         <location filename="../../src/tablet.ui" line="120"/>
         <location filename="../../src/tablet.ui" line="137"/>
         <source> mm</source>
-        <translation type="unfinished"></translation>
+        <translation> მმ</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="93"/>
         <source>Left</source>
-        <translation type="unfinished">მარცხენა</translation>
+        <translation>მარცხენა</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="110"/>
         <source>Width</source>
-        <translation type="unfinished">სიგანე</translation>
+        <translation>სიგანე</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="127"/>
         <source>Height</source>
-        <translation type="unfinished">სიმაღლე</translation>
+        <translation>სიმაღლე</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="147"/>
@@ -2348,17 +2348,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/tablet.ui" line="229"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="236"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/tablet.ui" line="243"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
 </context>
 <context>
@@ -2376,7 +2376,7 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/template.ui" line="61"/>
         <source>ComboBox Test2</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩამოსაშლელი სიის ტესტ2</translation>
     </message>
     <message>
         <location filename="../../src/template.ui" line="75"/>
@@ -2452,17 +2452,17 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowrules.ui" line="46"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="53"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/windowrules.ui" line="60"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
 </context>
 <context>
@@ -2505,12 +2505,12 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.ui" line="88"/>
         <source>Style</source>
-        <translation type="unfinished"></translation>
+        <translation>სტილი</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="98"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>გამოტანა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="108"/>
@@ -2520,32 +2520,32 @@ If disabled, an outlined rectangle is shown</source>
     <message>
         <location filename="../../src/windowswitcher.ui" line="121"/>
         <source>Fields</source>
-        <translation type="unfinished"></translation>
+        <translation>ველები</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="148"/>
         <source>Add</source>
-        <translation type="unfinished">დამატება</translation>
+        <translation>დამატება</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="155"/>
         <source>Edit</source>
-        <translation type="unfinished"></translation>
+        <translation>ჩასწორება</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="162"/>
         <source>Remove</source>
-        <translation type="unfinished">წაშლა</translation>
+        <translation>წაშლა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="169"/>
         <source>Up</source>
-        <translation type="unfinished"></translation>
+        <translation>მაღლა</translation>
     </message>
     <message>
         <location filename="../../src/windowswitcher.ui" line="176"/>
         <source>Down</source>
-        <translation type="unfinished"></translation>
+        <translation>დაბლა</translation>
     </message>
 </context>
 </TS>
