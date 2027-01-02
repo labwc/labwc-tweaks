@@ -1,9 +1,26 @@
 // SPDX-License-Identifier: GPL-2.0-only
 #include "libinput-devices.h"
+#include <QDir>
+#include <QFile>
 #include <QtMath>
+#include <algorithm>
 #include <libxml/tree.h>
 #include "xml-utils.h"
 #include "xml.h"
+#if defined(Q_OS_FREEBSD)
+#include <cstring>
+#include <sys/sysctl.h>
+#include <sys/types.h>
+#include <vector>
+#elif defined(Q_OS_NETBSD)
+#include <array>
+#include <cstring>
+#include <fcntl.h>
+#include <sys/drvctlio.h>
+#include <sys/ioctl.h>
+#include <unistd.h>
+#include <vector>
+#endif
 
 using namespace XmlUtils;
 
@@ -36,7 +53,8 @@ bool LibinputDeviceProfile::hasSameValues(const LibinputDeviceProfile &other) co
             && dragLock == other.dragLock && threeFingerDrag == other.threeFingerDrag
             && middleEmulation == other.middleEmulation
             && disableWhileTyping == other.disableWhileTyping && clickMethod == other.clickMethod
-            && scrollMethod == other.scrollMethod && sendEventsMode == other.sendEventsMode
+            && scrollMethod == other.scrollMethod && scrollButton == other.scrollButton
+            && sendEventsMode == other.sendEventsMode
             && qFuzzyCompare(scrollFactor + 10.0f, other.scrollFactor + 10.0f);
 }
 
@@ -78,6 +96,14 @@ static void populateProfileFromNode(xmlNode *node, LibinputDeviceProfile &p)
     const QString scrollM = getAttrOrChildText(node, "scrollMethod");
     if (!scrollM.isEmpty()) {
         p.scrollMethod = scrollM;
+    }
+    const QString scrollBtnStr = getAttrOrChildText(node, "scrollButton");
+    if (!scrollBtnStr.isEmpty()) {
+        bool ok = false;
+        const int btn = scrollBtnStr.toInt(&ok);
+        if (ok && btn > 0) {
+            p.scrollButton = btn;
+        }
     }
     const QString sendM = getAttrOrChildText(node, "sendEventsMode");
     if (!sendM.isEmpty()) {
@@ -184,6 +210,20 @@ static void writeProfileFieldsDiff(xmlNode *devNode, const LibinputDeviceProfile
         if (!pointerOnly || pointerScroll) {
             writeField("scrollMethod", p.scrollMethod);
         }
+    }
+    const bool useScrollBtn =
+            !p.scrollMethod.compare(QStringLiteral("onbutton"), Qt::CaseInsensitive)
+            && p.scrollButton > 0;
+    const bool hadScrollBtn =
+            !prev.scrollMethod.compare(QStringLiteral("onbutton"), Qt::CaseInsensitive)
+            && prev.scrollButton > 0;
+    if (useScrollBtn) {
+        if (!hadScrollBtn || p.scrollButton != prev.scrollButton) {
+            writeField("scrollButton", QString::number(p.scrollButton));
+        }
+    } else if (hadScrollBtn) {
+        removeAttrCaseInsensitive(devNode, "scrollButton");
+        removeChildElementsNamed(devNode, "scrollButton");
     }
     if (!qFuzzyCompare(p.scrollFactor + 10.0f, prev.scrollFactor + 10.0f)) {
         writeField("scrollFactor", QString::number(static_cast<double>(p.scrollFactor), 'g', 4));
@@ -418,4 +458,290 @@ void saveExtraLibinputProfiles(QVector<LibinputDeviceProfile> &profiles,
             p.dirty = false;
         }
     }
+}
+
+static QString readTrimmedFile(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        return QString();
+    }
+    return QString::fromUtf8(file.readAll()).trimmed();
+}
+
+static bool hasCapabilityBit(const QString &bitmapText, int bit)
+{
+    if (bitmapText.isEmpty() || bit < 0) {
+        return false;
+    }
+    const QStringList words = bitmapText.split(QLatin1Char(' '), Qt::SkipEmptyParts);
+    static constexpr int kBitsPerWord = static_cast<int>(sizeof(unsigned long) * 8);
+    const int wordIdxFromRight = bit / kBitsPerWord;
+    if (wordIdxFromRight >= words.size()) {
+        return false;
+    }
+    const int bitOffset = bit % kBitsPerWord;
+    bool ok = false;
+    const qulonglong word = words[words.size() - 1 - wordIdxFromRight].toULongLong(&ok, 16);
+    if (!ok) {
+        return false;
+    }
+    return (word & (1ULL << bitOffset)) != 0;
+}
+
+static QStringList detectSysfsInputDeviceNames(const QString &sysInputPath)
+{
+    QStringList names;
+    const QDir dir(sysInputPath);
+    if (!dir.exists()) {
+        return names;
+    }
+
+    QStringList events = dir.entryList(QStringList() << QStringLiteral("event*"),
+                                       QDir::Dirs | QDir::NoDotAndDotDot);
+    std::sort(events.begin(), events.end(), [](const QString &a, const QString &b) {
+        bool okA = false;
+        bool okB = false;
+        const int numA = a.mid(5).toInt(&okA);
+        const int numB = b.mid(5).toInt(&okB);
+        if (okA && okB && numA != numB) {
+            return numA < numB;
+        }
+        return a < b;
+    });
+
+    for (const QString &ev : events) {
+        const QString devDir = dir.filePath(ev + QStringLiteral("/device"));
+        const QString name = readTrimmedFile(devDir + QStringLiteral("/name"));
+        if (name.isEmpty()) {
+            continue;
+        }
+        const QString rel = readTrimmedFile(devDir + QStringLiteral("/capabilities/rel"));
+        const QString abs = readTrimmedFile(devDir + QStringLiteral("/capabilities/abs"));
+        const QString key = readTrimmedFile(devDir + QStringLiteral("/capabilities/key"));
+
+        // Relative pointer (REL_X=0, REL_Y=1, BTN_LEFT=272) or touchpad (ABS_X=0, ABS_Y=1, BTN_TOOL_FINGER=325)
+        const bool isRelPointer =
+                hasCapabilityBit(rel, 0) && hasCapabilityBit(rel, 1) && hasCapabilityBit(key, 272);
+        const bool isTouchpad =
+                hasCapabilityBit(abs, 0) && hasCapabilityBit(abs, 1) && hasCapabilityBit(key, 325);
+        if ((isRelPointer || isTouchpad) && !names.contains(name)) {
+            names.append(name);
+        }
+    }
+    return names;
+}
+
+#if defined(Q_OS_FREEBSD)
+static bool hasRawCapabilityBit(const std::vector<unsigned long> &bits, int bit)
+{
+    if (bit < 0) {
+        return false;
+    }
+    static constexpr int kBitsPerWord = static_cast<int>(sizeof(unsigned long) * 8);
+    const std::size_t wordIdx = static_cast<std::size_t>(bit / kBitsPerWord);
+    if (wordIdx >= bits.size()) {
+        return false;
+    }
+    return (bits[wordIdx] & (1UL << (bit % kBitsPerWord))) != 0;
+}
+
+static bool readSysctlBits(const QByteArray &mib, std::vector<unsigned long> &out)
+{
+    out.clear();
+    std::size_t len = 0;
+    if (sysctlbyname(mib.constData(), nullptr, &len, nullptr, 0) < 0 || len == 0) {
+        return false;
+    }
+    out.assign((len + sizeof(unsigned long) - 1) / sizeof(unsigned long), 0UL);
+    std::size_t bufLen = out.size() * sizeof(unsigned long);
+    if (sysctlbyname(mib.constData(), out.data(), &bufLen, nullptr, 0) < 0) {
+        out.clear();
+        return false;
+    }
+    return true;
+}
+
+static QStringList detectFreeBsdInputDeviceNames()
+{
+    QStringList names;
+    int parentMib[CTL_MAXNAME];
+    std::size_t parentLen = CTL_MAXNAME;
+    if (sysctlnametomib("kern.evdev.input", parentMib, &parentLen) < 0) {
+        return names;
+    }
+
+    int oid[CTL_MAXNAME + 2];
+    oid[0] = 0;
+    oid[1] = 2; // CTL_SYSCTL_NEXT
+    std::memcpy(&oid[2], parentMib, parentLen * sizeof(int));
+    std::size_t oidLen = parentLen + 2;
+
+    std::vector<int> units;
+    int lastUnitOid = -1;
+
+    for (;;) {
+        int next[CTL_MAXNAME];
+        std::size_t nextLen = sizeof(next);
+        if (sysctl(oid, static_cast<unsigned int>(oidLen), next, &nextLen, nullptr, 0) < 0) {
+            break;
+        }
+        const std::size_t nextCount = nextLen / sizeof(int);
+        if (nextCount <= parentLen
+            || std::memcmp(next, parentMib, parentLen * sizeof(int)) != 0) {
+            break;
+        }
+
+        if (nextCount >= parentLen + 2 && next[parentLen] != lastUnitOid) {
+            lastUnitOid = next[parentLen];
+            int nameOid[CTL_MAXNAME + 2];
+            nameOid[0] = 0;
+            nameOid[1] = 1; // CTL_SYSCTL_NAME
+            std::memcpy(&nameOid[2], next, (parentLen + 1) * sizeof(int));
+            char oidName[128];
+            std::size_t oidNameLen = sizeof(oidName) - 1;
+            if (sysctl(nameOid, static_cast<unsigned int>(parentLen + 3), oidName, &oidNameLen,
+                       nullptr, 0)
+                == 0) {
+                oidName[oidNameLen] = '\0';
+                const char *dot = std::strrchr(oidName, '.');
+                if (dot) {
+                    bool ok = false;
+                    const int unit = QString::fromLatin1(dot + 1).toInt(&ok);
+                    if (ok && unit >= 0) {
+                        units.push_back(unit);
+                    }
+                }
+            }
+        }
+
+        std::memcpy(&oid[2], next, nextLen);
+        oidLen = nextCount + 2;
+    }
+
+    std::sort(units.begin(), units.end());
+    units.erase(std::unique(units.begin(), units.end()), units.end());
+
+    for (int unit : units) {
+        const QByteArray prefix = QStringLiteral("kern.evdev.input.%1.").arg(unit).toLatin1();
+
+        std::size_t nameLen = 0;
+        const QByteArray nameMib = prefix + "name";
+        if (sysctlbyname(nameMib.constData(), nullptr, &nameLen, nullptr, 0) < 0 || nameLen == 0) {
+            continue;
+        }
+        QByteArray nameBuf(static_cast<int>(nameLen), '\0');
+        if (sysctlbyname(nameMib.constData(), nameBuf.data(), &nameLen, nullptr, 0) < 0) {
+            continue;
+        }
+        const void *nul = std::memchr(nameBuf.constData(), '\0', nameLen);
+        const std::size_t strLen =
+                nul ? static_cast<std::size_t>(static_cast<const char *>(nul) - nameBuf.constData())
+                    : nameLen;
+        const QString name =
+                QString::fromUtf8(nameBuf.constData(), static_cast<int>(strLen)).trimmed();
+        if (name.isEmpty()) {
+            continue;
+        }
+
+        std::vector<unsigned long> relBits;
+        std::vector<unsigned long> absBits;
+        std::vector<unsigned long> keyBits;
+        readSysctlBits(prefix + "rel_bits", relBits);
+        readSysctlBits(prefix + "abs_bits", absBits);
+        readSysctlBits(prefix + "key_bits", keyBits);
+
+        const bool isRelPointer = hasRawCapabilityBit(relBits, 0) && hasRawCapabilityBit(relBits, 1)
+                && hasRawCapabilityBit(keyBits, 272);
+        const bool isTouchpad = hasRawCapabilityBit(absBits, 0) && hasRawCapabilityBit(absBits, 1)
+                && hasRawCapabilityBit(keyBits, 325);
+        if ((isRelPointer || isTouchpad) && !names.contains(name)) {
+            names.append(name);
+        }
+    }
+    return names;
+}
+#elif defined(Q_OS_NETBSD)
+static void collectNetBsdWsmouseDevices(int fd, const char *devName, int depth, QStringList &names)
+{
+    if (depth > 32) {
+        return;
+    }
+    struct devlistargs laa;
+    std::memset(&laa, 0, sizeof(laa));
+    if (devName && *devName) {
+        std::strncpy(laa.l_devname, devName, sizeof(laa.l_devname) - 1);
+    }
+    if (ioctl(fd, DRVLISTDEV, &laa) == -1 || laa.l_children == 0) {
+        return;
+    }
+
+    const std::size_t expected = laa.l_children;
+    std::vector<std::array<char, 16>> children(expected);
+    static_assert(sizeof(std::array<char, 16>) == sizeof(laa.l_childname[0]),
+                  "Unexpected drvctl child name buffer size");
+    laa.l_childname = reinterpret_cast<char (*)[16]>(children.data());
+    if (ioctl(fd, DRVLISTDEV, &laa) == -1) {
+        return;
+    }
+
+    const std::size_t count = std::min(expected, laa.l_children);
+    for (std::size_t i = 0; i < count; ++i) {
+        const void *nul = std::memchr(children[i].data(), '\0', children[i].size());
+        const std::size_t len =
+                nul ? static_cast<std::size_t>(static_cast<const char *>(nul) - children[i].data())
+                    : children[i].size();
+        const QString child = QString::fromLatin1(children[i].data(), static_cast<int>(len));
+        if (child.startsWith(QStringLiteral("wsmouse"))) {
+            bool ok = false;
+            child.mid(7).toInt(&ok);
+            if (ok && !names.contains(child)) {
+                names.append(child);
+            }
+        }
+        char childBuf[16];
+        std::memset(childBuf, 0, sizeof(childBuf));
+        std::memcpy(childBuf, children[i].data(), std::min(len, sizeof(childBuf) - 1));
+        collectNetBsdWsmouseDevices(fd, childBuf, depth + 1, names);
+    }
+}
+
+static QStringList detectNetBsdInputDeviceNames()
+{
+    QStringList names;
+    const int fd = ::open(DRVCTLDEV, O_RDONLY | O_CLOEXEC);
+    if (fd < 0) {
+        return names;
+    }
+    collectNetBsdWsmouseDevices(fd, nullptr, 0, names);
+    ::close(fd);
+
+    std::sort(names.begin(), names.end(), [](const QString &a, const QString &b) {
+        bool okA = false;
+        bool okB = false;
+        const int numA = a.mid(7).toInt(&okA);
+        const int numB = b.mid(7).toInt(&okB);
+        if (okA && okB && numA != numB) {
+            return numA < numB;
+        }
+        return a < b;
+    });
+    return names;
+}
+#endif
+
+QStringList detectInputDeviceNames(const QString &sysInputPath)
+{
+    if (!sysInputPath.isEmpty()) {
+        return detectSysfsInputDeviceNames(sysInputPath);
+    }
+#if defined(Q_OS_LINUX)
+    return detectSysfsInputDeviceNames(QStringLiteral("/sys/class/input"));
+#elif defined(Q_OS_FREEBSD)
+    return detectFreeBsdInputDeviceNames();
+#elif defined(Q_OS_NETBSD)
+    return detectNetBsdInputDeviceNames();
+#else
+    return {};
+#endif
 }
